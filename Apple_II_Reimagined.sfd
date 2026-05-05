@@ -21,12 +21,13 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1777573846
-ModificationTime: 1777655905
-PfmFamily: 17
+ModificationTime: 1778018148
+PfmFamily: 49
 TTFWeight: 400
 TTFWidth: 5
 LineGap: 0
 VLineGap: 0
+Panose: 2 11 6 9 2 1 2 4 8 3
 OS2TypoAscent: 0
 OS2TypoAOffset: 1
 OS2TypoDescent: 0
@@ -41,6 +42,8 @@ HheadAOffset: 1
 HheadDescent: 0
 HheadDOffset: 1
 OS2Vendor: 'PfEd'
+Lookup: 4 0 0 "'liga' Standard Ligatures in Latin lookup 0" { "'liga' Standard Ligatures in Latin lookup 0-1"  } ['liga' ('DFLT' <'dflt' > 'latn' <'dflt' > ) ]
+Lookup: 260 0 0 "'mark' Mark Positioning in Latin lookup 0" { "'mark' Mark Positioning in Latin lookup 0-1"  } ['mark' ('DFLT' <'dflt' > 'latn' <'dflt' > ) ]
 MarkAttachClasses: 1
 DEI: 91125
 LangName: 1033
@@ -50,11 +53,12 @@ NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 8106 42 12
+WinInfo: 9321 39 12
 BeginPrivate: 1
 BlueValues 13 [0 0 700 700]
 EndPrivate
-BeginChars: 1114112 160
+AnchorClass2: "top" "'mark' Mark Positioning in Latin lookup 0-1"
+BeginChars: 1114112 370
 
 StartChar: exclam
 Encoding: 33 33 0
@@ -1506,6 +1510,7 @@ Width: 700
 Flags: W
 HStem: 0 21G<100 200 500 600> 200 100<200 500> 500 100<200 300 400 500> 600 100<300 400>
 VStem: 100 100<0 200 300 500> 200 100<500 600> 300 100<600 700> 400 100<500 600> 500 100<0 200 300 500>
+AnchorPoint: "top" 350 700 mark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -2554,6 +2559,7 @@ Flags: W
 HStem: 0 100<200 500> 200 100<200 500> 400 100<200 500>
 VStem: 100 100<100 200> 500 100<100 200 300 400>
 CounterMasks: 1 e0
+AnchorPoint: "top" 350 600 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -3534,6 +3540,7 @@ Width: 700
 Flags: W
 HStem: 700 100<200 300 400 500>
 VStem: 200 100<700 800> 400 100<700 800>
+AnchorPoint: "top" 350 700 mark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -3615,79 +3622,86 @@ EndChar
 StartChar: arrowleft
 Encoding: 8592 8592 105
 Width: 700
-Flags: HW
+Flags: W
+HStem: 100 100<300 400> 200 100<200 300> 400 100<0 100 200 700> 600 100<200 300> 700 100<300 400>
+VStem: 100 100<300 400 500 600> 200 100<200 300 600 700> 300 100<100 200 700 800>
 LayerCount: 2
 Fore
 SplineSet
-0 500 m 1
+0 500 m 1x64
  100 500 l 1
  100 600 l 1
- 200 600 l 1
+ 200 600 l 1x74
  200 700 l 1
- 300 700 l 1
+ 300 700 l 1x72
  300 800 l 1
  400 800 l 1
- 400 700 l 1
+ 400 700 l 1x29
  300 700 l 1
- 300 600 l 1
+ 300 600 l 1x32
  200 600 l 1
  200 500 l 1
  700 500 l 1
  700 400 l 1
  200 400 l 1
- 200 300 l 1
- 300 300 l 1
- 300 200 l 1
+ 200 300 l 1x74
+ 300 300 l 1x72
+ 300 200 l 1xa2
  400 200 l 1
  400 100 l 1
- 300 100 l 1
- 300 200 l 1
- 200 200 l 1
+ 300 100 l 1xa1
+ 300 200 l 1xa2
+ 200 200 l 1x62
  200 300 l 1
  100 300 l 1
  100 400 l 1
  0 400 l 1
- 0 500 l 1
+ 0 500 l 1x64
 EndSplineSet
+Validated: 5
+Ligature2: "'liga' Standard Ligatures in Latin lookup 0-1" less hyphen
 EndChar
 
 StartChar: arrowup
 Encoding: 8593 8593 106
 Width: 700
-Flags: HW
+Flags: W
+HStem: 0 21G<300 400> 400 100<0 100 600 700> 500 100<100 200 500 600> 600 100<200 300 400 500>
+VStem: 0 100<400 500> 100 100<500 600> 300 100<0 600 700 800> 500 100<500 600> 600 100<400 500>
 LayerCount: 2
 Fore
 SplineSet
-300 800 m 1
+300 800 m 1x96
  400 800 l 1
  400 700 l 1
- 500 700 l 1
+ 500 700 l 1x97
  500 600 l 1
- 600 600 l 1
- 600 500 l 1
+ 600 600 l 1xa7
+ 600 500 l 1xc7
  700 500 l 1
  700 400 l 1
- 600 400 l 1
- 600 500 l 1
+ 600 400 l 1xc280
+ 600 500 l 1xc3
  500 500 l 1
- 500 600 l 1
+ 500 600 l 1xa3
  400 600 l 1
  400 0 l 1
  300 0 l 1
- 300 600 l 1
+ 300 600 l 1x93
  200 600 l 1
- 200 500 l 1
+ 200 500 l 1xa7
  100 500 l 1
  100 400 l 1
  0 400 l 1
  0 500 l 1
- 100 500 l 1
+ 100 500 l 1xca
  100 600 l 1
- 200 600 l 1
+ 200 600 l 1xa6
  200 700 l 1
  300 700 l 1
- 300 800 l 1
+ 300 800 l 1x96
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: registered
@@ -3999,123 +4013,133 @@ EndChar
 StartChar: arrowright
 Encoding: 8594 8594 117
 Width: 700
-Flags: HW
+Flags: W
+HStem: 100 100<300 400> 200 100<400 500> 400 100<0 500 600 700> 600 100<400 500> 700 100<300 400>
+VStem: 300 100<100 200 700 800> 400 100<200 300 600 700> 500 100<300 400 500 600>
 LayerCount: 2
 Fore
 SplineSet
-700 400 m 1
+700 400 m 1x31
  600 400 l 1
- 600 300 l 1
+ 600 300 l 1x71
  500 300 l 1
- 500 200 l 1
+ 500 200 l 1x72
  400 200 l 1
  400 100 l 1
  300 100 l 1
  300 200 l 1
- 400 200 l 1
+ 400 200 l 1xa4
  400 300 l 1
- 500 300 l 1
+ 500 300 l 1x62
  500 400 l 1
  0 400 l 1
  0 500 l 1
- 500 500 l 1
+ 500 500 l 1x61
  500 600 l 1
- 400 600 l 1
- 400 700 l 1
+ 400 600 l 1x72
+ 400 700 l 1x74
  300 700 l 1
  300 800 l 1
- 400 800 l 1
- 400 700 l 1
+ 400 800 l 1x2c
+ 400 700 l 1x34
  500 700 l 1
- 500 600 l 1
+ 500 600 l 1x32
  600 600 l 1
  600 500 l 1
  700 500 l 1
- 700 400 l 1
+ 700 400 l 1x31
 EndSplineSet
+Validated: 5
+Ligature2: "'liga' Standard Ligatures in Latin lookup 0-1" hyphen greater
 EndChar
 
 StartChar: arrowdown
 Encoding: 8595 8595 118
 Width: 700
-Flags: HW
+Flags: W
+HStem: 0 21G<300 400> 100 100<200 300 400 500> 200 100<100 200 500 600> 300 100<0 100 600 700>
+VStem: 0 100<300 400> 100 100<200 300> 300 100<0 100 200 800> 500 100<200 300> 600 100<300 400>
 LayerCount: 2
 Fore
 SplineSet
-300 100 m 1
+300 100 m 1xc3
  200 100 l 1
- 200 200 l 1
- 100 200 l 1
- 100 300 l 1
+ 200 200 l 1xc7
+ 100 200 l 1xa7
+ 100 300 l 1xaa
  0 300 l 1
  0 400 l 1
- 100 400 l 1
- 100 300 l 1
- 200 300 l 1
+ 100 400 l 1x9a
+ 100 300 l 1xaa
+ 200 300 l 1xa6
  200 200 l 1
  300 200 l 1
  300 800 l 1
  400 800 l 1
  400 200 l 1
- 500 200 l 1
+ 500 200 l 1xc7
  500 300 l 1
- 600 300 l 1
+ 600 300 l 1xa7
  600 400 l 1
  700 400 l 1
- 700 300 l 1
+ 700 300 l 1x9280
  600 300 l 1
- 600 200 l 1
+ 600 200 l 1xa3
  500 200 l 1
  500 100 l 1
  400 100 l 1
  400 0 l 1
  300 0 l 1
- 300 100 l 1
+ 300 100 l 1xc3
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni2611
 Encoding: 9745 9745 119
 Width: 700
-Flags: HW
+Flags: W
+HStem: 0 300<100 200 300 400> 0 100<200 300> 500 300<0 200 400 500> 700 100<600 700>
+VStem: 0 200<100 300> 0 100<300 400> 200 100<300 400> 600 100<500 600>
 LayerCount: 2
 Fore
 SplineSet
-0 800 m 1
- 700 800 l 1
+0 800 m 1x65
+ 700 800 l 1x15
  700 0 l 1
  0 0 l 1
- 0 800 l 1
+ 0 800 l 1x65
 0 400 m 1
  100 400 l 1
- 100 300 l 1
- 200 300 l 1
- 200 100 l 1
- 300 100 l 1
+ 100 300 l 1xa7
+ 200 300 l 1xa9
+ 200 100 l 1x49
+ 300 100 l 1x43
  300 300 l 1
  400 300 l 1
  400 400 l 1
  500 400 l 1
  500 500 l 1
- 600 500 l 1
+ 600 500 l 1xa3
  600 600 l 1
  700 600 l 1
  700 700 l 1
- 600 700 l 1
+ 600 700 l 1x13
  600 600 l 1
  500 600 l 1
  500 500 l 1
  400 500 l 1
  400 400 l 1
  300 400 l 1
- 300 300 l 1
- 200 300 l 1
+ 300 300 l 1xa3
+ 200 300 l 1xa9
  200 400 l 1
  200 500 l 1
  100 500 l 1
- 0 500 l 1
+ 0 500 l 1xa7
  0 400 l 1
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni23CE
@@ -4153,115 +4177,123 @@ EndChar
 StartChar: uni231B
 Encoding: 8987 8987 121
 Width: 700
-Flags: HW
+Flags: W
+HStem: 0 200<100 200 300 400 500 600> 0 100<0 100 200 300 400 500 600 700> 200 100<200 300 400 500> 500 100<200 300 400 500> 600 200<100 200 500 600> 700 100<0 100 200 500 600 700>
+VStem: 100 100<100 200 600 700> 200 100<200 300 500 600> 300 100<100 200 300 500> 400 100<200 300 500 600> 500 100<100 200 600 700>
 LayerCount: 2
 Fore
 SplineSet
-200 700 m 1
- 200 600 l 1
+200 700 m 1x1620
+ 200 600 l 1x1620
  300 600 l 1
- 300 500 l 1
- 400 500 l 1
+ 300 500 l 1x15
+ 400 500 l 1x1480
  400 600 l 1
- 500 600 l 1
+ 500 600 l 1x1440
  500 700 l 1
- 200 700 l 1
-300 300 m 1
- 300 200 l 1
- 400 200 l 1
- 400 300 l 1
- 300 300 l 1
-400 200 m 1
+ 200 700 l 1x1620
+300 300 m 1x21
+ 300 200 l 1x81
+ 400 200 l 1x8080
+ 400 300 l 1x2080
+ 300 300 l 1x21
+400 200 m 1x8080
  400 100 l 1
- 500 100 l 1
- 500 200 l 1
- 400 200 l 1
-300 200 m 1
- 200 200 l 1
+ 500 100 l 1x40a0
+ 500 200 l 1x8040
+ 400 200 l 1x8080
+300 200 m 1x81
+ 200 200 l 1x82
  200 100 l 1
- 300 100 l 1
- 300 200 l 1
-0 800 m 1
+ 300 100 l 1x4280
+ 300 200 l 1x81
+0 800 m 1x06
  700 800 l 1
  700 700 l 1
- 600 700 l 1
- 600 600 l 1
+ 600 700 l 1x0620
+ 600 600 l 1x0a20
  500 600 l 1
- 500 500 l 1
+ 500 500 l 1x1040
  400 500 l 1
- 400 300 l 1
- 500 300 l 1
- 500 200 l 1
- 600 200 l 1
+ 400 300 l 1x3080
+ 500 300 l 1x3040
+ 500 200 l 1x8040
+ 600 200 l 1x8020
  600 100 l 1
  700 100 l 1
  700 0 l 1
  0 0 l 1
  0 100 l 1
- 100 100 l 1
+ 100 100 l 1x4220
  100 200 l 1
- 200 200 l 1
+ 200 200 l 1x8220
  200 300 l 1
  300 300 l 1
  300 500 l 1
- 200 500 l 1
- 200 600 l 1
- 100 600 l 1
+ 200 500 l 1x31
+ 200 600 l 1x32
+ 100 600 l 1x0a
  100 700 l 1
  0 700 l 1
- 0 800 l 1
+ 0 800 l 1x06
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni2713
 Encoding: 10003 10003 122
 Width: 700
-Flags: HW
+Flags: W
+HStem: 300 100<100 200 300 400> 400 100<0 100 400 500> 500 100<500 600> 600 100<600 700>
+VStem: 0 100<400 500> 100 100<300 400> 300 100<300 400> 400 100<400 500> 500 100<500 600> 600 100<600 700>
 LayerCount: 2
 Fore
 SplineSet
-0 500 m 1
- 100 500 l 1
- 100 400 l 1
+0 500 m 1x48
+ 100 500 l 1x48
+ 100 400 l 1x88
  200 400 l 1
  200 300 l 1
  300 300 l 1
  300 400 l 1
- 400 400 l 1
+ 400 400 l 1x86
  400 500 l 1
- 500 500 l 1
+ 500 500 l 1x41
  500 600 l 1
- 600 600 l 1
+ 600 600 l 1x2080
  600 700 l 1
  700 700 l 1
- 700 600 l 1
+ 700 600 l 1x1040
  600 600 l 1
- 600 500 l 1
+ 600 500 l 1x2080
  500 500 l 1
- 500 400 l 1
+ 500 400 l 1x41
  400 400 l 1
  400 300 l 1
  300 300 l 1
  300 100 l 1
  200 100 l 1
  200 300 l 1
- 100 300 l 1
- 100 400 l 1
+ 100 300 l 1x86
+ 100 400 l 1x88
  0 400 l 1
- 0 500 l 1
+ 0 500 l 1x48
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1FBB0
 Encoding: 129968 129968 123
 Width: 700
-Flags: HW
+Flags: W
+HStem: 0 21G<100 200> 100 100<500 600>
+VStem: 100 200<100 200 400 500> 100 100<0 100 500 600>
 LayerCount: 2
 Fore
 SplineSet
-100 600 m 1
+100 600 m 1xd0
  200 600 l 1
- 200 500 l 1
+ 200 500 l 1xd0
  300 500 l 1
  300 400 l 1
  400 400 l 1
@@ -4273,20 +4305,21 @@ SplineSet
  400 100 l 1
  400 200 l 1
  300 200 l 1
- 300 100 l 1
+ 300 100 l 1xe0
  200 100 l 1
  200 0 l 1
  100 0 l 1
- 100 600 l 1
+ 100 600 l 1xd0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: u1FBB1
 Encoding: 129969 129969 124
 Width: 700
-Flags: HW
-HStem: -100 300<100 200 300 400> -100 100<200 300> 400 300<0 200 400 500> 600 100<600 700>
-VStem: 0 200<0 200> 0 100<200 300> 200 100<200 300> 600 100<400 500>
+Flags: W
+HStem: 0 300<100 200 300 400> 0 100<200 300> 500 300<0 200 400 500> 700 100<600 700>
+VStem: 0 200<100 300> 0 100<300 400> 200 100<300 400> 600 100<500 600>
 LayerCount: 2
 Fore
 SplineSet
@@ -4325,6 +4358,7 @@ SplineSet
  0 500 l 5xa7
  0 400 l 5
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1FBB2
@@ -4368,6 +4402,7 @@ SplineSet
  400 700 l 1
  400 800 l 1xfb
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1FBB3
@@ -4405,6 +4440,7 @@ SplineSet
  0 500 l 1
  0 600 l 1xe8
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1F860
@@ -4446,6 +4482,7 @@ SplineSet
  0 400 l 1
  0 500 l 1x64
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1F861
@@ -4487,6 +4524,7 @@ SplineSet
  300 700 l 1
  300 800 l 1x96
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1F862
@@ -4528,45 +4566,49 @@ SplineSet
  700 500 l 1
  700 400 l 1x31
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1F863
 Encoding: 129123 129123 130
 Width: 700
-Flags: HW
+Flags: W
+HStem: 0 21G<300 400> 100 100<200 300 400 500> 200 100<100 200 500 600> 300 100<0 100 600 700>
+VStem: 0 100<300 400> 100 100<200 300> 300 100<0 100 200 800> 500 100<200 300> 600 100<300 400>
 LayerCount: 2
 Fore
 SplineSet
-300 100 m 1
+300 100 m 1xc3
  200 100 l 1
- 200 200 l 1
- 100 200 l 1
- 100 300 l 1
+ 200 200 l 1xc7
+ 100 200 l 1xa7
+ 100 300 l 1xaa
  0 300 l 1
  0 400 l 1
- 100 400 l 1
- 100 300 l 1
- 200 300 l 1
+ 100 400 l 1x9a
+ 100 300 l 1xaa
+ 200 300 l 1xa6
  200 200 l 1
  300 200 l 1
  300 800 l 1
  400 800 l 1
  400 200 l 1
- 500 200 l 1
+ 500 200 l 1xc7
  500 300 l 1
- 600 300 l 1
+ 600 300 l 1xa7
  600 400 l 1
  700 400 l 1
- 700 300 l 1
+ 700 300 l 1x9280
  600 300 l 1
- 600 200 l 1
+ 600 200 l 1xa3
  500 200 l 1
  500 100 l 1
  400 100 l 1
  400 0 l 1
  300 0 l 1
- 300 100 l 1
+ 300 100 l 1xc3
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1F7B5
@@ -4620,6 +4662,7 @@ SplineSet
  200 500 l 1x96
  100 500 l 1x8e
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1F7B6
@@ -4673,6 +4716,7 @@ SplineSet
  200 500 l 1x96
  100 500 l 1x8e
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni2BA0
@@ -4704,6 +4748,7 @@ SplineSet
  200 400 l 1
  200 500 l 1xd8
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: minus
@@ -4720,6 +4765,7 @@ SplineSet
  100 300 l 1
  100 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2215
@@ -4757,6 +4803,7 @@ SplineSet
  200 200 l 1
  200 100 l 1
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni2216
@@ -4794,6 +4841,7 @@ SplineSet
  500 200 l 1x8080
  600 200 l 1x8040
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: asteriskmath
@@ -4847,6 +4895,7 @@ SplineSet
  200 500 l 1x96
  100 500 l 1x8e
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni2219
@@ -4864,6 +4913,7 @@ SplineSet
  300 300 l 1
  300 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2223
@@ -4881,6 +4931,7 @@ SplineSet
  300 -100 l 1
  300 700 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni21B2
@@ -4912,6 +4963,7 @@ SplineSet
  200 400 l 1
  200 500 l 1xd8
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: ellipsis
@@ -4940,6 +4992,7 @@ SplineSet
  500 100 l 1
  600 100 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: endash
@@ -4956,6 +5009,7 @@ SplineSet
  100 300 l 1
  100 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: emdash
@@ -4972,6 +5026,7 @@ SplineSet
  0 300 l 1
  0 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2015
@@ -4988,6 +5043,7 @@ SplineSet
  0 300 l 1
  0 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2010
@@ -5005,6 +5061,7 @@ SplineSet
  200 300 l 1
  200 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2027
@@ -5022,6 +5079,7 @@ SplineSet
  200 300 l 1
  200 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: u1FBB4
@@ -5058,6 +5116,7 @@ SplineSet
  200 500 l 1
  200 400 l 1xac
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1FBB5
@@ -5106,12 +5165,13 @@ SplineSet
  400 100 l 1
  400 0 l 1
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1FBB6
 Encoding: 129974 129974 149
 Width: 700
-Flags: HW
+Flags: W
 HStem: 0 100<0 200 300 700> 400 100<0 200 500 600> 700 100<500 700>
 VStem: 200 300<300 400 500 600> 200 200<200 300 600 700> 200 100<100 200 700 800>
 LayerCount: 2
@@ -5154,6 +5214,7 @@ SplineSet
  300 0 l 1
  300 100 l 1
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: u1FBB7
@@ -5197,6 +5258,7 @@ SplineSet
  600 200 l 1
  700 200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: u1FBB8
@@ -5240,6 +5302,7 @@ SplineSet
  700 600 l 1
  600 600 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: macron
@@ -5256,6 +5319,7 @@ SplineSet
  0 700 l 1
  0 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni00AD
@@ -5273,6 +5337,7 @@ SplineSet
  200 300 l 1
  200 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: divide
@@ -5301,6 +5366,7 @@ SplineSet
  300 200 l 1
  400 200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni203E
@@ -5317,6 +5383,7 @@ SplineSet
  0 700 l 1
  0 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: quoteleft
@@ -5340,6 +5407,7 @@ SplineSet
  300 800 l 1
  400 800 l 1xa0
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: quoteright
@@ -5363,6 +5431,7 @@ SplineSet
  400 400 l 1
  300 400 l 1xc0
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: quotedblleft
@@ -5399,12 +5468,13 @@ SplineSet
  500 700 l 1x84
  500 600 l 1x44
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: quotedblright
 Encoding: 8221 8221 159
 Width: 700
-Flags: WO
+Flags: W
 HStem: 400 100<100 200 400 500> 500 300<200 300 500 600> 600 200<100 200 400 500>
 VStem: 100 100<400 500> 200 100<500 600> 400 100<400 500> 500 100<500 600>
 LayerCount: 2
@@ -5435,9 +5505,5876 @@ SplineSet
  200 500 l 1x90
  200 600 l 1xa8
 EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1FBB9
+Encoding: 129977 129977 160
+Width: 700
+Flags: W
+HStem: 100 100<100 700> 500 100<600 700> 600 100<100 600>
+VStem: 0 100<200 600> 600 100<500 600>
+LayerCount: 2
+Fore
+SplineSet
+600 700 m 1xb8
+ 600 600 l 1
+ 700 600 l 1
+ 700 500 l 1
+ 600 500 l 1
+ 600 600 l 1xd8
+ 100 600 l 1
+ 100 200 l 1
+ 700 200 l 1
+ 700 100 l 1
+ 0 100 l 1
+ 0 600 l 1
+ 100 600 l 1
+ 100 700 l 1
+ 600 700 l 1xb8
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1FBBA
+Encoding: 129978 129978 161
+Width: 700
+Flags: W
+HStem: 100 100<0 600> 500 100<0 600>
+VStem: 600 100<200 500>
+LayerCount: 2
+Fore
+SplineSet
+0 600 m 1
+ 600 600 l 1
+ 600 500 l 1
+ 700 500 l 1
+ 700 100 l 1
+ 0 100 l 1
+ 0 200 l 1
+ 600 200 l 1
+ 600 500 l 1
+ 0 500 l 1
+ 0 600 l 1
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1FB95
+Encoding: 129941 129941 162
+Width: 700
+Flags: W
+HStem: 0 100<0 100 200 300 400 500 600 700> 100 100<100 200 300 400 500 600> 200 100<0 100 200 300 400 500 600 700> 300 100<100 200 300 400 500 600> 400 100<0 100 200 300 400 500 600 700> 500 100<100 200 300 400 500 600> 600 100<0 100 200 300 400 500 600 700> 700 100<100 200 300 400 500 600>
+VStem: 0 100<0 100 200 300 400 500 600 700> 100 100<100 200 300 400 500 600 700 800> 200 100<0 100 200 300 400 500 600 700> 300 100<100 200 300 400 500 600 700 800> 400 100<0 100 200 300 400 500 600 700> 500 100<100 200 300 400 500 600 700 800> 600 100<0 100 200 300 400 500 600 700>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1x0140
+ 200 700 l 1x0240
+ 100 700 l 1x0280
+ 100 800 l 1
+ 200 800 l 1x0140
+300 700 m 1x0220
+ 300 600 l 1x0420
+ 200 600 l 1x0440
+ 200 700 l 1x0240
+ 300 700 l 1x0220
+300 800 m 1x0110
+ 400 800 l 1x0110
+ 400 700 l 1x0210
+ 300 700 l 1x0220
+ 300 800 l 1x0110
+500 700 m 1x0208
+ 500 600 l 1x0408
+ 400 600 l 1x0410
+ 400 700 l 1x0210
+ 500 700 l 1x0208
+500 800 m 1x0104
+ 600 800 l 1x0104
+ 600 700 l 1x0204
+ 500 700 l 1x0208
+ 500 800 l 1x0104
+700 700 m 1x0202
+ 700 600 l 1x0202
+ 600 600 l 1x0404
+ 600 700 l 1x0204
+ 700 700 l 1x0202
+600 500 m 1x0804
+ 500 500 l 1x0808
+ 500 600 l 1x0408
+ 600 600 l 1x0404
+ 600 500 l 1x0804
+700 500 m 1x0802
+ 700 400 l 1x0802
+ 600 400 l 1x1004
+ 600 500 l 1x0804
+ 700 500 l 1x0802
+600 300 m 1x2004
+ 500 300 l 1x2008
+ 500 400 l 1x1008
+ 600 400 l 1x1004
+ 600 300 l 1x2004
+700 300 m 1x2002
+ 700 200 l 1x2002
+ 600 200 l 1x4004
+ 600 300 l 1x2004
+ 700 300 l 1x2002
+600 100 m 1x8004
+ 500 100 l 1x8008
+ 500 200 l 1x4008
+ 600 200 l 1x4004
+ 600 100 l 1x8004
+700 100 m 1x8002
+ 700 0 l 1
+ 600 0 l 1x8002
+ 600 100 l 1x8004
+ 700 100 l 1x8002
+500 0 m 1x8008
+ 400 0 l 1x8008
+ 400 100 l 1x8010
+ 500 100 l 1
+ 500 0 l 1x8008
+300 100 m 1x8020
+ 300 200 l 1x4020
+ 400 200 l 1x4010
+ 400 100 l 1x8010
+ 300 100 l 1x8020
+300 0 m 1x8020
+ 200 0 l 1x8020
+ 200 100 l 1x8040
+ 300 100 l 1
+ 300 0 l 1x8020
+100 100 m 1x8080
+ 100 200 l 1x4080
+ 200 200 l 1x4040
+ 200 100 l 1x8040
+ 100 100 l 1x8080
+100 0 m 1x8080
+ 0 0 l 1
+ 0 100 l 1
+ 100 100 l 1
+ 100 0 l 1x8080
+0 200 m 1x2080
+ 0 300 l 1
+ 100 300 l 1x2080
+ 100 200 l 1x4080
+ 0 200 l 1x2080
+100 400 m 1x1080
+ 200 400 l 1x1040
+ 200 300 l 1x2040
+ 100 300 l 1x2080
+ 100 400 l 1x1080
+0 400 m 1x0880
+ 0 500 l 1
+ 100 500 l 1x0880
+ 100 400 l 1x1080
+ 0 400 l 1x0880
+100 600 m 1x0480
+ 200 600 l 1x0440
+ 200 500 l 1x0840
+ 100 500 l 1x0880
+ 100 600 l 1x0480
+0 600 m 1x0280
+ 0 700 l 1
+ 100 700 l 1x0280
+ 100 600 l 1x0480
+ 0 600 l 1x0280
+300 500 m 1x0820
+ 300 400 l 1x1020
+ 200 400 l 1x1040
+ 200 500 l 1x0840
+ 300 500 l 1x0820
+300 600 m 1x0420
+ 400 600 l 1x0410
+ 400 500 l 1x0810
+ 300 500 l 1x0820
+ 300 600 l 1x0420
+500 500 m 1x0808
+ 500 400 l 1x1008
+ 400 400 l 1x1010
+ 400 500 l 1x0810
+ 500 500 l 1x0808
+400 300 m 1x2010
+ 300 300 l 1x2020
+ 300 400 l 1x1020
+ 400 400 l 1x1010
+ 400 300 l 1x2010
+500 300 m 1x2008
+ 500 200 l 1x4008
+ 400 200 l 1x4010
+ 400 300 l 1x2010
+ 500 300 l 1x2008
+300 200 m 1x4020
+ 200 200 l 1x4040
+ 200 300 l 1x2040
+ 300 300 l 1x2020
+ 300 200 l 1x4020
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1FB96
+Encoding: 129942 129942 163
+Width: 700
+Flags: W
+HStem: 0 100<100 200 300 400 500 600> 100 100<0 100 200 300 400 500 600 700> 200 100<100 200 300 400 500 600> 300 100<0 100 200 300 400 500 600 700> 400 100<100 200 300 400 500 600> 500 100<0 100 200 300 400 500 600 700> 600 100<100 200 300 400 500 600> 700 100<0 100 200 300 400 500 600 700>
+VStem: 0 100<100 200 300 400 500 600 700 800> 100 100<0 100 200 300 400 500 600 700> 200 100<100 200 300 400 500 600 700 800> 300 100<0 100 200 300 400 500 600 700> 400 100<100 200 300 400 500 600 700 800> 500 100<0 100 200 300 400 500 600 700> 600 100<100 200 300 400 500 600 700 800>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1x8182
+ 700 800 l 1
+ 700 0 l 1
+ 0 0 l 1
+ 0 800 l 1x8182
+100 800 m 1
+ 100 700 l 1x02a0
+ 200 700 l 1x0240
+ 200 800 l 1x0120
+ 100 800 l 1
+200 700 m 1x0240
+ 200 600 l 1x0440
+ 300 600 l 1x0420
+ 300 700 l 1x0220
+ 200 700 l 1x0240
+300 700 m 1x0228
+ 400 700 l 1x0210
+ 400 800 l 1
+ 300 800 l 1x0128
+ 300 700 l 1x0228
+400 700 m 1
+ 400 600 l 1x0410
+ 500 600 l 1x0408
+ 500 700 l 1x0208
+ 400 700 l 1
+500 700 m 1x020a
+ 600 700 l 1x0204
+ 600 800 l 1
+ 500 800 l 1x010a
+ 500 700 l 1x020a
+600 700 m 1
+ 600 600 l 1x0404
+ 700 600 l 1
+ 700 700 l 1x0502
+ 600 700 l 1
+600 600 m 1
+ 500 600 l 1x0408
+ 500 500 l 1x0808
+ 600 500 l 1x0804
+ 600 600 l 1
+600 500 m 1x0804
+ 600 400 l 1x1004
+ 700 400 l 1
+ 700 500 l 1x1402
+ 600 500 l 1x0804
+600 400 m 1
+ 500 400 l 1x1008
+ 500 300 l 1x2008
+ 600 300 l 1x2004
+ 600 400 l 1
+600 300 m 1x2004
+ 600 200 l 1x4004
+ 700 200 l 1
+ 700 300 l 1x5002
+ 600 300 l 1x2004
+600 200 m 1
+ 500 200 l 1x4008
+ 500 100 l 1x8008
+ 600 100 l 1x8004
+ 600 200 l 1
+600 100 m 1x8004
+ 600 0 l 1x8004
+ 700 0 l 1x8002
+ 700 100 l 1x4002
+ 600 100 l 1x8004
+500 100 m 1x8008
+ 400 100 l 1
+ 400 0 l 1
+ 500 0 l 1x8014
+ 500 100 l 1x8008
+400 100 m 1
+ 400 200 l 1x4010
+ 300 200 l 1x4020
+ 300 100 l 1x8020
+ 400 100 l 1
+300 100 m 1x8020
+ 200 100 l 1
+ 200 0 l 1
+ 300 0 l 1x8050
+ 300 100 l 1x8020
+200 100 m 1
+ 200 200 l 1x4040
+ 100 200 l 1x4080
+ 100 100 l 1x8080
+ 200 100 l 1
+100 100 m 1x8080
+ 0 100 l 1x4080
+ 0 0 l 1x8080
+ 100 0 l 1x8040
+ 100 100 l 1x8080
+100 200 m 1
+ 100 300 l 1x2080
+ 0 300 l 1x1080
+ 0 200 l 1
+ 100 200 l 1
+100 300 m 1
+ 200 300 l 1x2040
+ 200 400 l 1x1040
+ 100 400 l 1x1080
+ 100 300 l 1
+100 400 m 1x1480
+ 100 500 l 1x0880
+ 0 500 l 1
+ 0 400 l 1
+ 100 400 l 1x1480
+100 500 m 1
+ 200 500 l 1x0840
+ 200 600 l 1x0440
+ 100 600 l 1x0480
+ 100 500 l 1
+100 600 m 1x0580
+ 100 700 l 1x0280
+ 0 700 l 1
+ 0 600 l 1
+ 100 600 l 1x0580
+200 500 m 1x0840
+ 200 400 l 1x1040
+ 300 400 l 1x1020
+ 300 500 l 1x0820
+ 200 500 l 1x0840
+300 500 m 1x0820
+ 400 500 l 1x0810
+ 400 600 l 1x0410
+ 300 600 l 1x0420
+ 300 500 l 1x0820
+400 500 m 1
+ 400 400 l 1x1010
+ 500 400 l 1x1008
+ 500 500 l 1x0808
+ 400 500 l 1
+400 400 m 1
+ 300 400 l 1x1020
+ 300 300 l 1x2020
+ 400 300 l 1x2010
+ 400 400 l 1
+400 300 m 1x2010
+ 400 200 l 1x4010
+ 500 200 l 1x4008
+ 500 300 l 1x2008
+ 400 300 l 1x2010
+300 300 m 1x2020
+ 200 300 l 1x2040
+ 200 200 l 1x4040
+ 300 200 l 1x4020
+ 300 300 l 1x2020
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: upblock
+Encoding: 9600 9600 164
+Width: 700
+Flags: W
+HStem: 300 500<0 700>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1
+ 700 800 l 1
+ 700 300 l 1
+ 0 300 l 1
+ 0 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2581
+Encoding: 9601 9601 165
+Width: 700
+Flags: W
+HStem: -200 100<0 700>
+LayerCount: 2
+Fore
+SplineSet
+0 -100 m 1
+ 700 -100 l 1
+ 700 -200 l 1
+ 0 -200 l 1
+ 0 -100 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2582
+Encoding: 9602 9602 166
+Width: 700
+InSpiro: 1
+Flags: W
+HStem: -200 200<0 700>
+LayerCount: 2
+Fore
+SplineSet
+0 0 m 1
+ 700 0 l 1
+ 700 -200 l 1
+ 0 -200 l 1
+ 0 0 l 1
+  Spiro
+    0 0 v
+    700 0 v
+    700 -200 v
+    0 -200 v
+    0 0 z
+  EndSpiro
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2583
+Encoding: 9603 9603 167
+Width: 700
+Flags: W
+HStem: -200 400<0 700>
+LayerCount: 2
+Fore
+SplineSet
+0 200 m 1
+ 700 200 l 1
+ 700 -200 l 1
+ 0 -200 l 1
+ 0 200 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: dnblock
+Encoding: 9604 9604 168
+Width: 700
+Flags: W
+HStem: -200 500<0 700>
+LayerCount: 2
+Fore
+SplineSet
+0 300 m 1
+ 700 300 l 1
+ 700 -200 l 1
+ 0 -200 l 1
+ 0 300 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2585
+Encoding: 9605 9605 169
+Width: 700
+Flags: W
+HStem: -200 600<0 700>
+VStem: 0 700<-200 400>
+LayerCount: 2
+Fore
+SplineSet
+0 400 m 1
+ 700 400 l 1
+ 700 -200 l 1
+ 0 -200 l 1
+ 0 400 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2586
+Encoding: 9606 9606 170
+Width: 700
+Flags: W
+HStem: -200 800<0 700>
+VStem: 0 700<-200 600>
+LayerCount: 2
+Fore
+SplineSet
+0 600 m 1
+ 700 600 l 1
+ 700 -200 l 1
+ 0 -200 l 1
+ 0 600 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2587
+Encoding: 9607 9607 171
+Width: 700
+Flags: W
+HStem: 680 20G<0 700>
+VStem: 0 700<-200 700>
+LayerCount: 2
+Fore
+SplineSet
+0 700 m 1
+ 700 700 l 1
+ 700 -200 l 1
+ 0 -200 l 1
+ 0 700 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: block
+Encoding: 9608 9608 172
+Width: 700
+Flags: W
+VStem: 0 700<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1
+ 700 800 l 1
+ 700 -200 l 1
+ 0 -200 l 1
+ 0 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2589
+Encoding: 9609 9609 173
+Width: 700
+Flags: W
+VStem: 0 600<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1
+ 600 800 l 1
+ 600 -200 l 1
+ 0 -200 l 1
+ 0 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni258A
+Encoding: 9610 9610 174
+Width: 700
+Flags: W
+VStem: 0 500<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1
+ 500 800 l 1
+ 500 -200 l 1
+ 0 -200 l 1
+ 0 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni258B
+Encoding: 9611 9611 175
+Width: 700
+Flags: W
+VStem: 0 400<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1
+ 400 800 l 1
+ 400 -200 l 1
+ 0 -200 l 1
+ 0 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: lfblock
+Encoding: 9612 9612 176
+Width: 700
+Flags: W
+VStem: 0 400<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1
+ 400 800 l 1
+ 400 -200 l 1
+ 0 -200 l 1
+ 0 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni258D
+Encoding: 9613 9613 177
+Width: 700
+Flags: W
+VStem: 0 300<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1
+ 300 800 l 1
+ 300 -200 l 1
+ 0 -200 l 1
+ 0 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni258E
+Encoding: 9614 9614 178
+Width: 700
+Flags: W
+VStem: 0 200<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1
+ 200 800 l 1
+ 200 -200 l 1
+ 0 -200 l 1
+ 0 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni258F
+Encoding: 9615 9615 179
+Width: 1000
+VStem: 0 100<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1
+ 100 800 l 1
+ 100 -200 l 1
+ 0 -200 l 1
+ 0 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: rtblock
+Encoding: 9616 9616 180
+Width: 700
+Flags: W
+VStem: 400 300<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+400 800 m 1
+ 700 800 l 1
+ 700 -200 l 1
+ 400 -200 l 1
+ 400 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: ltshade
+Encoding: 9617 9617 181
+Width: 700
+Flags: W
+HStem: -200 100<0 100 200 300> -100 100<300 400 600 700> 0 100<100 200 500 600> 100 100<400 500> 200 100<200 300 600 700> 300 100<0 100> 400 100<300 400 600 700> 500 100<100 200 500 600> 600 100<200 300> 700 100<0 100 400 500>
+VStem: 0 100<-200 -100 300 400 700 800> 100 100<0 100 500 600> 200 100<-200 -100 200 300 600 700> 300 100<-100 0 400 500> 400 100<100 200 700 800> 500 100<0 100 500 600> 600 100<-100 0 200 300 400 500>
+LayerCount: 2
+Fore
+SplineSet
+100 800 m 1x0060
+ 100 700 l 1
+ 0 700 l 1
+ 0 800 l 1
+ 100 800 l 1x0060
+500 800 m 1x0042
+ 500 700 l 1
+ 400 700 l 1
+ 400 800 l 1
+ 500 800 l 1x0042
+300 700 m 1x0088
+ 300 600 l 1x0088
+ 200 600 l 1x0110
+ 200 700 l 1
+ 300 700 l 1x0088
+200 500 m 1x0110
+ 100 500 l 1
+ 100 600 l 1
+ 200 600 l 1
+ 200 500 l 1x0110
+600 600 m 1x0101
+ 600 500 l 1x0201
+ 500 500 l 1
+ 500 600 l 1
+ 600 600 l 1x0101
+700 500 m 1x020080
+ 700 400 l 1
+ 600 400 l 1x020080
+ 600 500 l 1x0201
+ 700 500 l 1x020080
+400 500 m 1x0204
+ 400 400 l 1
+ 300 400 l 1
+ 300 500 l 1
+ 400 500 l 1x0204
+100 400 m 1x0420
+ 100 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 100 400 l 1x0420
+300 300 m 1x0808
+ 300 200 l 1
+ 200 200 l 1
+ 200 300 l 1
+ 300 300 l 1x0808
+700 300 m 1x080080
+ 700 200 l 1
+ 600 200 l 1
+ 600 300 l 1
+ 700 300 l 1x080080
+500 200 m 1x1002
+ 500 100 l 1x2002
+ 400 100 l 1
+ 400 200 l 1
+ 500 200 l 1x1002
+600 100 m 1x2001
+ 600 0 l 1x4001
+ 500 0 l 1x2001
+ 500 100 l 1x2002
+ 600 100 l 1x2001
+700 0 m 1x400080
+ 700 -100 l 1
+ 600 -100 l 1x400080
+ 600 0 l 1x4001
+ 700 0 l 1x400080
+200 100 m 1x2010
+ 200 0 l 1
+ 100 0 l 1
+ 100 100 l 1
+ 200 100 l 1x2010
+400 0 m 1x4004
+ 400 -100 l 1x4004
+ 300 -100 l 1x8008
+ 300 0 l 1
+ 400 0 l 1x4004
+300 -200 m 1x8008
+ 200 -200 l 1
+ 200 -100 l 1
+ 300 -100 l 1
+ 300 -200 l 1x8008
+100 -100 m 1x8020
+ 100 -200 l 1
+ 0 -200 l 1
+ 0 -100 l 1
+ 100 -100 l 1x8020
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: shade
+Encoding: 9618 9618 182
+Width: 700
+Flags: W
+HStem: -200 100<100 200 300 400 500 700> -100 100<0 100 200 300> 0 100<100 200 300 400 600 700> 100 100<0 100 500 600> 200 100<100 200 400 500 600 700> 300 100<0 100 300 400> 400 100<100 200 400 500> 500 100<0 100 300 400> 600 100<500 600> 700 100<0 200 300 500>
+VStem: 0 100<-100 0 100 200 300 400 500 600> 100 100<-200 -100 0 100 400 500> 200 100<-100 0 100 200 600 700> 300 100<-200 -100 300 400> 400 100<-100 0 200 300> 500 100<100 200 300 400> 600 100<0 100 200 300 500 600>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1x0068
+ 200 700 l 1
+ 0 700 l 1
+ 0 800 l 1
+ 200 800 l 1x0068
+300 700 m 1
+ 300 600 l 1
+ 400 600 l 1x014a
+ 400 500 l 1
+ 200 500 l 1x0212
+ 200 600 l 1x0288
+ 200 700 l 1
+ 300 700 l 1
+300 800 m 1x0044
+ 500 800 l 1x0045
+ 500 700 l 1x0085
+ 300 700 l 1x0049
+ 300 800 l 1x0044
+700 700 m 1x004080
+ 700 600 l 1x008080
+ 700 500 l 1
+ 600 500 l 1x010080
+ 600 600 l 1x008080
+ 500 600 l 1
+ 500 700 l 1x0081
+ 700 700 l 1x004080
+600 400 m 1x0201
+ 600 300 l 1x0a01
+ 500 300 l 1x0a02
+ 500 400 l 1x0a01
+ 400 400 l 1x0405
+ 400 500 l 1x0202
+ 600 500 l 1x010280
+ 600 400 l 1x0201
+700 300 m 1x080080
+ 700 200 l 1x080080
+ 600 200 l 1x1001
+ 600 300 l 1x0801
+ 700 300 l 1x080080
+600 100 m 1x2001
+ 500 100 l 1x1001
+ 500 200 l 1x1002
+ 600 200 l 1x1001
+ 600 100 l 1x2001
+700 100 m 1x200080
+ 700 0 l 1
+ 600 0 l 1x200080
+ 600 100 l 1x2001
+ 700 100 l 1x200080
+500 0 m 1x2002
+ 500 -100 l 1xa002
+ 400 -100 l 1xa004
+ 400 0 l 1xa002
+ 300 0 l 1x400a
+ 300 100 l 1x200a
+ 500 100 l 1x1009
+ 500 0 l 1x2002
+700 -100 m 1x800280
+ 700 -200 l 1x800280
+ 500 -200 l 1x8001
+ 500 -100 l 1
+ 700 -100 l 1x800280
+400 -200 m 1x8004
+ 300 -200 l 1x8004
+ 300 -100 l 1x8008
+ 400 -100 l 1
+ 400 -200 l 1x8004
+200 -100 m 1x8010
+ 200 0 l 1x4010
+ 300 0 l 1x4008
+ 300 -100 l 1x8008
+ 200 -100 l 1x8010
+200 -200 m 1x8010
+ 100 -200 l 1x8010
+ 100 -100 l 1x8020
+ 200 -100 l 1
+ 200 -200 l 1x8010
+0 -100 m 1x4020
+ 0 0 l 1
+ 100 0 l 1x4020
+ 100 -100 l 1x8020
+ 0 -100 l 1x4020
+100 100 m 1x2020
+ 200 100 l 1x2010
+ 200 0 l 1x4010
+ 100 0 l 1x4020
+ 100 100 l 1x2020
+0 100 m 1x1020
+ 0 200 l 1
+ 100 200 l 1x1020
+ 100 100 l 1x2020
+ 0 100 l 1x1020
+100 300 m 1x0828
+ 300 300 l 1x0424
+ 300 200 l 1
+ 300 100 l 1x2808
+ 200 100 l 1x2810
+ 200 200 l 1x2808
+ 100 200 l 1x1028
+ 100 300 l 1x0828
+0 300 m 1
+ 0 400 l 1
+ 100 400 l 1x0420
+ 100 300 l 1x0820
+ 0 300 l 1
+100 500 m 1x0220
+ 200 500 l 1
+ 200 400 l 1x0210
+ 100 400 l 1x0420
+ 100 500 l 1x0220
+0 500 m 1x0120
+ 0 600 l 1
+ 100 600 l 1x0120
+ 100 500 l 1x0220
+ 0 500 l 1x0120
+300 400 m 1x0404
+ 400 400 l 1x0404
+ 400 300 l 1x0804
+ 300 300 l 1
+ 300 400 l 1x0404
+500 300 m 1x0802
+ 500 200 l 1x1002
+ 400 200 l 1x0802
+ 400 300 l 1x0804
+ 500 300 l 1x0802
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: dkshade
+Encoding: 9619 9619 183
+Width: 700
+Flags: W
+HStem: -200 100<100 300> -100 100<500 600> 100 100<600 700> 200 100<300 400> 400 100<400 500> 500 100<100 200> 600 200<400 600> 700 100<100 300>
+VStem: 0 300<100 200 300 400> 0 100<-100 0 400 500 600 700> 600 100<-200 -100 500 600>
+LayerCount: 2
+Fore
+SplineSet
+600 800 m 1x0260
+ 600 700 l 1
+ 700 700 l 1x0160
+ 700 600 l 1x0260
+ 700 500 l 1x0460
+ 700 400 l 1
+ 700 300 l 1
+ 600 300 l 1x1860
+ 600 200 l 1
+ 700 200 l 1
+ 700 100 l 1
+ 500 100 l 1
+ 500 0 l 1
+ 700 0 l 1
+ 700 -100 l 1x6060
+ 700 -200 l 1
+ 600 -200 l 1x8060
+ 600 -100 l 1
+ 400 -100 l 1x4060
+ 400 -200 l 1
+ 0 -200 l 1x8060
+ 0 -100 l 1
+ 0 0 l 1x4060
+ 0 100 l 1x60a0
+ 0 200 l 1x10a0
+ 100 200 l 1
+ 100 300 l 1x1060
+ 0 300 l 1
+ 0 400 l 1x18a0
+ 0 500 l 1x0460
+ 0 600 l 1x0260
+ 0 700 l 1
+ 0 800 l 1x0160
+ 600 800 l 1x0260
+100 600 m 1x0560
+ 300 600 l 1x02a0
+ 300 700 l 1x01a0
+ 100 700 l 1
+ 100 600 l 1x0560
+400 500 m 1x0a20
+ 600 500 l 1x0420
+ 600 600 l 1
+ 400 600 l 1
+ 400 500 l 1x0a20
+100 400 m 1x0860
+ 200 400 l 1x0860
+ 200 500 l 1
+ 100 500 l 1x0460
+ 100 400 l 1x0860
+300 300 m 1x18a0
+ 500 300 l 1
+ 500 400 l 1
+ 300 400 l 1
+ 300 300 l 1x18a0
+300 100 m 1x20a0
+ 400 100 l 1x20a0
+ 400 200 l 1
+ 300 200 l 1x10a0
+ 300 100 l 1x20a0
+100 -100 m 1x8060
+ 300 -100 l 1x80a0
+ 300 0 l 1x40a0
+ 100 0 l 1x4060
+ 100 -100 l 1x8060
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2594
+Encoding: 9620 9620 184
+Width: 700
+Flags: W
+HStem: 700 100<0 700>
+LayerCount: 2
+Fore
+SplineSet
+0 800 m 1
+ 700 800 l 1
+ 700 700 l 1
+ 0 700 l 1
+ 0 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2595
+Encoding: 9621 9621 185
+Width: 700
+Flags: W
+VStem: 600 100<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+600 800 m 1
+ 700 800 l 1
+ 700 -200 l 1
+ 600 -200 l 1
+ 600 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: u1F34E
+Encoding: 127822 127822 186
+Width: 700
+Flags: W
+HStem: 0 21G<100 300 400 600> 200 300<0 100 600 700> 600 100<300 400> 700 100<400 500>
+VStem: 100 200<0 100 500 600> 300 100<600 700> 400 200<0 100 500 600> 400 100<700 800>
+LayerCount: 2
+Fore
+SplineSet
+500 800 m 1xd1
+ 500 700 l 1xd1
+ 400 700 l 1xe4
+ 400 800 l 1
+ 500 800 l 1xd1
+400 600 m 1xe4
+ 300 600 l 1xe8
+ 300 700 l 1
+ 400 700 l 1
+ 400 600 l 1xe4
+600 600 m 1xe2
+ 600 500 l 1
+ 700 500 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 700 200 l 1
+ 600 200 l 1
+ 600 100 l 1
+ 600 0 l 1
+ 400 0 l 1
+ 400 100 l 1
+ 300 100 l 1
+ 300 0 l 1
+ 100 0 l 1
+ 100 100 l 1
+ 100 200 l 1
+ 0 200 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 0 500 l 1
+ 100 500 l 1
+ 100 600 l 1
+ 300 600 l 1
+ 300 500 l 1
+ 400 500 l 1xea
+ 400 600 l 1xe4
+ 600 600 l 1xe2
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F34F
+Encoding: 127823 127823 187
+Width: 700
+Flags: W
+HStem: 0 100<200 300 400 500> 100 100<300 400> 200 300<0 100 600 700> 500 100<100 300 400 600> 600 100<300 400> 700 100<400 500>
+VStem: 0 100<200 500> 100 200<0 100 500 600> 100 100<100 200> 300 100<100 200 600 700> 400 100<700 800> 500 100<100 200> 600 100<200 500>
+LayerCount: 2
+Fore
+SplineSet
+500 800 m 1x0420
+ 500 700 l 1x0420
+ 400 700 l 1x0840
+ 400 800 l 1
+ 500 800 l 1x0420
+400 600 m 1x1040
+ 300 600 l 1x11
+ 300 700 l 1
+ 400 700 l 1x0840
+ 400 600 l 1x1040
+600 600 m 1x1048
+ 600 500 l 1x2048
+ 400 500 l 1x1028
+ 400 600 l 1
+ 600 600 l 1x1048
+700 500 m 1
+ 700 200 l 1x2008
+ 600 200 l 1x2010
+ 600 500 l 1
+ 700 500 l 1
+600 100 m 1x4050
+ 600 0 l 1
+ 400 0 l 1x8028
+ 400 100 l 1
+ 500 100 l 1
+ 500 200 l 1
+ 600 200 l 1xa050
+ 600 100 l 1x4050
+300 100 m 1x81
+ 300 200 l 1
+ 400 200 l 1x4040
+ 400 100 l 1x8040
+ 300 100 l 1x81
+300 0 m 1xa1
+ 100 0 l 1xa1
+ 100 100 l 1x41
+ 100 200 l 1x22
+ 200 200 l 1
+ 200 100 l 1xa080
+ 300 100 l 1
+ 300 0 l 1xa1
+0 200 m 1x22
+ 0 500 l 1
+ 100 500 l 1
+ 100 200 l 1
+ 0 200 l 1x22
+100 600 m 1x11
+ 300 600 l 1
+ 300 500 l 1x11
+ 100 500 l 1x22
+ 100 600 l 1x11
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F600
+Encoding: 128512 128512 188
+Width: 700
+Flags: W
+HStem: -100 200<200 500> 0 200<100 200 500 600> 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<100 200 500 700> 300 100<400 700> 500 100<100 200 500 700>
+CounterMasks: 1 0e
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x3e
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1x3e
+400 700 m 1
+ 400 300 l 1
+ 300 300 l 1
+ 200 300 l 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+600 700 m 1
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1
+200 200 m 1x7e
+ 200 100 l 1
+ 500 100 l 1xbe
+ 500 200 l 1
+ 600 200 l 1
+ 600 0 l 1
+ 500 0 l 1x7e
+ 500 -100 l 1
+ 200 -100 l 1xbe
+ 200 0 l 1
+ 100 0 l 1
+ 100 200 l 1
+ 200 200 l 1x7e
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: u1F603
+Encoding: 128515 128515 189
+Width: 700
+Flags: W
+HStem: -100 200<200 500> 0 200<100 200 500 600> 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<100 200 500 700> 300 100<400 700> 500 100<100 200 500 700>
+CounterMasks: 1 0e
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x3e
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1x3e
+400 700 m 1
+ 400 300 l 1
+ 300 300 l 1
+ 200 300 l 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+600 700 m 1
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1
+200 200 m 1x7e
+ 200 100 l 1
+ 500 100 l 1xbe
+ 500 200 l 1
+ 600 200 l 1
+ 600 0 l 1
+ 500 0 l 1x7e
+ 500 -100 l 1
+ 200 -100 l 1xbe
+ 200 0 l 1
+ 100 0 l 1
+ 100 200 l 1
+ 200 200 l 1x7e
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: u1F636
+Encoding: 128566 128566 190
+Width: 700
+Flags: W
+HStem: 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<500 700> 300 100<400 700> 500 100<500 700>
+CounterMasks: 1 38
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1
+400 700 m 1
+ 400 300 l 1
+ 300 300 l 1
+ 200 300 l 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+600 700 m 1
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: u1F642
+Encoding: 128578 128578 191
+Width: 700
+Flags: W
+HStem: 0 100<200 500> 100 100<100 200 500 600> 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<100 200 500 700> 300 100<400 700> 500 100<100 200 500 700>
+CounterMasks: 1 0e
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x3e
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1x3e
+400 700 m 1
+ 400 300 l 1
+ 300 300 l 1
+ 200 300 l 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+600 700 m 1
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1
+200 200 m 1x7e
+ 200 100 l 1xbe
+ 100 100 l 1
+ 100 200 l 1
+ 200 200 l 1x7e
+500 100 m 1
+ 500 0 l 1
+ 200 0 l 1
+ 200 100 l 1
+ 500 100 l 1
+500 200 m 1x7e
+ 600 200 l 1
+ 600 100 l 1x7e
+ 500 100 l 1xbe
+ 500 200 l 1x7e
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F632
+Encoding: 128562 128562 192
+Width: 700
+Flags: W
+HStem: 0 200<200 500> 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<500 700> 200 300<0 200> 300 100<400 700> 500 100<500 700>
+CounterMasks: 1 e0
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1xf0
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1xf0
+400 700 m 1xe4
+ 400 300 l 1
+ 300 300 l 1xe4
+ 200 300 l 1
+ 200 400 l 1xe8
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1xe4
+600 700 m 1xe2
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1xe2
+500 200 m 1xe8
+ 500 0 l 1
+ 200 0 l 1
+ 200 200 l 1
+ 500 200 l 1xe8
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: u1F641
+Encoding: 128577 128577 193
+Width: 700
+Flags: W
+HStem: 0 100<100 200 500 600> 100 100<200 500> 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<0 100 500 700> 300 100<400 700> 500 100<0 100 500 700>
+CounterMasks: 1 0e
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x3e
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1x3e
+400 700 m 1
+ 400 300 l 1
+ 300 300 l 1
+ 200 300 l 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+600 700 m 1
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1
+200 0 m 1xbe
+ 100 0 l 1
+ 100 100 l 1
+ 200 100 l 1
+ 200 0 l 1xbe
+500 200 m 1x7e
+ 500 100 l 1
+ 200 100 l 1xbe
+ 200 200 l 1
+ 500 200 l 1x7e
+500 0 m 1
+ 500 100 l 1
+ 600 100 l 1
+ 600 0 l 1
+ 500 0 l 1
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F643
+Encoding: 128579 128579 194
+Width: 700
+Flags: W
+HStem: 0 200<100 200 500 600> 300 100<200 300> 500 100<100 200 500 600> 600 100<200 500>
+VStem: 100 100<0 200 500 600> 300 100<0 300> 500 100<0 200 500 600>
+CounterMasks: 1 0e
+LayerCount: 2
+Fore
+SplineSet
+100 0 m 1xce
+ 100 200 l 1
+ 200 200 l 1
+ 200 0 l 1
+ 100 0 l 1xce
+300 0 m 1
+ 300 300 l 1
+ 200 300 l 1
+ 200 400 l 1
+ 300 400 l 1
+ 400 400 l 1
+ 400 0 l 1
+ 300 0 l 1
+500 0 m 1
+ 500 200 l 1
+ 600 200 l 1
+ 600 0 l 1
+ 500 0 l 1
+100 500 m 1xee
+ 100 600 l 1
+ 200 600 l 1
+ 200 500 l 1
+ 100 500 l 1xee
+200 600 m 1
+ 200 700 l 1
+ 500 700 l 1xde
+ 500 600 l 1
+ 200 600 l 1
+500 600 m 1xee
+ 600 600 l 1
+ 600 500 l 1
+ 500 500 l 1
+ 500 600 l 1xee
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F62E
+Encoding: 128558 128558 195
+Width: 700
+Flags: W
+HStem: 0 200<200 500> 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<500 700> 200 300<0 200> 300 100<400 700> 500 100<500 700>
+CounterMasks: 1 e0
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1xf0
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1xf0
+400 700 m 1xe4
+ 400 300 l 1
+ 300 300 l 1xe4
+ 200 300 l 1
+ 200 400 l 1xe8
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1xe4
+600 700 m 1xe2
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1xe2
+500 200 m 1xe8
+ 500 0 l 1
+ 200 0 l 1
+ 200 200 l 1
+ 500 200 l 1xe8
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: u1F609
+Encoding: 128521 128521 196
+Width: 700
+Flags: W
+HStem: -100 200<200 500> 0 200<100 200 500 600> 300 100<200 300> 500 100<500 700> 680 20G<100 200 300 400>
+VStem: 100 100<100 200 500 700> 300 100<400 700> 500 100<100 200>
+CounterMasks: 1 07
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x3f
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1x3f
+400 700 m 1
+ 400 300 l 1
+ 300 300 l 1
+ 200 300 l 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+700 600 m 1
+ 700 500 l 1
+ 500 500 l 1
+ 500 600 l 1
+ 700 600 l 1
+200 200 m 1x7f
+ 200 100 l 1
+ 500 100 l 1xbf
+ 500 200 l 1
+ 600 200 l 1
+ 600 0 l 1
+ 500 0 l 1x7f
+ 500 -100 l 1
+ 200 -100 l 1xbf
+ 200 0 l 1
+ 100 0 l 1
+ 100 200 l 1
+ 200 200 l 1x7f
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: u1F610
+Encoding: 128528 128528 197
+Width: 700
+Flags: W
+HStem: 0 100<200 500> 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<500 700> 300 100<400 700> 500 100<500 700>
+CounterMasks: 1 1c
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1
+400 700 m 1
+ 400 300 l 1
+ 300 300 l 1
+ 200 300 l 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+600 700 m 1
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1
+500 100 m 1
+ 500 0 l 1
+ 200 0 l 1
+ 200 100 l 1
+ 500 100 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: u1F61E
+Encoding: 128542 128542 198
+Width: 700
+Flags: W
+HStem: -100 100<100 200 500 600> 0 100<200 500> 200 100<200 300> 400 100<0 200 500 700>
+VStem: 100 100<-100 0> 300 100<300 500> 500 100<-100 0>
+CounterMasks: 1 0e
+LayerCount: 2
+Fore
+SplineSet
+200 500 m 1x3e
+ 200 400 l 1
+ 0 400 l 1
+ 0 500 l 1
+ 200 500 l 1x3e
+400 500 m 1
+ 400 200 l 1
+ 300 200 l 1
+ 200 200 l 1
+ 200 300 l 1
+ 300 300 l 1
+ 300 500 l 1
+ 400 500 l 1
+700 500 m 1
+ 700 400 l 1
+ 500 400 l 1
+ 500 500 l 1
+ 700 500 l 1
+200 -100 m 1xbe
+ 100 -100 l 1
+ 100 0 l 1
+ 200 0 l 1
+ 200 -100 l 1xbe
+500 100 m 1x7e
+ 500 0 l 1
+ 200 0 l 1xbe
+ 200 100 l 1
+ 500 100 l 1x7e
+500 -100 m 1
+ 500 0 l 1
+ 600 0 l 1
+ 600 -100 l 1
+ 500 -100 l 1
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F611
+Encoding: 128529 128529 199
+Width: 700
+Flags: W
+HStem: 0 100<100 600> 300 100<200 300> 600 100<0 200 500 700>
+VStem: 300 100<400 700>
+CounterMasks: 1 e0
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1
+ 200 600 l 1
+ 0 600 l 1
+ 0 700 l 1
+ 200 700 l 1
+200 300 m 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+ 400 300 l 1
+ 200 300 l 1
+700 700 m 1
+ 700 600 l 1
+ 500 600 l 1
+ 500 700 l 1
+ 700 700 l 1
+600 100 m 1
+ 600 0 l 1
+ 100 0 l 1
+ 100 100 l 1
+ 600 100 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: u1F612
+Encoding: 128530 128530 200
+Width: 700
+Flags: W
+HStem: 0 100<100 200> 100 100<200 500> 300 100<200 300> 500 200<100 200 600 700> 600 100<0 100 500 600>
+VStem: 100 100<0 100 500 600> 300 100<400 700> 600 100<500 600>
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x37
+ 200 500 l 1
+ 100 500 l 1x37
+ 100 600 l 1
+ 0 600 l 1
+ 0 700 l 1x2f
+ 200 700 l 1x37
+200 300 m 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1x2f
+ 400 300 l 1
+ 200 300 l 1
+700 700 m 1x37
+ 700 500 l 1
+ 600 500 l 1x37
+ 600 600 l 1
+ 500 600 l 1
+ 500 700 l 1x2f
+ 700 700 l 1x37
+200 0 m 1xa7
+ 100 0 l 1
+ 100 100 l 1
+ 200 100 l 1
+ 200 0 l 1xa7
+500 200 m 1x67
+ 500 100 l 1x67
+ 200 100 l 1xa7
+ 200 200 l 1
+ 500 200 l 1x67
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F615
+Encoding: 128533 128533 201
+Width: 700
+Flags: W
+HStem: 0 100<100 200> 100 100<200 500> 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<0 100 500 700> 300 100<400 700> 500 100<500 700>
+CounterMasks: 1 0e
+LayerCount: 2
+Fore
+SplineSet
+100 700 m 1x3e
+ 200 700 l 1
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1x3e
+200 300 m 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+ 400 300 l 1
+ 200 300 l 1
+600 500 m 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1
+ 600 500 l 1
+200 0 m 1xbe
+ 100 0 l 1
+ 100 100 l 1
+ 200 100 l 1
+ 200 0 l 1xbe
+500 200 m 1x7e
+ 500 100 l 1x7e
+ 200 100 l 1xbe
+ 200 200 l 1
+ 500 200 l 1x7e
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F60F
+Encoding: 128527 128527 202
+Width: 700
+Flags: W
+HStem: 0 100<200 500> 100 100<500 600> 300 100<200 300> 500 200<100 200 600 700> 600 100<0 100 500 600>
+VStem: 100 100<500 600> 300 100<400 700> 500 100<100 200> 600 100<500 600>
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x36
+ 200 500 l 1
+ 100 500 l 1x36
+ 100 600 l 1
+ 0 600 l 1
+ 0 700 l 1x2e
+ 200 700 l 1x36
+200 300 m 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1x2e
+ 400 300 l 1
+ 200 300 l 1
+700 700 m 1x3680
+ 700 500 l 1
+ 600 500 l 1x3680
+ 600 600 l 1x2e80
+ 500 600 l 1
+ 500 700 l 1x2f
+ 700 700 l 1x3680
+500 100 m 1xa7
+ 500 200 l 1
+ 600 200 l 1
+ 600 100 l 1x67
+ 500 100 l 1xa7
+500 100 m 1xa7
+ 500 0 l 1
+ 200 0 l 1
+ 200 100 l 1
+ 500 100 l 1xa7
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F620
+Encoding: 128544 128544 203
+Width: 700
+Flags: W
+HStem: 0 100<100 200 500 600> 100 100<200 500> 300 100<200 300> 500 200<100 200 500 600> 600 100<0 100 600 700>
+VStem: 100 100<0 100 500 600> 300 100<400 600> 500 100<0 100 500 600>
+CounterMasks: 1 07
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x37
+ 200 500 l 1
+ 100 500 l 1x37
+ 100 600 l 1
+ 0 600 l 1
+ 0 700 l 1x2f
+ 200 700 l 1x37
+200 300 m 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 600 l 1
+ 400 600 l 1x2f
+ 400 300 l 1
+ 200 300 l 1
+700 700 m 1
+ 700 600 l 1
+ 600 600 l 1x2f
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1x37
+ 700 700 l 1
+200 0 m 1xa7
+ 100 0 l 1
+ 100 100 l 1
+ 200 100 l 1
+ 200 0 l 1xa7
+500 200 m 1x67
+ 500 100 l 1
+ 200 100 l 1xa7
+ 200 200 l 1
+ 500 200 l 1x67
+500 0 m 1
+ 500 100 l 1
+ 600 100 l 1
+ 600 0 l 1
+ 500 0 l 1
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F626
+Encoding: 128550 128550 204
+Width: 700
+Flags: W
+HStem: 0 200<200 500> 0 100<100 200 500 600> 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<500 700> 300 100<400 700> 500 100<500 700>
+CounterMasks: 1 0e
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x3e
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1x3e
+200 300 m 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+ 400 300 l 1
+ 200 300 l 1
+600 700 m 1
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1
+500 200 m 1xbe
+ 500 100 l 1
+ 600 100 l 1
+ 600 0 l 1
+ 100 0 l 1
+ 100 100 l 1
+ 200 100 l 1x7e
+ 200 200 l 1
+ 500 200 l 1xbe
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni231A
+Encoding: 8986 8986 205
+Width: 700
+Flags: W
+HStem: 0 200<200 500> 200 300<100 200 500 600> 300 100<200 300> 500 200<200 300 400 500>
+VStem: 100 100<200 300 400 500> 200 300<0 200 500 700> 300 100<400 500> 500 100<200 500>
+LayerCount: 2
+Fore
+SplineSet
+200 300 m 1x3a
+ 200 200 l 1xba
+ 100 200 l 1
+ 100 500 l 1
+ 200 500 l 1x4a
+ 200 400 l 1
+ 300 400 l 1
+ 300 500 l 1x3a
+ 200 500 l 1x4a
+ 200 700 l 1
+ 500 700 l 1x14
+ 500 500 l 1x44
+ 400 500 l 1
+ 400 300 l 1
+ 200 300 l 1x3a
+600 500 m 1x41
+ 600 200 l 1x41
+ 500 200 l 1x84
+ 500 500 l 1x44
+ 600 500 l 1x41
+500 0 m 1x84
+ 200 0 l 1x84
+ 200 200 l 1x88
+ 500 200 l 1
+ 500 0 l 1x84
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F4BE
+Encoding: 128190 128190 206
+Width: 700
+Flags: W
+HStem: 0 100<200 500> 200 100<200 500> 400 100<300 400> 600 100<100 200 300 400 500 600>
+VStem: 0 100<300 600> 200 100<500 600> 400 100<500 600> 600 100<300 600>
+LayerCount: 2
+Fore
+SplineSet
+600 700 m 1
+ 600 600 l 1
+ 500 600 l 1
+ 500 400 l 1
+ 400 400 l 1
+ 300 400 l 1
+ 200 400 l 1
+ 200 600 l 1
+ 100 600 l 1
+ 100 300 l 1
+ 200 300 l 1
+ 500 300 l 1
+ 600 300 l 1
+ 600 600 l 1
+ 700 600 l 1
+ 700 0 l 1
+ 600 0 l 1
+ 100 0 l 1
+ 0 0 l 1
+ 0 600 l 1
+ 0 700 l 1
+ 600 700 l 1
+300 500 m 1
+ 400 500 l 1
+ 400 600 l 1
+ 300 600 l 1
+ 300 500 l 1
+200 100 m 1
+ 500 100 l 1
+ 500 200 l 1
+ 200 200 l 1
+ 200 100 l 1
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: frownface
+Encoding: 9785 9785 207
+Width: 700
+Flags: W
+HStem: 0 100<100 200 500 600> 100 100<200 500> 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<0 100 500 700> 300 100<400 700> 500 100<0 100 500 700>
+CounterMasks: 1 0e
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x3e
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1x3e
+200 300 m 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+ 400 300 l 1
+ 200 300 l 1
+600 700 m 1
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1
+200 0 m 1xbe
+ 100 0 l 1
+ 100 100 l 1
+ 200 100 l 1
+ 200 0 l 1xbe
+500 200 m 1x7e
+ 500 100 l 1
+ 200 100 l 1xbe
+ 200 200 l 1
+ 500 200 l 1x7e
+500 0 m 1
+ 500 100 l 1
+ 600 100 l 1
+ 600 0 l 1
+ 500 0 l 1
+EndSplineSet
+Validated: 5
+Ligature2: "'liga' Standard Ligatures in Latin lookup 0-1" colon parenleft
+EndChar
+
+StartChar: smileface
+Encoding: 9786 9786 208
+Width: 700
+Flags: W
+HStem: 0 100<200 500> 100 100<100 200 500 600> 300 100<200 300> 500 200<100 200 500 600>
+VStem: 100 100<100 200 500 700> 300 100<400 700> 500 100<100 200 500 700>
+CounterMasks: 1 0e
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x3e
+ 200 500 l 1
+ 100 500 l 1
+ 100 700 l 1
+ 200 700 l 1x3e
+200 300 m 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 700 l 1
+ 400 700 l 1
+ 400 300 l 1
+ 200 300 l 1
+600 700 m 1
+ 600 500 l 1
+ 500 500 l 1
+ 500 700 l 1
+ 600 700 l 1
+200 200 m 1x7e
+ 200 100 l 1xbe
+ 100 100 l 1
+ 100 200 l 1
+ 200 200 l 1x7e
+500 100 m 1
+ 500 0 l 1
+ 200 0 l 1
+ 200 100 l 1
+ 500 100 l 1
+500 200 m 1x7e
+ 600 200 l 1
+ 600 100 l 1x7e
+ 500 100 l 1xbe
+ 500 200 l 1x7e
+EndSplineSet
+Validated: 5
+Ligature2: "'liga' Standard Ligatures in Latin lookup 0-1" colon parenright
+EndChar
+
+StartChar: uni23F3
+Encoding: 9203 9203 209
+Width: 700
+Flags: W
+HStem: 0 200<100 200 300 400 500 600> 0 100<0 100 200 300 400 500 600 700> 200 100<200 300 400 500> 500 100<200 300 400 500> 600 200<100 200 500 600> 700 100<0 100 200 500 600 700>
+VStem: 100 100<100 200 600 700> 200 100<200 300 500 600> 300 100<100 200 300 500> 400 100<200 300 500 600> 500 100<100 200 600 700>
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x1620
+ 200 600 l 1x1620
+ 300 600 l 1
+ 300 500 l 1x15
+ 400 500 l 1x1480
+ 400 600 l 1
+ 500 600 l 1x1440
+ 500 700 l 1
+ 200 700 l 1x1620
+300 300 m 1x21
+ 300 200 l 1x81
+ 400 200 l 1x8080
+ 400 300 l 1x2080
+ 300 300 l 1x21
+400 200 m 1x8080
+ 400 100 l 1
+ 500 100 l 1x40a0
+ 500 200 l 1x8040
+ 400 200 l 1x8080
+300 200 m 1x81
+ 200 200 l 1x82
+ 200 100 l 1
+ 300 100 l 1x4280
+ 300 200 l 1x81
+0 800 m 1x06
+ 700 800 l 1
+ 700 700 l 1
+ 600 700 l 1x0620
+ 600 600 l 1x0a20
+ 500 600 l 1
+ 500 500 l 1x1040
+ 400 500 l 1
+ 400 300 l 1x3080
+ 500 300 l 1x3040
+ 500 200 l 1x8040
+ 600 200 l 1x8020
+ 600 100 l 1
+ 700 100 l 1
+ 700 0 l 1
+ 0 0 l 1
+ 0 100 l 1
+ 100 100 l 1x4220
+ 100 200 l 1
+ 200 200 l 1x8220
+ 200 300 l 1
+ 300 300 l 1
+ 300 500 l 1
+ 200 500 l 1x31
+ 200 600 l 1x32
+ 100 600 l 1x0a
+ 100 700 l 1
+ 0 700 l 1
+ 0 800 l 1x06
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: uni23F1
+Encoding: 9201 9201 210
+Width: 700
+Flags: W
+HStem: 0 200<200 500> 200 300<100 200 500 600> 300 100<200 300> 500 200<200 300 400 500>
+VStem: 100 100<200 300 400 500> 200 300<0 200 500 700> 300 100<400 500> 500 100<200 500>
+LayerCount: 2
+Fore
+SplineSet
+200 300 m 1x3a
+ 200 200 l 1xba
+ 100 200 l 1
+ 100 500 l 1
+ 200 500 l 1x4a
+ 200 400 l 1
+ 300 400 l 1
+ 300 500 l 1x3a
+ 200 500 l 1x4a
+ 200 700 l 1
+ 500 700 l 1x14
+ 500 500 l 1x44
+ 400 500 l 1
+ 400 300 l 1
+ 200 300 l 1x3a
+600 500 m 1x41
+ 600 200 l 1x41
+ 500 200 l 1x84
+ 500 500 l 1x44
+ 600 500 l 1x41
+500 0 m 1x84
+ 200 0 l 1x84
+ 200 200 l 1x88
+ 500 200 l 1
+ 500 0 l 1x84
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F5AA
+Encoding: 128426 128426 211
+Width: 700
+Flags: W
+HStem: 0 100<200 500> 200 100<200 500> 400 100<300 400> 600 100<100 200 300 400 500 600>
+VStem: 0 100<300 600> 200 100<500 600> 400 100<500 600> 600 100<300 600>
+LayerCount: 2
+Fore
+SplineSet
+600 700 m 1
+ 600 600 l 1
+ 500 600 l 1
+ 500 400 l 1
+ 400 400 l 1
+ 300 400 l 1
+ 200 400 l 1
+ 200 600 l 1
+ 100 600 l 1
+ 100 300 l 1
+ 200 300 l 1
+ 500 300 l 1
+ 600 300 l 1
+ 600 600 l 1
+ 700 600 l 1
+ 700 0 l 1
+ 600 0 l 1
+ 100 0 l 1
+ 0 0 l 1
+ 0 600 l 1
+ 0 700 l 1
+ 600 700 l 1
+300 500 m 1
+ 400 500 l 1
+ 400 600 l 1
+ 300 600 l 1
+ 300 500 l 1
+200 100 m 1
+ 500 100 l 1
+ 500 200 l 1
+ 200 200 l 1
+ 200 100 l 1
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: u1F4A3
+Encoding: 128163 128163 212
+Width: 700
+Flags: W
+HStem: 0 21G<200 500> 100 300<100 200 500 600> 600 100<400 600>
+VStem: 200 300<0 100 400 500>
+LayerCount: 2
+Fore
+SplineSet
+600 700 m 1
+ 600 600 l 1
+ 400 600 l 1
+ 400 700 l 1
+ 600 700 l 1
+400 500 m 1
+ 500 500 l 1
+ 500 400 l 1
+ 600 400 l 1
+ 600 300 l 1
+ 600 200 l 1
+ 600 100 l 1
+ 500 100 l 1
+ 500 0 l 1
+ 200 0 l 1
+ 200 100 l 1
+ 100 100 l 1
+ 100 200 l 1
+ 100 300 l 1
+ 100 400 l 1
+ 200 400 l 1
+ 200 500 l 1
+ 300 500 l 1
+ 300 600 l 1
+ 400 600 l 1
+ 400 500 l 1
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: uni2318
+Encoding: 8984 8984 213
+Width: 700
+Flags: W
+HStem: 0 100<100 200 500 600> 100 100<0 100 600 700> 200 100<100 200 300 400 500 600> 400 100<100 200 300 400 500 600> 500 100<0 100 600 700> 600 100<100 200 500 600>
+VStem: 0 100<100 200 500 600> 100 100<0 100 600 700> 200 100<100 200 300 400 500 600> 400 100<100 200 300 400 500 600> 500 100<0 100 600 700> 600 100<100 200 500 600>
+LayerCount: 2
+Fore
+SplineSet
+200 700 m 1x05
+ 200 600 l 1x05
+ 100 600 l 1x0a
+ 100 700 l 1
+ 200 700 l 1x05
+300 600 m 1x3480
+ 300 500 l 1
+ 400 500 l 1
+ 400 600 l 1
+ 500 600 l 1
+ 500 500 l 1
+ 600 500 l 1
+ 600 400 l 1
+ 500 400 l 1
+ 500 300 l 1
+ 600 300 l 1x34d0
+ 600 200 l 1x40d0
+ 500 200 l 1
+ 500 100 l 1xa0d0
+ 400 100 l 1x40d0
+ 400 200 l 1
+ 300 200 l 1x20d0
+ 300 100 l 1x40d0
+ 200 100 l 1x81
+ 200 200 l 1xa080
+ 100 200 l 1x4280
+ 100 300 l 1x21
+ 200 300 l 1
+ 200 400 l 1x3080
+ 100 400 l 1x31
+ 100 500 l 1
+ 200 500 l 1x3280
+ 200 600 l 1x35
+ 300 600 l 1x3480
+500 700 m 1x0420
+ 600 700 l 1x0420
+ 600 600 l 1x0820
+ 500 600 l 1x0440
+ 500 700 l 1x0420
+700 600 m 1x0810
+ 700 500 l 1x0810
+ 600 500 l 1x1010
+ 600 600 l 1x0820
+ 700 600 l 1x0810
+700 200 m 1x4010
+ 700 100 l 1x4010
+ 600 100 l 1x8020
+ 600 200 l 1
+ 700 200 l 1x4010
+600 0 m 1x8020
+ 500 0 l 1x8020
+ 500 100 l 1x8040
+ 600 100 l 1
+ 600 0 l 1x8020
+200 0 m 1x81
+ 100 0 l 1x81
+ 100 100 l 1x82
+ 200 100 l 1
+ 200 0 l 1x81
+0 100 m 1x42
+ 0 200 l 1
+ 100 200 l 1x42
+ 100 100 l 1x82
+ 0 100 l 1x42
+0 500 m 1x0a
+ 0 600 l 1
+ 100 600 l 1x0a
+ 100 500 l 1x12
+ 0 500 l 1x0a
+300 300 m 1x30c0
+ 400 300 l 1
+ 400 400 l 1
+ 300 400 l 1
+ 300 300 l 1x30c0
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: uniE622
+Encoding: 58914 58914 214
+Width: 700
+Flags: W
+HStem: 0 100<400 600> 300 100<100 300> 500 100<200 300> 700 100<100 400>
+VStem: 0 100<400 700> 300 100<-200 0 100 300 400 500> 600 100<-200 0 100 300>
+CounterMasks: 1 0e
+LayerCount: 2
+Fore
+SplineSet
+400 800 m 1
+ 400 700 l 1
+ 100 700 l 1
+ 100 400 l 1
+ 300 400 l 1
+ 300 500 l 1
+ 200 500 l 1
+ 200 600 l 1
+ 400 600 l 1
+ 400 100 l 1
+ 600 100 l 1
+ 600 300 l 1
+ 700 300 l 1
+ 700 -200 l 1
+ 600 -200 l 1
+ 600 0 l 1
+ 400 0 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1
+ 0 300 l 1
+ 0 800 l 1
+ 400 800 l 1
+EndSplineSet
+Validated: 1
+Comment: "Copyright (C) 2026, Gary Hammock"
+EndChar
+
+StartChar: u1F4A4
+Encoding: 128164 128164 215
+Width: 700
+Flags: W
+HStem: -100 100<0 100 200 400> 200 100<0 200 300 400> 400 100<300 400 500 700> 700 100<300 500 600 700>
+VStem: 100 100<0 100> 400 100<500 600>
+LayerCount: 2
+Fore
+SplineSet
+700 800 m 1
+ 700 700 l 1
+ 600 700 l 1
+ 600 600 l 1
+ 500 600 l 1
+ 500 700 l 1
+ 300 700 l 1
+ 300 800 l 1
+ 700 800 l 1
+500 500 m 1
+ 700 500 l 1
+ 700 400 l 1
+ 300 400 l 1
+ 300 500 l 1
+ 400 500 l 1
+ 400 600 l 1
+ 500 600 l 1
+ 500 500 l 1
+400 300 m 1
+ 400 200 l 1
+ 300 200 l 1
+ 300 100 l 1
+ 200 100 l 1
+ 200 200 l 1
+ 0 200 l 1
+ 0 300 l 1
+ 400 300 l 1
+200 0 m 1
+ 400 0 l 1
+ 400 -100 l 1
+ 0 -100 l 1
+ 0 0 l 1
+ 100 0 l 1
+ 100 100 l 1
+ 200 100 l 1
+ 200 0 l 1
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: uni0308
+Encoding: 776 776 216
+Width: 700
+Flags: W
+HStem: 500 100<200 300 400 500>
+VStem: 200 100<500 600> 400 100<500 600>
+AnchorPoint: "top" 350 500 mark 0
+LayerCount: 2
+Fore
+SplineSet
+300 600 m 1
+ 300 500 l 1
+ 200 500 l 1
+ 200 600 l 1
+ 300 600 l 1
+500 600 m 1
+ 500 500 l 1
+ 400 500 l 1
+ 400 600 l 1
+ 500 600 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: adieresis
+Encoding: 228 228 217
+Width: 700
+HStem: 0 100<200 500> 200 100<200 500> 400 100<200 500> 600 100<200 300 400 500>
+VStem: 100 100<100 200> 200 100<600 700> 400 100<600 700> 500 100<100 200 300 400>
+LayerCount: 2
+Fore
+Refer: 216 776 N 1 0 0 1 0 100 2
+Refer: 73 97 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: edieresis
+Encoding: 235 235 218
+Width: 700
+HStem: 0 100<200 600> 200 100<200 500> 400 100<200 500> 560 100<200 300 400 500>
+VStem: 100 100<100 200 300 400> 200 100<560 660> 400 100<560 660> 500 100<300 400>
+LayerCount: 2
+Fore
+Refer: 216 776 N 1 0 0 1 0 60 2
+Refer: 10 101 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: odieresis
+Encoding: 246 246 219
+Width: 700
+HStem: 0 100<200 500> 100 300<100 200 500 600> 400 100<200 500> 560 100<200 300 400 500>
+VStem: 100 100<100 400> 200 100<560 660> 200 300<0 100 400 500> 400 100<560 660> 500 100<100 400>
+LayerCount: 2
+Fore
+Refer: 216 776 N 1 0 0 1 0 60 2
+Refer: 79 111 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: udieresis
+Encoding: 252 252 220
+Width: 700
+HStem: 0 100<200 400> 100 100<400 500> 560 100<200 300 400 500>
+VStem: 100 100<100 500> 200 100<560 660> 400 100<560 660> 500 100<0 100 200 500>
+LayerCount: 2
+Fore
+Refer: 216 776 N 1 0 0 1 0 60 2
+Refer: 82 117 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: ydieresis
+Encoding: 255 255 221
+Width: 700
+HStem: -100 100<200 500> 100 100<200 500> 560 100<200 300 400 500>
+VStem: 100 100<200 500> 200 100<560 660> 400 100<560 660> 500 100<0 100 200 500>
+LayerCount: 2
+Fore
+Refer: 216 776 N 1 0 0 1 0 60 2
+Refer: 89 121 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: gravecomb
+Encoding: 768 768 222
+Width: 700
+Flags: W
+HStem: 500 100<300 400> 600 100<200 300>
+VStem: 200 100<600 700> 300 100<500 600>
+AnchorPoint: "top" 350 500 mark 0
+LayerCount: 2
+Fore
+SplineSet
+300 700 m 1x60
+ 300 600 l 1xa0
+ 200 600 l 1
+ 200 700 l 1
+ 300 700 l 1x60
+400 600 m 1x90
+ 400 500 l 1
+ 300 500 l 1x90
+ 300 600 l 1xa0
+ 400 600 l 1x90
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: agrave
+Encoding: 224 224 223
+Width: 700
+HStem: 0 100<200 500> 200 100<200 500> 400 100<200 500> 600 100<300 400> 700 100<200 300>
+VStem: 100 100<100 200> 200 100<700 800> 300 100<600 700> 500 100<100 200 300 400>
+LayerCount: 2
+Fore
+Refer: 222 768 N 1 0 0 1 0 100 2
+Refer: 73 97 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: egrave
+Encoding: 232 232 224
+Width: 700
+HStem: 0 100<200 600> 200 100<200 500> 400 100<200 500> 560 100<300 400> 660 100<200 300>
+VStem: 100 100<100 200 300 400> 200 100<660 760> 300 100<560 660> 500 100<300 400>
+LayerCount: 2
+Fore
+Refer: 222 768 N 1 0 0 1 0 60 2
+Refer: 10 101 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: ograve
+Encoding: 242 242 225
+Width: 700
+HStem: 0 100<200 500> 100 300<100 200 500 600> 400 100<200 500> 560 100<300 400> 660 100<200 300>
+VStem: 100 100<100 400> 200 100<660 760> 200 300<0 100 400 500> 300 100<560 660> 500 100<100 400>
+LayerCount: 2
+Fore
+Refer: 222 768 N 1 0 0 1 0 60 2
+Refer: 79 111 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: ugrave
+Encoding: 249 249 226
+Width: 700
+HStem: 0 100<200 400> 100 100<400 500> 560 100<300 400> 660 100<200 300>
+VStem: 100 100<100 500> 200 100<660 760> 300 100<560 660> 500 100<0 100 200 500>
+LayerCount: 2
+Fore
+Refer: 222 768 N 1 0 0 1 0 60 2
+Refer: 82 117 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: acutecomb
+Encoding: 769 769 227
+Width: 700
+Flags: W
+HStem: 500 100<300 400> 600 100<400 500>
+VStem: 300 100<500 600> 400 100<600 700>
+AnchorPoint: "top" 350 500 mark 0
+LayerCount: 2
+Fore
+SplineSet
+500 700 m 1x50
+ 500 600 l 1x50
+ 400 600 l 1xa0
+ 400 700 l 1
+ 500 700 l 1x50
+400 500 m 1xa0
+ 300 500 l 1
+ 300 600 l 1
+ 400 600 l 1
+ 400 500 l 1xa0
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: uni0302
+Encoding: 770 770 228
+Width: 700
+Flags: W
+HStem: 500 100<200 300 400 500> 600 100<300 400>
+VStem: 200 100<500 600> 300 100<600 700> 400 100<500 600>
+AnchorPoint: "top" 350 500 mark 0
+LayerCount: 2
+Fore
+SplineSet
+400 700 m 1x50
+ 400 600 l 1x90
+ 300 600 l 1xa0
+ 300 700 l 1
+ 400 700 l 1x50
+500 600 m 1x88
+ 500 500 l 1
+ 400 500 l 1x88
+ 400 600 l 1x90
+ 500 600 l 1x88
+300 500 m 1xa0
+ 200 500 l 1
+ 200 600 l 1
+ 300 600 l 1
+ 300 500 l 1xa0
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: uni0237
+Encoding: 567 567 229
+Width: 700
+Flags: W
+HStem: -100 100<200 400> 0 100<100 200> 400 100<300 400>
+VStem: 100 100<0 100> 400 100<0 400>
+LayerCount: 2
+Fore
+SplineSet
+500 500 m 1xb8
+ 500 0 l 1x78
+ 400 0 l 1
+ 400 400 l 1
+ 300 400 l 1
+ 300 500 l 1
+ 500 500 l 1xb8
+400 -100 m 1xb8
+ 200 -100 l 1
+ 200 0 l 1
+ 400 0 l 1
+ 400 -100 l 1xb8
+100 0 m 1x78
+ 100 100 l 1
+ 200 100 l 1x78
+ 200 0 l 1xb8
+ 100 0 l 1x78
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: dotlessi
+Encoding: 305 305 230
+Width: 700
+Flags: W
+HStem: 0 100<200 300 400 500> 400 100<200 300>
+VStem: 300 100<100 400>
+LayerCount: 2
+Fore
+SplineSet
+400 500 m 1
+ 400 100 l 1
+ 500 100 l 1
+ 500 0 l 1
+ 200 0 l 1
+ 200 100 l 1
+ 300 100 l 1
+ 300 400 l 1
+ 200 400 l 1
+ 200 500 l 1
+ 400 500 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: igrave
+Encoding: 236 236 231
+Width: 700
+HStem: 0 100<200 300 400 500> 400 100<200 300> 560 100<300 400> 660 100<200 300>
+VStem: 200 100<660 760> 300 100<100 400 560 660>
+LayerCount: 2
+Fore
+Refer: 222 768 N 1 0 0 1 0 60 2
+Refer: 230 305 N 1 0 0 1 0 0 3
+Validated: 5
+Decomposition: "+ATEDAAAA"
+EndChar
+
+StartChar: iacute
+Encoding: 237 237 232
+Width: 700
+HStem: 0 100<200 300 400 500> 400 100<200 300> 560 100<300 400> 660 100<400 500>
+VStem: 300 100<100 400 560 660> 400 100<660 760>
+LayerCount: 2
+Fore
+Refer: 227 769 N 1 0 0 1 0 60 2
+Refer: 230 305 N 1 0 0 1 0 0 3
+Validated: 5
+Decomposition: "+ATEDAQAA"
+EndChar
+
+StartChar: icircumflex
+Encoding: 238 238 233
+Width: 700
+HStem: 0 100<200 300 400 500> 400 100<200 300> 560 100<200 300 400 500> 660 100<300 400>
+VStem: 200 100<560 660> 300 100<100 400 660 760> 400 100<560 660>
+LayerCount: 2
+Fore
+Refer: 228 770 N 1 0 0 1 0 60 2
+Refer: 230 305 N 1 0 0 1 0 0 3
+Validated: 5
+Decomposition: "+ATEDAgAA"
+EndChar
+
+StartChar: idieresis
+Encoding: 239 239 234
+Width: 700
+HStem: 0 100<200 300 400 500> 400 100<200 300> 560 100<200 300 400 500>
+VStem: 200 100<560 660> 300 100<100 400> 400 100<560 660>
+LayerCount: 2
+Fore
+Refer: 216 776 N 1 0 0 1 0 60 2
+Refer: 230 305 N 1 0 0 1 0 0 3
+Validated: 1
+Decomposition: "+ATEDCAAA"
+EndChar
+
+StartChar: eacute
+Encoding: 233 233 235
+Width: 700
+HStem: 0 100<200 600> 200 100<200 500> 400 100<200 500> 560 100<300 400> 660 100<400 500>
+VStem: 100 100<100 200 300 400> 300 100<560 660> 400 100<660 760> 500 100<300 400>
+LayerCount: 2
+Fore
+Refer: 227 769 N 1 0 0 1 0 60 2
+Refer: 10 101 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: ecircumflex
+Encoding: 234 234 236
+Width: 700
+HStem: 0 100<200 600> 200 100<200 500> 400 100<200 500> 560 100<200 300 400 500> 660 100<300 400>
+VStem: 100 100<100 200 300 400> 200 100<560 660> 300 100<660 760> 400 100<560 660> 500 100<300 400>
+LayerCount: 2
+Fore
+Refer: 228 770 N 1 0 0 1 0 60 2
+Refer: 10 101 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: uacute
+Encoding: 250 250 237
+Width: 700
+HStem: 0 100<200 400> 100 100<400 500> 560 100<300 400> 660 100<400 500>
+VStem: 100 100<100 500> 300 100<560 660> 400 100<660 760> 500 100<0 100 200 500>
+LayerCount: 2
+Fore
+Refer: 227 769 N 1 0 0 1 0 60 2
+Refer: 82 117 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: ucircumflex
+Encoding: 251 251 238
+Width: 700
+HStem: 0 100<200 400> 100 100<400 500> 560 100<200 300 400 500> 660 100<300 400>
+VStem: 100 100<100 500> 200 100<560 660> 300 100<660 760> 400 100<560 660> 500 100<0 100 200 500>
+LayerCount: 2
+Fore
+Refer: 228 770 N 1 0 0 1 0 60 2
+Refer: 82 117 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: yacute
+Encoding: 253 253 239
+Width: 700
+HStem: -100 100<200 500> 100 100<200 500> 560 100<300 400> 660 100<400 500>
+VStem: 100 100<200 500> 300 100<560 660> 400 100<660 760> 500 100<0 100 200 500>
+LayerCount: 2
+Fore
+Refer: 227 769 N 1 0 0 1 0 60 2
+Refer: 89 121 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: tildecomb
+Encoding: 771 771 240
+Width: 700
+Flags: W
+HStem: 500 100<100 200 400 500> 600 100<200 300 500 600>
+VStem: 100 100<500 600> 500 100<600 700>
+AnchorPoint: "top" 350 500 mark 0
+LayerCount: 2
+Fore
+SplineSet
+400 700 m 1x70
+ 400 600 l 1
+ 500 600 l 1
+ 500 500 l 1
+ 300 500 l 1xb0
+ 300 600 l 1x70
+ 200 600 l 1xb0
+ 200 700 l 1
+ 400 700 l 1x70
+500 700 m 1x70
+ 600 700 l 1
+ 600 600 l 1x70
+ 500 600 l 1xb0
+ 500 700 l 1x70
+200 500 m 1xb0
+ 100 500 l 1
+ 100 600 l 1
+ 200 600 l 1
+ 200 500 l 1xb0
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: aacute
+Encoding: 225 225 241
+Width: 700
+HStem: 0 100<200 500> 200 100<200 500> 400 100<200 500> 600 100<300 400> 700 100<400 500>
+VStem: 100 100<100 200> 300 100<600 700> 400 100<700 800> 500 100<100 200 300 400>
+LayerCount: 2
+Fore
+Refer: 227 769 N 1 0 0 1 0 100 2
+Refer: 73 97 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: acircumflex
+Encoding: 226 226 242
+Width: 700
+HStem: 0 100<200 500> 200 100<200 500> 400 100<200 500> 600 100<200 300 400 500> 700 100<300 400>
+VStem: 100 100<100 200> 200 100<600 700> 300 100<700 800> 400 100<600 700> 500 100<100 200 300 400>
+LayerCount: 2
+Fore
+Refer: 228 770 N 1 0 0 1 0 100 2
+Refer: 73 97 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: atilde
+Encoding: 227 227 243
+Width: 700
+HStem: 0 100<200 500> 200 100<200 500> 400 100<200 500> 600 100<100 200 400 500> 700 100<200 300 500 600>
+VStem: 100 100<100 200 600 700> 500 100<100 200 300 400 700 800>
+LayerCount: 2
+Fore
+Refer: 240 771 N 1 0 0 1 0 100 2
+Refer: 73 97 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: ntilde
+Encoding: 241 241 244
+Width: 700
+HStem: 0 21G<100 200 500 600> 400 100<200 500> 560 100<100 200 400 500> 660 100<200 300 500 600>
+VStem: 100 100<0 400 560 660> 500 100<0 400 660 760>
+LayerCount: 2
+Fore
+Refer: 240 771 N 1 0 0 1 0 60 2
+Refer: 7 110 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: oacute
+Encoding: 243 243 245
+Width: 700
+HStem: 0 100<200 500> 100 300<100 200 500 600> 400 100<200 500> 560 100<300 400> 660 100<400 500>
+VStem: 100 100<100 400> 200 300<0 100 400 500> 300 100<560 660> 400 100<660 760> 500 100<100 400>
+LayerCount: 2
+Fore
+Refer: 227 769 N 1 0 0 1 0 60 2
+Refer: 79 111 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: ocircumflex
+Encoding: 244 244 246
+Width: 700
+HStem: 0 100<200 500> 100 300<100 200 500 600> 400 100<200 500> 560 100<200 300 400 500> 660 100<300 400>
+VStem: 100 100<100 400> 200 100<560 660> 200 300<0 100 400 500> 300 100<660 760> 400 100<560 660> 500 100<100 400>
+LayerCount: 2
+Fore
+Refer: 228 770 N 1 0 0 1 0 60 2
+Refer: 79 111 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: otilde
+Encoding: 245 245 247
+Width: 700
+HStem: 0 100<200 500> 100 300<100 200 500 600> 400 100<200 500> 560 100<100 200 400 500> 660 100<200 300 500 600>
+VStem: 100 100<100 400 560 660> 200 300<0 100 400 500> 500 100<100 400 660 760>
+LayerCount: 2
+Fore
+Refer: 240 771 N 1 0 0 1 0 60 2
+Refer: 79 111 N 1 0 0 1 0 0 3
+Validated: 5
+EndChar
+
+StartChar: spade
+Encoding: 9824 9824 248
+Width: 700
+Flags: W
+HStem: 0 100<200 300 400 500> 200 200<0 100 600 700> 680 20G<300 400>
+VStem: 100 100<100 200> 200 300<0 100 500 600> 300 100<100 200 600 700> 500 100<100 200>
+LayerCount: 2
+Fore
+SplineSet
+400 700 m 1xe4
+ 400 600 l 1xe4
+ 500 600 l 1
+ 500 500 l 1xe8
+ 600 500 l 1
+ 600 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 700 200 l 1
+ 600 200 l 1
+ 600 100 l 1xe2
+ 500 100 l 1xe8
+ 500 200 l 1
+ 400 200 l 1
+ 400 100 l 1xe6
+ 500 100 l 1
+ 500 0 l 1
+ 200 0 l 1xe8
+ 200 100 l 1
+ 300 100 l 1
+ 300 200 l 1
+ 200 200 l 1
+ 200 100 l 1
+ 100 100 l 1
+ 100 200 l 1
+ 0 200 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 100 400 l 1
+ 100 500 l 1xf4
+ 200 500 l 1
+ 200 600 l 1xe8
+ 300 600 l 1
+ 300 700 l 1
+ 400 700 l 1xe4
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: club
+Encoding: 9827 9827 249
+Width: 700
+Flags: W
+HStem: 0 100<200 300 400 500> 200 300<0 200 500 700> 300 100<200 300 400 500> 500 200<200 300 400 500>
+VStem: 0 200<200 300 400 500> 200 300<0 100 500 700> 300 100<100 300 400 500> 500 200<200 300 400 500>
+LayerCount: 2
+Fore
+SplineSet
+500 700 m 1x94
+ 500 500 l 1xc4
+ 400 500 l 1
+ 400 400 l 1
+ 500 400 l 1xb3
+ 500 500 l 1xc4
+ 700 500 l 1
+ 700 200 l 1
+ 500 200 l 1xc1
+ 500 300 l 1
+ 400 300 l 1
+ 400 100 l 1xa3
+ 500 100 l 1
+ 500 0 l 1
+ 200 0 l 1
+ 200 100 l 1xa4
+ 300 100 l 1
+ 300 300 l 1
+ 200 300 l 1xaa
+ 200 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 200 500 l 1xca
+ 200 400 l 1
+ 300 400 l 1
+ 300 500 l 1xba
+ 200 500 l 1xca
+ 200 700 l 1
+ 500 700 l 1x94
+EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: heart
+Encoding: 9829 9829 250
+Width: 700
+Flags: W
+HStem: 0 21G<300 400> 300 300<0 100 600 700> 680 20G<100 300 400 600>
+VStem: 300 100<0 100>
+LayerCount: 2
+Fore
+SplineSet
+700 300 m 1
+ 600 300 l 1
+ 600 200 l 1
+ 500 200 l 1
+ 500 100 l 1
+ 400 100 l 1
+ 400 0 l 1
+ 300 0 l 1
+ 300 100 l 1
+ 200 100 l 1
+ 200 200 l 1
+ 100 200 l 1
+ 100 300 l 1
+ 0 300 l 1
+ 0 600 l 1
+ 100 600 l 1
+ 100 700 l 1
+ 300 700 l 1
+ 300 600 l 1
+ 400 600 l 1
+ 400 700 l 1
+ 600 700 l 1
+ 600 600 l 1
+ 700 600 l 1
+ 700 300 l 1
+EndSplineSet
+Validated: 1
+Ligature2: "'liga' Standard Ligatures in Latin lookup 0-1" less three
+EndChar
+
+StartChar: diamond
+Encoding: 9830 9830 251
+Width: 700
+Flags: W
+HStem: 0 21G<300 400> 200 300<100 200 500 600> 300 100<0 100 600 700> 680 20G<300 400>
+VStem: 200 300<100 200 500 600> 300 100<0 100 600 700>
+LayerCount: 2
+Fore
+SplineSet
+400 700 m 1xd4
+ 400 600 l 1xd4
+ 500 600 l 1
+ 500 500 l 1
+ 600 500 l 1xd8
+ 600 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 600 300 l 1xb8
+ 600 200 l 1
+ 500 200 l 1
+ 500 100 l 1xd8
+ 400 100 l 1
+ 400 0 l 1
+ 300 0 l 1
+ 300 100 l 1xd4
+ 200 100 l 1
+ 200 200 l 1
+ 100 200 l 1xd8
+ 100 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 100 400 l 1xb8
+ 100 500 l 1
+ 200 500 l 1
+ 200 600 l 1xd8
+ 300 600 l 1
+ 300 700 l 1
+ 400 700 l 1xd4
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: brokenheart
+Encoding: 128148 128148 252
+Width: 700
+Flags: W
+HStem: 0 100<300 400> 100 100<400 500> 200 100<300 400> 300 300<0 100 600 700> 680 20G<100 300 400 600>
+VStem: 0 300<300 400 500 600> 200 100<100 200> 300 100<0 100> 400 300<300 400 500 600> 400 100<100 200> 500 100<200 300>
+LayerCount: 2
+Fore
+SplineSet
+300 600 m 1x1c80
+ 300 500 l 1
+ 400 500 l 1
+ 400 600 l 1
+ 300 600 l 1x1c80
+300 500 m 1
+ 200 500 l 1
+ 200 400 l 1x0a
+ 300 400 l 1
+ 300 500 l 1
+300 400 m 1x2c80
+ 300 300 l 1
+ 400 300 l 1
+ 400 400 l 1
+ 300 400 l 1x2c80
+400 300 m 1
+ 400 200 l 1
+ 500 200 l 1x4840
+ 500 300 l 1x5820
+ 400 300 l 1
+400 200 m 1
+ 300 200 l 1
+ 300 100 l 1xaa40
+ 400 100 l 1xa9
+ 400 200 l 1
+700 300 m 1x1880
+ 600 300 l 1x1820
+ 600 200 l 1x2820
+ 500 200 l 1
+ 500 100 l 1x4840
+ 400 100 l 1
+ 400 0 l 1
+ 300 0 l 1x89
+ 300 100 l 1x8a
+ 200 100 l 1x4a
+ 200 200 l 1
+ 100 200 l 1x2a
+ 100 300 l 1
+ 0 300 l 1
+ 0 600 l 1x1c
+ 100 600 l 1
+ 100 700 l 1
+ 300 700 l 1x19
+ 300 600 l 1
+ 400 600 l 1x1c80
+ 400 700 l 1x1840
+ 600 700 l 1
+ 600 600 l 1x1820
+ 700 600 l 1
+ 700 300 l 1x1880
+EndSplineSet
+Validated: 5
+Ligature2: "'liga' Standard Ligatures in Latin lookup 0-1" less slash three
+EndChar
+
+StartChar: uni2764
+Encoding: 10084 10084 253
+Width: 700
+Flags: W
+HStem: 0 21G<300 400> 300 300<0 100 600 700> 680 20G<100 300 400 600>
+VStem: 300 100<0 100>
+LayerCount: 2
+Fore
+Refer: 250 9829 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: SF010000
+Encoding: 9484 9484 254
+Width: 700
+Flags: HW
+HStem: 300 100<400 700>
+VStem: 300 100<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+300 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 400 300 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni250D
+Encoding: 9485 9485 255
+Width: 700
+Flags: W
+HStem: 200 300<400 700>
+VStem: 300 400<200 500> 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+300 500 m 1xc0
+ 700 500 l 1
+ 700 200 l 1xc0
+ 400 200 l 1
+ 400 -200 l 1
+ 300 -200 l 1xa0
+ 300 500 l 1xc0
+EndSplineSet
+EndChar
+
+StartChar: uni250E
+Encoding: 9486 9486 256
+Width: 700
+Flags: W
+HStem: 300 100<500 700>
+VStem: 200 300<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+200 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni250F
+Encoding: 9487 9487 257
+Width: 700
+Flags: W
+HStem: 200 300<500 700>
+VStem: 200 300<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+200 500 m 1
+ 700 500 l 1
+ 700 200 l 1
+ 500 200 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF030000
+Encoding: 9488 9488 258
+Width: 700
+Flags: W
+HStem: 300 100<0 300>
+VStem: 300 100<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+300 300 m 1
+ 0 300 l 1
+ 0 400 l 1
+ 400 400 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2511
+Encoding: 9489 9489 259
+Width: 700
+Flags: W
+HStem: 200 300<0 300>
+VStem: 0 400<200 500> 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+300 200 m 1xa0
+ 0 200 l 1
+ 0 500 l 1
+ 400 500 l 1xc0
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni2512
+Encoding: 9490 9490 260
+Width: 700
+Flags: W
+HStem: 300 100<0 200>
+VStem: 200 300<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+200 300 m 1
+ 0 300 l 1
+ 0 400 l 1
+ 500 400 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2513
+Encoding: 9491 9491 261
+Width: 700
+Flags: W
+HStem: 200 300<0 200>
+VStem: 200 300<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+200 200 m 1
+ 0 200 l 1
+ 0 500 l 1
+ 500 500 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 200 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF100000
+Encoding: 9472 9472 262
+Width: 700
+Flags: W
+HStem: 300 100<0 700>
+LayerCount: 2
+Fore
+SplineSet
+0 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2501
+Encoding: 9473 9473 263
+Width: 700
+HStem: 200 300<0 700>
+LayerCount: 2
+Fore
+SplineSet
+0 500 m 1
+ 700 500 l 1
+ 700 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF110000
+Encoding: 9474 9474 264
+Width: 700
+VStem: 300 100<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+400 800 m 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 800 l 1
+ 400 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2503
+Encoding: 9475 9475 265
+Width: 700
+VStem: 200 300<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+500 800 m 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 800 l 1
+ 500 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF020000
+Encoding: 9492 9492 266
+Width: 700
+Flags: W
+HStem: 300 100<400 700>
+VStem: 300 100<400 800>
+LayerCount: 2
+Fore
+SplineSet
+400 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 300 300 l 1
+ 300 800 l 1
+ 400 800 l 1
+ 400 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2515
+Encoding: 9493 9493 267
+Width: 700
+Flags: W
+HStem: 200 300<400 700>
+VStem: 300 400<200 500> 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+400 500 m 1xa0
+ 700 500 l 1
+ 700 200 l 1
+ 300 200 l 1xc0
+ 300 800 l 1
+ 400 800 l 1
+ 400 500 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni2516
+Encoding: 9494 9494 268
+Width: 700
+Flags: W
+HStem: 300 100<500 700>
+VStem: 200 300<400 800>
+LayerCount: 2
+Fore
+SplineSet
+500 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 200 300 l 1
+ 200 800 l 1
+ 500 800 l 1
+ 500 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2517
+Encoding: 9495 9495 269
+Width: 700
+HStem: 200 300<500 700>
+VStem: 200 300<500 800>
+LayerCount: 2
+Fore
+SplineSet
+500 500 m 1
+ 700 500 l 1
+ 700 200 l 1
+ 200 200 l 1
+ 200 800 l 1
+ 500 800 l 1
+ 500 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF040000
+Encoding: 9496 9496 270
+Width: 700
+Flags: HW
+HStem: 300 100<0 300>
+VStem: 300 100<400 800>
+LayerCount: 2
+Fore
+SplineSet
+400 300 m 1
+ 0 300 l 1
+ 0 400 l 1
+ 300 400 l 1
+ 300 800 l 1
+ 400 800 l 1
+ 400 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2519
+Encoding: 9497 9497 271
+Width: 700
+Flags: W
+HStem: 200 300<0 300>
+VStem: 0 400<200 500> 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+400 200 m 1xc0
+ 0 200 l 1
+ 0 500 l 1xc0
+ 300 500 l 1
+ 300 800 l 1
+ 400 800 l 1xa0
+ 400 200 l 1xc0
+EndSplineSet
+EndChar
+
+StartChar: uni251A
+Encoding: 9498 9498 272
+Width: 700
+Flags: W
+HStem: 300 100<0 200>
+VStem: 200 300<400 800>
+LayerCount: 2
+Fore
+SplineSet
+500 300 m 1
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 800 l 1
+ 500 800 l 1
+ 500 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni251B
+Encoding: 9499 9499 273
+Width: 700
+HStem: 200 300<0 200>
+VStem: 200 300<500 800>
+LayerCount: 2
+Fore
+SplineSet
+500 200 m 1
+ 0 200 l 1
+ 0 500 l 1
+ 200 500 l 1
+ 200 800 l 1
+ 500 800 l 1
+ 500 200 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF080000
+Encoding: 9500 9500 274
+Width: 700
+HStem: 300 100<400 700>
+VStem: 300 100<-200 300 400 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1
+ 400 800 l 1
+ 400 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 400 300 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni251D
+Encoding: 9501 9501 275
+Width: 700
+HStem: 200 300<400 700>
+VStem: 300 400<200 500> 300 100<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1xa0
+ 400 800 l 1
+ 400 500 l 1xa0
+ 700 500 l 1
+ 700 200 l 1xc0
+ 400 200 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 800 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni251E
+Encoding: 9502 9502 276
+Width: 700
+HStem: 300 100<500 700>
+VStem: 200 300<400 800> 300 100<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1xc0
+ 500 800 l 1
+ 500 400 l 1xc0
+ 700 400 l 1
+ 700 300 l 1
+ 400 300 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1xa0
+ 200 300 l 1
+ 200 800 l 1xc0
+EndSplineSet
+EndChar
+
+StartChar: uni251F
+Encoding: 9503 9503 277
+Width: 700
+HStem: 300 100<500 700>
+VStem: 200 300<-200 300> 300 100<400 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1xa0
+ 400 800 l 1
+ 400 400 l 1xa0
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 400 l 1xc0
+ 300 400 l 1
+ 300 800 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni2520
+Encoding: 9504 9504 278
+Width: 700
+HStem: 300 100<500 700>
+VStem: 200 300<-200 300 400 800>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1
+ 500 800 l 1
+ 500 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2521
+Encoding: 9505 9505 279
+Width: 700
+HStem: 200 300<500 700>
+VStem: 200 300<500 800> 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1xc0
+ 500 800 l 1
+ 500 500 l 1xc0
+ 700 500 l 1
+ 700 200 l 1
+ 400 200 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1xa0
+ 200 200 l 1
+ 200 800 l 1xc0
+EndSplineSet
+EndChar
+
+StartChar: uni2522
+Encoding: 9506 9506 280
+Width: 700
+HStem: 200 300<500 700>
+VStem: 200 300<-200 200> 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1xa0
+ 400 800 l 1
+ 400 500 l 1xa0
+ 700 500 l 1
+ 700 200 l 1
+ 500 200 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 500 l 1xc0
+ 300 500 l 1
+ 300 800 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni2523
+Encoding: 9507 9507 281
+Width: 700
+HStem: 200 300<500 700>
+VStem: 200 300<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1
+ 500 800 l 1
+ 500 500 l 1
+ 700 500 l 1
+ 700 200 l 1
+ 500 200 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF090000
+Encoding: 9508 9508 282
+Width: 700
+Flags: W
+HStem: 300 100<0 300>
+VStem: 300 100<-200 300 400 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1
+ 400 800 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 300 400 l 1
+ 300 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2525
+Encoding: 9509 9509 283
+Width: 700
+Flags: W
+HStem: 200 300<0 300>
+VStem: 0 400<200 500> 300 100<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1xa0
+ 400 800 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1xa0
+ 0 200 l 1
+ 0 500 l 1xc0
+ 300 500 l 1
+ 300 800 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni2526
+Encoding: 9510 9510 284
+Width: 700
+Flags: W
+HStem: 300 100<0 200>
+VStem: 200 300<400 800> 300 100<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1xc0
+ 500 800 l 1
+ 500 300 l 1xc0
+ 400 300 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1xa0
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 800 l 1xc0
+EndSplineSet
+EndChar
+
+StartChar: uni2527
+Encoding: 9511 9511 285
+Width: 700
+HStem: 300 100<0 200>
+VStem: 200 300<-200 300> 300 100<400 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1xa0
+ 400 800 l 1
+ 400 400 l 1xa0
+ 500 400 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1xc0
+ 0 300 l 1
+ 0 400 l 1
+ 300 400 l 1
+ 300 800 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni2528
+Encoding: 9512 9512 286
+Width: 700
+HStem: 300 100<0 200>
+VStem: 200 300<-200 300 400 800>
+LayerCount: 2
+Fore
+SplineSet
+500 -200 m 1
+ 200 -200 l 1
+ 200 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 800 l 1
+ 500 800 l 1
+ 500 -200 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2529
+Encoding: 9513 9513 287
+Width: 700
+HStem: 200 300<0 200>
+VStem: 200 300<500 800> 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+400 -200 m 1xa0
+ 300 -200 l 1
+ 300 200 l 1xa0
+ 0 200 l 1
+ 0 500 l 1
+ 200 500 l 1
+ 200 800 l 1
+ 500 800 l 1
+ 500 200 l 1xc0
+ 400 200 l 1
+ 400 -200 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni252A
+Encoding: 9514 9514 288
+Width: 700
+HStem: 200 300<0 200>
+VStem: 200 300<-200 200> 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+500 -200 m 1xc0
+ 200 -200 l 1
+ 200 200 l 1xc0
+ 0 200 l 1
+ 0 500 l 1
+ 300 500 l 1
+ 300 800 l 1
+ 400 800 l 1
+ 400 500 l 1xa0
+ 500 500 l 1
+ 500 -200 l 1xc0
+EndSplineSet
+EndChar
+
+StartChar: uni252B
+Encoding: 9515 9515 289
+Width: 700
+HStem: 200 300<0 200>
+VStem: 200 300<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+500 -200 m 1
+ 200 -200 l 1
+ 200 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 200 500 l 1
+ 200 800 l 1
+ 500 800 l 1
+ 500 -200 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF060000
+Encoding: 9516 9516 290
+Width: 700
+HStem: 300 100<0 300 400 700>
+VStem: 300 100<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+700 300 m 1
+ 400 300 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni252D
+Encoding: 9517 9517 291
+Width: 700
+HStem: 200 300<0 300> 300 100<400 700>
+VStem: 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+700 300 m 1x60
+ 400 300 l 1x60
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 400 500 l 1xa0
+ 400 400 l 1
+ 700 400 l 1
+ 700 300 l 1x60
+EndSplineSet
+EndChar
+
+StartChar: uni252E
+Encoding: 9518 9518 292
+Width: 700
+HStem: 200 300<400 700> 300 100<0 300>
+VStem: 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+700 200 m 1xa0
+ 400 200 l 1xa0
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 300 400 l 1x60
+ 300 500 l 1
+ 700 500 l 1
+ 700 200 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni252F
+Encoding: 9519 9519 293
+Width: 700
+HStem: 200 300<0 300 400 700>
+VStem: 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+700 500 m 1
+ 700 200 l 1
+ 400 200 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 700 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2530
+Encoding: 9520 9520 294
+Width: 700
+HStem: 300 100<0 200 500 700>
+VStem: 200 300<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+700 400 m 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 700 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2531
+Encoding: 9521 9521 295
+Width: 700
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+700 400 m 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 500 500 l 1
+ 500 400 l 1
+ 700 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2532
+Encoding: 9522 9522 296
+Width: 700
+HStem: 200 300<500 700> 300 100<0 200>
+VStem: 200 300<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+700 500 m 1xa0
+ 700 200 l 1
+ 500 200 l 1xa0
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1x60
+ 200 500 l 1
+ 700 500 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni2533
+Encoding: 9523 9523 297
+Width: 700
+HStem: 200 300<0 200 500 700>
+VStem: 200 300<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+700 500 m 1
+ 700 200 l 1
+ 500 200 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 700 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF070000
+Encoding: 9524 9524 298
+Width: 700
+HStem: 300 100<0 300 400 700>
+VStem: 300 100<400 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1
+ 400 800 l 1
+ 400 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 300 400 l 1
+ 300 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2535
+Encoding: 9525 9525 299
+Width: 700
+HStem: 200 300<0 300> 300 100<400 700>
+VStem: 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1xa0
+ 400 800 l 1
+ 400 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 400 300 l 1x60
+ 400 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 300 500 l 1
+ 300 800 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni2536
+Encoding: 9526 9526 300
+Width: 700
+HStem: 200 300<400 700> 300 100<0 300>
+VStem: 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1x60
+ 400 800 l 1
+ 400 500 l 1
+ 700 500 l 1
+ 700 200 l 1
+ 300 200 l 1xa0
+ 300 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 300 400 l 1
+ 300 800 l 1x60
+EndSplineSet
+EndChar
+
+StartChar: uni2537
+Encoding: 9527 9527 301
+Width: 700
+HStem: 200 300<0 300 400 700>
+VStem: 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+0 200 m 1
+ 0 500 l 1
+ 300 500 l 1
+ 300 800 l 1
+ 400 800 l 1
+ 400 500 l 1
+ 700 500 l 1
+ 700 200 l 1
+ 0 200 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2538
+Encoding: 9528 9528 302
+Width: 700
+HStem: 300 100<0 200 500 700>
+VStem: 200 300<400 800>
+LayerCount: 2
+Fore
+SplineSet
+0 300 m 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 800 l 1
+ 500 800 l 1
+ 500 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 0 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2539
+Encoding: 9529 9529 303
+Width: 700
+HStem: 200 300<0 200> 300 100<500 700>
+VStem: 200 300<500 800>
+LayerCount: 2
+Fore
+SplineSet
+0 200 m 1xa0
+ 0 500 l 1
+ 200 500 l 1xa0
+ 200 800 l 1
+ 500 800 l 1
+ 500 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1x60
+ 500 200 l 1
+ 0 200 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni253A
+Encoding: 9530 9530 304
+Width: 700
+HStem: 200 300<500 700> 300 100<0 200>
+VStem: 200 300<500 800>
+LayerCount: 2
+Fore
+SplineSet
+0 300 m 1x60
+ 0 400 l 1
+ 200 400 l 1x60
+ 200 800 l 1
+ 500 800 l 1
+ 500 500 l 1
+ 700 500 l 1
+ 700 200 l 1
+ 200 200 l 1xa0
+ 200 300 l 1
+ 0 300 l 1x60
+EndSplineSet
+EndChar
+
+StartChar: uni253B
+Encoding: 9531 9531 305
+Width: 700
+HStem: 200 300<0 200 500 700>
+VStem: 200 300<500 800>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1
+ 500 800 l 1
+ 500 500 l 1
+ 700 500 l 1
+ 700 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 200 500 l 1
+ 200 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF050000
+Encoding: 9532 9532 306
+Width: 700
+HStem: 300 100<0 300 400 700>
+VStem: 300 100<-200 300 400 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1
+ 400 800 l 1
+ 400 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 400 300 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 300 400 l 1
+ 300 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni253D
+Encoding: 9533 9533 307
+Width: 700
+HStem: 200 300<0 300> 300 100<400 700>
+VStem: 300 100<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1xa0
+ 400 800 l 1
+ 400 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 400 300 l 1x60
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 300 500 l 1
+ 300 800 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni253E
+Encoding: 9534 9534 308
+Width: 700
+HStem: 200 300<400 700> 300 100<0 300>
+VStem: 300 100<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1x60
+ 400 800 l 1
+ 400 500 l 1
+ 700 500 l 1
+ 700 200 l 1
+ 400 200 l 1xa0
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 300 400 l 1
+ 300 800 l 1x60
+EndSplineSet
+EndChar
+
+StartChar: uni253F
+Encoding: 9535 9535 309
+Width: 700
+HStem: 200 300<0 300 400 700>
+VStem: 300 100<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1
+ 400 800 l 1
+ 400 500 l 1
+ 700 500 l 1
+ 700 200 l 1
+ 400 200 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 300 500 l 1
+ 300 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2540
+Encoding: 9536 9536 310
+Width: 700
+HStem: 300 100<0 200 500 700>
+VStem: 200 300<400 800> 300 100<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1xc0
+ 500 800 l 1
+ 500 400 l 1xc0
+ 700 400 l 1
+ 700 300 l 1
+ 400 300 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1xa0
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 800 l 1xc0
+EndSplineSet
+EndChar
+
+StartChar: uni2541
+Encoding: 9537 9537 311
+Width: 700
+HStem: 300 100<0 200 500 700>
+VStem: 200 300<-200 300> 300 100<400 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1xa0
+ 400 800 l 1
+ 400 400 l 1xa0
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1xc0
+ 0 300 l 1
+ 0 400 l 1
+ 300 400 l 1
+ 300 800 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni2542
+Encoding: 9538 9538 312
+Width: 700
+HStem: 300 100<0 200 500 700>
+VStem: 200 300<-200 300 400 800>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1
+ 500 800 l 1
+ 500 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2543
+Encoding: 9539 9539 313
+Width: 700
+HStem: 200 300<0 200> 300 100<500 700>
+VStem: 200 300<500 800> 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1xa0
+ 500 800 l 1
+ 500 400 l 1x60
+ 700 400 l 1
+ 700 300 l 1
+ 400 300 l 1x50
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1x90
+ 0 200 l 1
+ 0 500 l 1
+ 200 500 l 1
+ 200 800 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni2544
+Encoding: 9540 9540 314
+Width: 700
+HStem: 200 300<500 700> 300 100<0 200>
+VStem: 200 300<500 800> 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1x60
+ 500 800 l 1
+ 500 500 l 1xa0
+ 700 500 l 1
+ 700 200 l 1
+ 400 200 l 1x90
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1x50
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 800 l 1x60
+EndSplineSet
+EndChar
+
+StartChar: uni2545
+Encoding: 9541 9541 315
+Width: 700
+HStem: 200 300<0 200> 300 100<500 700>
+VStem: 200 300<-200 200> 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1x90
+ 400 800 l 1
+ 400 400 l 1x50
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1x60
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 200 l 1xa0
+ 0 200 l 1
+ 0 500 l 1
+ 300 500 l 1
+ 300 800 l 1x90
+EndSplineSet
+EndChar
+
+StartChar: uni2546
+Encoding: 9542 9542 316
+Width: 700
+HStem: 200 300<500 700> 300 100<0 200>
+VStem: 200 300<-200 200> 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1x50
+ 400 800 l 1
+ 400 500 l 1x90
+ 700 500 l 1
+ 700 200 l 1
+ 500 200 l 1xa0
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1x60
+ 0 300 l 1
+ 0 400 l 1
+ 300 400 l 1
+ 300 800 l 1x50
+EndSplineSet
+EndChar
+
+StartChar: uni2547
+Encoding: 9543 9543 317
+Width: 700
+HStem: 200 300<0 200 500 700>
+VStem: 200 300<500 800> 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1xc0
+ 500 800 l 1
+ 500 500 l 1xc0
+ 700 500 l 1
+ 700 200 l 1
+ 400 200 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1xa0
+ 0 200 l 1
+ 0 500 l 1
+ 200 500 l 1
+ 200 800 l 1xc0
+EndSplineSet
+EndChar
+
+StartChar: uni2548
+Encoding: 9544 9544 318
+Width: 700
+HStem: 200 300<0 200 500 700>
+VStem: 200 300<-200 200> 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1xa0
+ 400 800 l 1
+ 400 500 l 1xa0
+ 700 500 l 1
+ 700 200 l 1
+ 500 200 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 200 l 1xc0
+ 0 200 l 1
+ 0 500 l 1
+ 300 500 l 1
+ 300 800 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni2549
+Encoding: 9545 9545 319
+Width: 700
+HStem: 200 300<0 200> 300 100<500 700>
+VStem: 200 300<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1xa0
+ 500 800 l 1
+ 500 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1x60
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 200 500 l 1
+ 200 800 l 1xa0
+EndSplineSet
+EndChar
+
+StartChar: uni254A
+Encoding: 9546 9546 320
+Width: 700
+HStem: 200 300<500 700> 300 100<0 200>
+VStem: 200 300<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1x60
+ 500 800 l 1
+ 500 500 l 1
+ 700 500 l 1
+ 700 200 l 1
+ 500 200 l 1xa0
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 800 l 1x60
+EndSplineSet
+EndChar
+
+StartChar: uni254B
+Encoding: 9547 9547 321
+Width: 700
+HStem: 200 300<0 200 500 700>
+VStem: 200 300<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+200 800 m 1
+ 500 800 l 1
+ 500 500 l 1
+ 700 500 l 1
+ 700 200 l 1
+ 500 200 l 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 200 500 l 1
+ 200 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2504
+Encoding: 9476 9476 322
+Width: 700
+HStem: 300 100<0 100 200 500 600 700>
+VStem: 0 100<300 400> 600 100<300 400>
+LayerCount: 2
+Fore
+SplineSet
+600 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 600 300 l 1
+ 600 400 l 1
+500 300 m 1
+ 200 300 l 1
+ 200 400 l 1
+ 500 400 l 1
+ 500 300 l 1
+100 300 m 1
+ 0 300 l 1
+ 0 400 l 1
+ 100 400 l 1
+ 100 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2505
+Encoding: 9477 9477 323
+Width: 700
+HStem: 200 300<0 100 200 500 600 700>
+VStem: 0 100<200 500> 200 300<200 500> 600 100<200 500>
+CounterMasks: 1 70
+LayerCount: 2
+Fore
+SplineSet
+600 500 m 1
+ 700 500 l 1
+ 700 200 l 1
+ 600 200 l 1
+ 600 500 l 1
+500 200 m 1
+ 200 200 l 1
+ 200 500 l 1
+ 500 500 l 1
+ 500 200 l 1
+100 200 m 1
+ 0 200 l 1
+ 0 500 l 1
+ 100 500 l 1
+ 100 200 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2508
+Encoding: 9480 9480 324
+Width: 700
+HStem: 300 100<0 100 200 299.904 400 500 600 700>
+VStem: 0 100<300 400> 200 100<300 400> 400 100<300 400> 600 100<300 400>
+LayerCount: 2
+Fore
+SplineSet
+600 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 600 300 l 1
+ 600 400 l 1
+300 300 m 1
+ 200 300 l 1
+ 200 400 l 1
+ 299.904296875 400 l 1
+ 300 300 l 1
+400 400 m 1
+ 500 400 l 1
+ 500 300 l 1
+ 400 300 l 1
+ 400 400 l 1
+100 300 m 1
+ 0 300 l 1
+ 0 400 l 1
+ 100 400 l 1
+ 100 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2509
+Encoding: 9481 9481 325
+Width: 700
+HStem: 200 300<0 100 200 299.904 400 500 600 700>
+VStem: 0 100<200 500> 200 100<200 500> 400 100<200 500> 600 100<200 500>
+LayerCount: 2
+Fore
+SplineSet
+600 500 m 1
+ 700 500 l 1
+ 700 200 l 1
+ 600 200 l 1
+ 600 500 l 1
+300 200 m 1
+ 200 200 l 1
+ 200 500 l 1
+ 299.904296875 500 l 1
+ 300 200 l 1
+400 500 m 1
+ 500 500 l 1
+ 500 200 l 1
+ 400 200 l 1
+ 400 500 l 1
+100 200 m 1
+ 0 200 l 1
+ 0 500 l 1
+ 100 500 l 1
+ 100 200 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni254C
+Encoding: 9548 9548 326
+Width: 700
+HStem: 300 100<100 300 400 600>
+LayerCount: 2
+Fore
+SplineSet
+400 400 m 1
+ 600 400 l 1
+ 600 300 l 1
+ 400 300 l 1
+ 400 400 l 1
+300 300 m 1
+ 100 300 l 1
+ 100 400 l 1
+ 300 400 l 1
+ 300 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2506
+Encoding: 9478 9478 327
+Width: 700
+HStem: -20 20G<300 400>
+VStem: 300 100<-200 0 100 500 600 800>
+LayerCount: 2
+Fore
+SplineSet
+400 0 m 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 0 l 1
+ 400 0 l 1
+300 600 m 1
+ 300 800 l 1
+ 400 800 l 1
+ 400 600 l 1
+ 300 600 l 1
+400 500 m 1
+ 400 100 l 1
+ 300 100 l 1
+ 300 500 l 1
+ 400 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2507
+Encoding: 9479 9479 328
+Width: 700
+HStem: -200 200<200 500> 100 400<200 500> 600 200<200 500>
+VStem: 200 300<-200 0 100 500 600 800>
+CounterMasks: 1 e0
+LayerCount: 2
+Fore
+SplineSet
+500 0 m 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 0 l 1
+ 500 0 l 1
+200 600 m 1
+ 200 800 l 1
+ 500 800 l 1
+ 500 600 l 1
+ 200 600 l 1
+500 500 m 1
+ 500 100 l 1
+ 200 100 l 1
+ 200 500 l 1
+ 500 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni250A
+Encoding: 9482 9482 329
+Width: 700
+HStem: -100 100<300 400> 100 100<300 400> 400 100<300 400> 600 100<300 400>
+VStem: 300 100<-100 0 100 200 400 500 600 700>
+LayerCount: 2
+Fore
+SplineSet
+400 0 m 1
+ 400 -100 l 1
+ 300 -100 l 1
+ 300 0 l 1
+ 400 0 l 1
+300 600 m 1
+ 300 700 l 1
+ 400 700 l 1
+ 400 600 l 1
+ 300 600 l 1
+400 200 m 1
+ 400 100 l 1
+ 300 100 l 1
+ 300 200 l 1
+ 400 200 l 1
+300 400 m 1
+ 300 500 l 1
+ 400 500 l 1
+ 400 400 l 1
+ 300 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni250B
+Encoding: 9483 9483 330
+Width: 700
+HStem: -100 100<200 500> 100 100<200 500> 400 100<200 500> 600 100<200 500>
+VStem: 200 300<-100 0 100 200 400 500 600 700>
+LayerCount: 2
+Fore
+SplineSet
+500 0 m 1
+ 500 -100 l 1
+ 200 -100 l 1
+ 200 0 l 1
+ 500 0 l 1
+200 600 m 1
+ 200 700 l 1
+ 500 700 l 1
+ 500 600 l 1
+ 200 600 l 1
+500 200 m 1
+ 500 100 l 1
+ 200 100 l 1
+ 200 200 l 1
+ 500 200 l 1
+200 400 m 1
+ 200 500 l 1
+ 500 500 l 1
+ 500 400 l 1
+ 200 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni254D
+Encoding: 9549 9549 331
+Width: 700
+HStem: 200 300<100 300 400 600>
+VStem: 100 200<200 500> 400 200<200 500>
+LayerCount: 2
+Fore
+SplineSet
+400 500 m 1
+ 600 500 l 1
+ 600 200 l 1
+ 400 200 l 1
+ 400 500 l 1
+300 200 m 1
+ 100 200 l 1
+ 100 500 l 1
+ 300 500 l 1
+ 300 200 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni254E
+Encoding: 9550 9550 332
+Width: 700
+HStem: 680 20G<300 400>
+VStem: 300 100<-100 200 400 700>
+LayerCount: 2
+Fore
+SplineSet
+400 200 m 1
+ 400 -100 l 1
+ 300 -100 l 1
+ 300 200 l 1
+ 400 200 l 1
+300 400 m 1
+ 300 700 l 1
+ 400 700 l 1
+ 400 400 l 1
+ 300 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni254F
+Encoding: 9551 9551 333
+Width: 700
+HStem: -100 300<200 500> 400 300<200 500>
+VStem: 200 300<-100 200 400 700>
+LayerCount: 2
+Fore
+SplineSet
+500 200 m 1
+ 500 -100 l 1
+ 200 -100 l 1
+ 200 200 l 1
+ 500 200 l 1
+200 400 m 1
+ 200 700 l 1
+ 500 700 l 1
+ 500 400 l 1
+ 200 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF430000
+Encoding: 9552 9552 334
+Width: 700
+HStem: 200 100<0 700> 400 100<0 700>
+LayerCount: 2
+Fore
+SplineSet
+700 300 m 1
+ 700 200 l 1
+ 0 200 l 1
+ 0 300 l 1
+ 700 300 l 1
+0 400 m 1
+ 0 500 l 1
+ 700 500 l 1
+ 700 400 l 1
+ 0 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF240000
+Encoding: 9553 9553 335
+Width: 700
+VStem: 200 100<-200 800> 400 100<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+300 -200 m 1
+ 200 -200 l 1
+ 200 800 l 1
+ 300 800 l 1
+ 300 -200 l 1
+400 800 m 1
+ 500 800 l 1
+ 500 -200 l 1
+ 400 -200 l 1
+ 400 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF510000
+Encoding: 9554 9554 336
+Width: 700
+HStem: 200 100<400 700> 400 100<400 700>
+VStem: 300 100<-200 200 300 400>
+LayerCount: 2
+Fore
+SplineSet
+300 500 m 1
+ 700 500 l 1
+ 700 400 l 1
+ 400 400 l 1
+ 400 300 l 1
+ 700 300 l 1
+ 700 200 l 1
+ 400 200 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF520000
+Encoding: 9555 9555 337
+Width: 700
+Flags: W
+HStem: 300 100<300 400 500 700>
+VStem: 200 100<-200 300> 400 100<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+200 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 -200 l 1
+ 400 -200 l 1
+ 400 300 l 1
+ 300 300 l 1
+ 300 -200 l 1
+ 200 -200 l 1
+ 200 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF390000
+Encoding: 9556 9556 338
+Width: 700
+HStem: 200 100<500 700> 400 100<300 700>
+VStem: 200 100<-200 400> 400 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+300 -200 m 1
+ 200 -200 l 1
+ 200 500 l 1
+ 700 500 l 1
+ 700 400 l 1
+ 300 400 l 1
+ 300 -200 l 1
+700 200 m 1
+ 500 200 l 1
+ 500 -200 l 1
+ 400 -200 l 1
+ 400 300 l 1
+ 700 300 l 1
+ 700 200 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF220000
+Encoding: 9557 9557 339
+Width: 700
+HStem: 200 100<0 300> 400 100<0 300>
+VStem: 300 100<-200 200 300 400>
+LayerCount: 2
+Fore
+SplineSet
+300 200 m 1
+ 0 200 l 1
+ 0 300 l 1
+ 300 300 l 1
+ 300 400 l 1
+ 0 400 l 1
+ 0 500 l 1
+ 400 500 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF210000
+Encoding: 9558 9558 340
+Width: 700
+Flags: W
+HStem: 300 100<0 200 300 400>
+VStem: 200 100<-200 300> 400 100<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+200 300 m 1
+ 0 300 l 1
+ 0 400 l 1
+ 500 400 l 1
+ 500 -200 l 1
+ 400 -200 l 1
+ 400 300 l 1
+ 300 300 l 1
+ 300 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF250000
+Encoding: 9559 9559 341
+Width: 700
+HStem: 200 100<0 200> 400 100<0 400>
+VStem: 200 100<-200 200> 400 100<-200 400>
+LayerCount: 2
+Fore
+SplineSet
+300 -200 m 1
+ 200 -200 l 1
+ 200 200 l 1
+ 0 200 l 1
+ 0 300 l 1
+ 300 300 l 1
+ 300 -200 l 1
+0 500 m 1
+ 500 500 l 1
+ 500 -200 l 1
+ 400 -200 l 1
+ 400 400 l 1
+ 0 400 l 1
+ 0 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF500000
+Encoding: 9560 9560 342
+Width: 700
+HStem: 200 100<400 700> 400 100<400 700>
+VStem: 300 100<300 400 500 800>
+LayerCount: 2
+Fore
+SplineSet
+400 500 m 1
+ 700 500 l 1
+ 700 400 l 1
+ 400 400 l 1
+ 400 300 l 1
+ 700 300 l 1
+ 700 200 l 1
+ 300 200 l 1
+ 300 800 l 1
+ 400 800 l 1
+ 400 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF490000
+Encoding: 9561 9561 343
+Width: 700
+HStem: 300 100<300 400 500 700>
+VStem: 200 100<400 800> 400 100<400 800>
+LayerCount: 2
+Fore
+SplineSet
+500 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 200 300 l 1
+ 200 800 l 1
+ 300 800 l 1
+ 300 400 l 1
+ 400 400 l 1
+ 400 800 l 1
+ 500 800 l 1
+ 500 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF380000
+Encoding: 9562 9562 344
+Width: 700
+HStem: 200 100<300 700> 400 100<500 700>
+VStem: 200 100<300 800> 400 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+700 300 m 1
+ 700 200 l 1
+ 200 200 l 1
+ 200 800 l 1
+ 300 800 l 1
+ 300 300 l 1
+ 700 300 l 1
+500 800 m 1
+ 500 500 l 1
+ 700 500 l 1
+ 700 400 l 1
+ 400 400 l 1
+ 400 800 l 1
+ 500 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF280000
+Encoding: 9563 9563 345
+Width: 700
+HStem: 200 100<0 300> 400 100<0 300>
+VStem: 300 100<300 400 500 800>
+LayerCount: 2
+Fore
+SplineSet
+400 200 m 1
+ 0 200 l 1
+ 0 300 l 1
+ 300 300 l 1
+ 300 400 l 1
+ 0 400 l 1
+ 0 500 l 1
+ 300 500 l 1
+ 300 800 l 1
+ 400 800 l 1
+ 400 200 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF270000
+Encoding: 9564 9564 346
+Width: 700
+HStem: 300 100<0 200 300 400>
+VStem: 200 100<400 800> 400 100<400 800>
+LayerCount: 2
+Fore
+SplineSet
+500 300 m 1
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 800 l 1
+ 300 800 l 1
+ 300 400 l 1
+ 400 400 l 1
+ 400 800 l 1
+ 500 800 l 1
+ 500 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF260000
+Encoding: 9565 9565 347
+Width: 700
+HStem: 200 100<0 400> 400 100<0 200>
+VStem: 200 100<500 800> 400 100<300 800>
+LayerCount: 2
+Fore
+SplineSet
+400 800 m 1
+ 500 800 l 1
+ 500 200 l 1
+ 0 200 l 1
+ 0 300 l 1
+ 400 300 l 1
+ 400 800 l 1
+0 500 m 1
+ 200 500 l 1
+ 200 800 l 1
+ 300 800 l 1
+ 300 400 l 1
+ 0 400 l 1
+ 0 500 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF360000
+Encoding: 9566 9566 348
+Width: 700
+HStem: 200 100<400 700> 400 100<400 700>
+VStem: 300 100<-200 200 300 400 500 800>
+LayerCount: 2
+Fore
+SplineSet
+400 800 m 1
+ 400 500 l 1
+ 700 500 l 1
+ 700 400 l 1
+ 400 400 l 1
+ 400 300 l 1
+ 700 300 l 1
+ 700 200 l 1
+ 400 200 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 800 l 1
+ 400 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF370000
+Encoding: 9567 9567 349
+Width: 700
+Flags: W
+HStem: 300 100<500 700>
+VStem: 200 100<-200 800> 400 100<-200 300 400 800>
+LayerCount: 2
+Fore
+SplineSet
+300 -200 m 1
+ 200 -200 l 1
+ 200 800 l 1
+ 300 800 l 1
+ 300 -200 l 1
+400 800 m 1
+ 500 800 l 1
+ 500 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 -200 l 1
+ 400 -200 l 1
+ 400 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF420000
+Encoding: 9568 9568 350
+Width: 700
+HStem: 200 100<500 700> 400 100<500 700>
+VStem: 200 100<-200 800> 400 300<200 300 400 500> 400 100<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 -200 m 1xe0
+ 200 -200 l 1
+ 200 800 l 1
+ 300 800 l 1
+ 300 -200 l 1xe0
+500 300 m 1xe8
+ 700 300 l 1
+ 700 200 l 1xf0
+ 500 200 l 1
+ 500 -200 l 1
+ 400 -200 l 1xe8
+ 400 300 l 1xf0
+ 500 300 l 1xe8
+700 400 m 1
+ 400 400 l 1xf0
+ 400 800 l 1
+ 500 800 l 1
+ 500 500 l 1xe8
+ 700 500 l 1
+ 700 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF190000
+Encoding: 9569 9569 351
+Width: 700
+HStem: 200 100<0 300> 400 100<0 300>
+VStem: 300 100<-200 200 300 400 500 800>
+LayerCount: 2
+Fore
+SplineSet
+0 200 m 1
+ 0 300 l 1
+ 300 300 l 1
+ 300 400 l 1
+ 0 400 l 1
+ 0 500 l 1
+ 300 500 l 1
+ 300 800 l 1
+ 400 800 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1
+ 0 200 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF200000
+Encoding: 9570 9570 352
+Width: 700
+HStem: 300 100<0 200>
+VStem: 200 100<-200 300 400 800> 400 100<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+300 -200 m 1
+ 200 -200 l 1
+ 200 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 800 l 1
+ 300 800 l 1
+ 300 -200 l 1
+400 800 m 1
+ 500 800 l 1
+ 500 -200 l 1
+ 400 -200 l 1
+ 400 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF230000
+Encoding: 9571 9571 353
+Width: 700
+HStem: 200 100<0 200> 400 100<0 200>
+VStem: 0 300<200 300 400 500> 200 100<-200 200 500 800> 400 100<-200 800>
+LayerCount: 2
+Fore
+SplineSet
+0 400 m 1xe8
+ 0 500 l 1xe8
+ 200 500 l 1
+ 200 800 l 1
+ 300 800 l 1xd8
+ 300 400 l 1
+ 0 400 l 1xe8
+300 300 m 1
+ 300 -200 l 1
+ 200 -200 l 1
+ 200 200 l 1xd8
+ 0 200 l 1
+ 0 300 l 1
+ 300 300 l 1
+400 800 m 1
+ 500 800 l 1
+ 500 -200 l 1
+ 400 -200 l 1
+ 400 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF470000
+Encoding: 9572 9572 354
+Width: 700
+HStem: 200 100<0 300 400 700> 400 100<0 700>
+VStem: 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+700 300 m 1
+ 700 200 l 1
+ 400 200 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1
+ 0 200 l 1
+ 0 300 l 1
+ 700 300 l 1
+0 400 m 1
+ 0 500 l 1
+ 700 500 l 1
+ 700 400 l 1
+ 0 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF480000
+Encoding: 9573 9573 355
+Width: 700
+HStem: 300 100<0 200 300 400 500 700>
+VStem: 200 100<-200 300> 400 100<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+0 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 -200 l 1
+ 400 -200 l 1
+ 400 300 l 1
+ 300 300 l 1
+ 300 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF410000
+Encoding: 9574 9574 356
+Width: 700
+HStem: 200 100<0 200 500 700> 400 100<0 700>
+VStem: 200 100<-200 200> 400 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+300 -200 m 1
+ 200 -200 l 1
+ 200 200 l 1
+ 0 200 l 1
+ 0 300 l 1
+ 300 300 l 1
+ 300 -200 l 1
+400 300 m 1
+ 700 300 l 1
+ 700 200 l 1
+ 500 200 l 1
+ 500 -200 l 1
+ 400 -200 l 1
+ 400 300 l 1
+0 400 m 1
+ 0 500 l 1
+ 700 500 l 1
+ 700 400 l 1
+ 0 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF450000
+Encoding: 9575 9575 357
+Width: 700
+HStem: 200 100<0 700> 400 100<0 300 400 700>
+VStem: 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+700 300 m 1
+ 700 200 l 1
+ 0 200 l 1
+ 0 300 l 1
+ 700 300 l 1
+0 400 m 1
+ 0 500 l 1
+ 300 500 l 1
+ 300 800 l 1
+ 400 800 l 1
+ 400 500 l 1
+ 700 500 l 1
+ 700 400 l 1
+ 0 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF460000
+Encoding: 9576 9576 358
+Width: 700
+HStem: 300 100<0 200 300 400 500 700>
+VStem: 200 100<400 800> 400 100<400 800>
+LayerCount: 2
+Fore
+SplineSet
+0 400 m 1
+ 200 400 l 1
+ 200 800 l 1
+ 300 800 l 1
+ 300 400 l 1
+ 400 400 l 1
+ 400 800 l 1
+ 500 800 l 1
+ 500 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF400000
+Encoding: 9577 9577 359
+Width: 700
+HStem: 200 100<0 700> 400 100<0 200 500 700>
+VStem: 200 100<500 800> 400 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+700 300 m 1
+ 700 200 l 1
+ 0 200 l 1
+ 0 300 l 1
+ 700 300 l 1
+500 500 m 1
+ 700 500 l 1
+ 700 400 l 1
+ 400 400 l 1
+ 400 800 l 1
+ 500 800 l 1
+ 500 500 l 1
+300 400 m 1
+ 0 400 l 1
+ 0 500 l 1
+ 200 500 l 1
+ 200 800 l 1
+ 300 800 l 1
+ 300 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF540000
+Encoding: 9578 9578 360
+Width: 700
+HStem: 200 100<0 300 400 700> 400 100<0 300 400 700>
+VStem: 300 100<-200 200 300 400 500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1
+ 400 800 l 1
+ 400 500 l 1
+ 700 500 l 1
+ 700 400 l 1
+ 400 400 l 1
+ 400 300 l 1
+ 700 300 l 1
+ 700 200 l 1
+ 400 200 l 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 200 l 1
+ 0 200 l 1
+ 0 300 l 1
+ 300 300 l 1
+ 300 400 l 1
+ 0 400 l 1
+ 0 500 l 1
+ 300 500 l 1
+ 300 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF530000
+Encoding: 9579 9579 361
+Width: 700
+HStem: 300 100<0 200 300 400 500 700>
+VStem: 200 100<-200 300 400 800> 400 100<-200 300 400 800>
+LayerCount: 2
+Fore
+SplineSet
+300 800 m 1
+ 300 400 l 1
+ 400 400 l 1
+ 400 800 l 1
+ 500 800 l 1
+ 500 400 l 1
+ 700 400 l 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 -200 l 1
+ 400 -200 l 1
+ 400 300 l 1
+ 300 300 l 1
+ 300 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 800 l 1
+ 300 800 l 1
+EndSplineSet
+EndChar
+
+StartChar: SF440000
+Encoding: 9580 9580 362
+Width: 700
+HStem: 200 100<0 200 500 700> 400 100<0 200 500 700>
+VStem: 0 300<200 300 400 500> 200 100<-200 200 500 800> 400 300<200 300 400 500> 400 100<-200 200 500 800>
+LayerCount: 2
+Fore
+SplineSet
+300 -200 m 1xd0
+ 200 -200 l 1
+ 200 200 l 1xd0
+ 0 200 l 1
+ 0 300 l 1
+ 300 300 l 1xe0
+ 300 -200 l 1xd0
+400 300 m 1xc8
+ 700 300 l 1
+ 700 200 l 1xc8
+ 500 200 l 1
+ 500 -200 l 1
+ 400 -200 l 1xc4
+ 400 300 l 1xc8
+500 500 m 1xc4
+ 700 500 l 1
+ 700 400 l 1
+ 400 400 l 1xc8
+ 400 800 l 1
+ 500 800 l 1
+ 500 500 l 1xc4
+300 400 m 1xe0
+ 0 400 l 1
+ 0 500 l 1xe0
+ 200 500 l 1
+ 200 800 l 1
+ 300 800 l 1xd0
+ 300 400 l 1xe0
+EndSplineSet
+EndChar
+
+StartChar: uni256D
+Encoding: 9581 9581 363
+Width: 700
+HStem: 200 100<400 500> 300 100<500 700>
+VStem: 300 100<-200 200> 400 100<200 300>
+LayerCount: 2
+Fore
+SplineSet
+700 400 m 1x50
+ 700 300 l 1x50
+ 500 300 l 1x90
+ 500 400 l 1
+ 700 400 l 1x50
+500 200 m 1x90
+ 400 200 l 1xa0
+ 400 300 l 1
+ 500 300 l 1
+ 500 200 l 1x90
+400 -200 m 1
+ 300 -200 l 1
+ 300 200 l 1
+ 400 200 l 1
+ 400 -200 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni256E
+Encoding: 9582 9582 364
+Width: 700
+HStem: 200 100<200 300> 300 100<0 200>
+VStem: 200 100<200 300> 300 100<-200 200>
+LayerCount: 2
+Fore
+SplineSet
+200 400 m 1x60
+ 200 300 l 1xa0
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1x60
+300 300 m 1
+ 300 200 l 1
+ 200 200 l 1
+ 200 300 l 1
+ 300 300 l 1
+400 200 m 1x90
+ 400 -200 l 1
+ 300 -200 l 1x90
+ 300 200 l 1xa0
+ 400 200 l 1x90
+EndSplineSet
+EndChar
+
+StartChar: uni256F
+Encoding: 9583 9583 365
+Width: 700
+HStem: 300 100<0 200> 400 100<200 300>
+VStem: 200 100<400 500> 300 100<500 800>
+LayerCount: 2
+Fore
+SplineSet
+400 800 m 1x50
+ 400 500 l 1x50
+ 300 500 l 1x60
+ 300 800 l 1
+ 400 800 l 1x50
+300 400 m 1x60
+ 200 400 l 1xa0
+ 200 500 l 1
+ 300 500 l 1
+ 300 400 l 1x60
+200 300 m 1
+ 0 300 l 1
+ 0 400 l 1
+ 200 400 l 1
+ 200 300 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2570
+Encoding: 9584 9584 366
+Width: 700
+HStem: 300 100<500 700> 400 100<400 500>
+VStem: 300 100<500 800> 400 100<400 500>
+LayerCount: 2
+Fore
+SplineSet
+400 800 m 1x60
+ 400 500 l 1
+ 300 500 l 1
+ 300 800 l 1
+ 400 800 l 1x60
+500 500 m 1x50
+ 500 400 l 1x90
+ 400 400 l 1x50
+ 400 500 l 1x60
+ 500 500 l 1x50
+700 400 m 1
+ 700 300 l 1
+ 500 300 l 1
+ 500 400 l 1
+ 700 400 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2571
+Encoding: 9585 9585 367
+Width: 700
+HStem: -20 20G<0 100> 0 100<100 200> 300 100<300 400> 600 100<500 600> 700 100<600 700>
+VStem: 0 100<-200 0> 100 100<0 100> 200 100<100 300> 300 100<300 400> 400 100<400 600> 500 100<600 700> 600 100<700 800>
+LayerCount: 2
+Fore
+SplineSet
+700 800 m 1x2810
+ 700 700 l 1x2810
+ 600 700 l 1x3020
+ 600 800 l 1
+ 700 800 l 1x2810
+600 600 m 1x3020
+ 500 600 l 1x3040
+ 500 700 l 1
+ 600 700 l 1
+ 600 600 l 1x3020
+500 400 m 1
+ 400 400 l 1x3080
+ 400 600 l 1
+ 500 600 l 1
+ 500 400 l 1
+400 300 m 1
+ 300 300 l 1x21
+ 300 400 l 1
+ 400 400 l 1
+ 400 300 l 1
+300 100 m 1x61
+ 200 100 l 1x62
+ 200 300 l 1
+ 300 300 l 1
+ 300 100 l 1x61
+200 0 m 1
+ 100 0 l 1xa4
+ 100 100 l 1
+ 200 100 l 1
+ 200 0 l 1
+100 -200 m 1
+ 0 -200 l 1
+ 0 0 l 1
+ 100 0 l 1
+ 100 -200 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2572
+Encoding: 9586 9586 368
+Width: 700
+HStem: -20 20G<600 700> 0 100<500 600> 300 100<300 400> 600 100<100 200> 700 100<0 100>
+VStem: 0 100<700 800> 100 100<600 700> 200 100<400 600> 300 100<300 400> 400 100<100 300> 500 100<0 100> 600 100<-200 0>
+LayerCount: 2
+Fore
+SplineSet
+100 800 m 1x2c
+ 100 700 l 1x34
+ 0 700 l 1
+ 0 800 l 1
+ 100 800 l 1x2c
+100 700 m 1
+ 200 700 l 1
+ 200 600 l 1
+ 100 600 l 1x32
+ 100 700 l 1
+200 600 m 1
+ 300 600 l 1
+ 300 400 l 1
+ 200 400 l 1x31
+ 200 600 l 1
+300 400 m 1
+ 400 400 l 1
+ 400 300 l 1
+ 300 300 l 1x2080
+ 300 400 l 1
+400 300 m 1
+ 500 300 l 1
+ 500 100 l 1
+ 400 100 l 1x6040
+ 400 300 l 1
+500 100 m 1
+ 600 100 l 1x6020
+ 600 0 l 1xa020
+ 500 0 l 1x6020
+ 500 100 l 1
+600 0 m 1xa020
+ 700 0 l 1
+ 700 -200 l 1
+ 600 -200 l 1xa010
+ 600 0 l 1xa020
+EndSplineSet
+EndChar
+
+StartChar: uni2573
+Encoding: 9587 9587 369
+Width: 700
+HStem: -200 200<0 100 600 700> 0 100<100 200 500 600> 100 200<200 300 400 500> 300 100<300 400> 400 200<200 300 400 500> 600 100<100 200 500 600> 700 100<0 100 600 700>
+VStem: 0 100<-200 0 700 800> 100 100<0 100 600 700> 200 100<100 300 400 600> 300 100<300 400> 400 100<100 300 400 600> 500 100<0 100 600 700> 600 100<-200 0 700 800>
+LayerCount: 2
+Fore
+SplineSet
+100 800 m 1x03
+ 100 700 l 1x05
+ 0 700 l 1
+ 0 800 l 1
+ 100 800 l 1x03
+200 700 m 1x0480
+ 200 600 l 1x0880
+ 100 600 l 1x0480
+ 100 700 l 1x05
+ 200 700 l 1x0480
+300 600 m 1x0840
+ 300 400 l 1x1040
+ 200 400 l 1x0840
+ 200 600 l 1x0880
+ 300 600 l 1x0840
+400 400 m 1x1020
+ 400 300 l 1x2020
+ 300 300 l 1x2040
+ 300 400 l 1x1040
+ 400 400 l 1x1020
+400 600 m 1x0810
+ 500 600 l 1
+ 500 400 l 1x0810
+ 400 400 l 1x1020
+ 400 600 l 1x0810
+500 700 m 1x0408
+ 600 700 l 1
+ 600 600 l 1x0408
+ 500 600 l 1x0810
+ 500 700 l 1x0408
+600 800 m 1x0204
+ 700 800 l 1
+ 700 700 l 1x0204
+ 600 700 l 1x0408
+ 600 800 l 1x0204
+500 300 m 1x2010
+ 500 100 l 1x4010
+ 400 100 l 1x2010
+ 400 300 l 1x2020
+ 500 300 l 1x2010
+600 100 m 1x4008
+ 600 0 l 1x8008
+ 500 0 l 1x4008
+ 500 100 l 1x4010
+ 600 100 l 1x4008
+700 0 m 1x8004
+ 700 -200 l 1
+ 600 -200 l 1x8004
+ 600 0 l 1x8008
+ 700 0 l 1x8004
+300 100 m 1x2040
+ 200 100 l 1x4080
+ 200 300 l 1
+ 300 300 l 1
+ 300 100 l 1x2040
+200 0 m 1
+ 100 0 l 1x81
+ 100 100 l 1
+ 200 100 l 1
+ 200 0 l 1
+100 -200 m 1
+ 0 -200 l 1
+ 0 0 l 1
+ 100 0 l 1
+ 100 -200 l 1
+EndSplineSet
 EndChar
 EndChars
-BitmapFont: 10 160 8 2 1
+BitmapFont: 10 377 8 2 1
 BDFChar: 0 33 7 3 3 0 6
 J:N0#J,k*"
 BDFChar: 1 34 7 2 4 4 6
@@ -5756,5 +11693,480 @@ BDFChar: 158 8220 7 1 5 4 7
 8<DKV
 BDFChar: 159 8221 7 1 5 4 7
 f[r`V
+BDFChar: 160 129977 7 0 6 1 6
+I"Hm!JGoNK
+BDFChar: 161 129978 7 0 6 1 5
+quQp$rVuou
+BDFChar: 162 129941 7 0 6 0 7
+<2rot<2rot
+BDFChar: 163 129942 7 0 6 0 7
+W`5utW`5ut
+BDFChar: 164 9600 7 0 6 3 7
+rr2orrVuou
+BDFChar: 165 9601 7 0 6 -2 -2
+rVuou
+BDFChar: 166 9602 7 0 6 -2 -1
+rr)lt
+BDFChar: 167 9603 7 0 6 -2 1
+rr2or
+BDFChar: 168 9604 7 0 6 -2 2
+rr2orrVuou
+BDFChar: 169 9605 7 0 6 -2 3
+rr2orrr)lt
+BDFChar: 170 9606 7 0 6 -2 5
+rr2orrr2or
+BDFChar: 171 9607 7 0 6 -2 6
+rr2orrr2orrVuou
+BDFChar: 172 9608 7 0 6 -2 7
+rr2orrr2orrr)lt
+BDFChar: 173 9609 7 0 5 -2 7
+r;?Kjr;?Kjr;6Np
+BDFChar: 174 9610 7 0 4 -2 7
+q"XXZq"XXZq"Ogh
+BDFChar: 175 9611 7 0 3 -2 7
+nF5r:nF5r:nF-DX
+BDFChar: 176 9612 7 0 3 -2 7
+nF5r:nF5r:nF-DX
+BDFChar: 177 9613 7 0 2 -2 7
+i8EPOi8EPOi8=S8
+BDFChar: 178 9614 7 0 1 -2 7
+^qdb$^qdb$^q]pM
+BDFChar: 179 9615 10 0 0 -2 7
+J:N0#J:N0#J:IV"
+BDFChar: 180 9616 7 4 6 -2 7
+i8EPOi8EPOi8=S8
+BDFChar: 181 9617 7 0 6 -2 7
+L`f(uJ0G7e&tf4)
+BDFChar: 182 9618 7 0 6 -2 7
+fI!mtP\R!tW)`lu
+BDFChar: 183 9619 7 0 6 -2 7
+r1<Jnk'ZUlT(2j]
+BDFChar: 184 9620 7 0 6 7 7
+rVuou
+BDFChar: 185 9621 7 6 6 -2 7
+J:N0#J:N0#J:IV"
+BDFChar: 186 127822 7 0 6 0 7
+#S:hOrr.:]
+BDFChar: 187 127823 7 0 6 0 7
+#S:g(Jq?s<
+BDFChar: 188 128512 7 1 5 -1 6
+W2LhH!/UDh
+BDFChar: 189 128515 7 1 5 -1 6
+W2LhH!/UDh
+BDFChar: 190 128566 7 1 5 3 6
+W2LhH
+BDFChar: 191 128578 7 1 5 0 6
+W2LhH!/PRo
+BDFChar: 192 128562 7 1 5 0 6
+W2LhH!,ulW
+BDFChar: 193 128577 7 1 5 0 6
+W2LhH!-!_o
+BDFChar: 194 128579 7 1 5 0 6
+E/4L%+K24=
+BDFChar: 195 128558 7 1 5 0 6
+W2LhH!,ulW
+BDFChar: 196 128521 7 1 6 -1 6
+TWB8D!/UDh
+BDFChar: 197 128528 7 1 5 0 6
+W2LhH!!$s<
+BDFChar: 198 128542 7 0 6 -1 4
+edsM83(*`H
+BDFChar: 199 128529 7 0 6 0 6
+edrBH!!%BH
+BDFChar: 200 128530 7 0 6 0 6
+el!&5!'!4D
+BDFChar: 201 128533 7 1 5 0 6
+W2LhH!-!Gg
+BDFChar: 202 128527 7 0 6 0 6
+el!&5!!G7]
+BDFChar: 203 128544 7 0 6 0 6
+``*L'!'!@H
+BDFChar: 204 128550 7 1 5 0 6
+W2LhH!-%]5
+BDFChar: 205 8986 7 1 5 0 6
+E,_c>Li@;5
+BDFChar: 206 128190 7 0 6 0 6
+r2R>[rl4p;
+BDFChar: 207 9785 7 1 5 0 6
+W2LhH!-!_o
+BDFChar: 208 9786 7 1 5 0 6
+W2LhH!/PRo
+BDFChar: 209 9203 7 0 6 0 7
+r^8.G&1CNW
+BDFChar: 210 9201 7 1 5 0 6
+E,_c>Li@;5
+BDFChar: 211 128426 7 0 6 0 6
+r2R>[rl4p;
+BDFChar: 212 128163 7 1 5 0 6
+(a*emq"Se.
+BDFChar: 213 8984 7 0 6 0 6
+7&kV_I&]R7
+BDFChar: 214 58914 7 0 6 -2 7
+n:7a)n.H?T&eY0E
+BDFChar: 215 128164 7 0 6 -1 7
+*Wu`i!:V*rn,NFg
+BDFChar: -1 196 7 0 0 0 0
+z
+BDFChar: 216 776 7 2 4 5 5
+TE"rl
+BDFChar: 217 228 7 0 0 0 0
+z
+BDFChar: -1 203 7 0 0 0 0
+z
+BDFChar: 218 235 7 0 0 0 0
+z
+BDFChar: 219 246 7 0 0 0 0
+z
+BDFChar: 220 252 7 0 0 0 0
+z
+BDFChar: 221 255 7 0 0 0 0
+z
+BDFChar: 222 768 7 2 3 5 6
+J3X)7
+BDFChar: 223 224 7 0 0 0 0
+z
+BDFChar: 224 232 7 0 0 0 0
+z
+BDFChar: 225 242 7 0 0 0 0
+z
+BDFChar: 226 249 7 0 0 0 0
+z
+BDFChar: -1 192 7 0 0 0 0
+z
+BDFChar: 227 769 7 3 4 5 6
+5_&h7
+BDFChar: 228 770 7 2 4 5 6
+5bJ)W
+BDFChar: 229 567 7 1 4 -1 4
+0G"d,OC/%g
+BDFChar: 230 305 7 2 4 0 4
+^d(.MhuE`W
+BDFChar: 231 236 7 0 0 0 0
+z
+BDFChar: 232 237 7 0 0 0 0
+z
+BDFChar: 233 238 7 0 0 0 0
+z
+BDFChar: 234 239 7 0 0 0 0
+z
+BDFChar: 235 233 7 0 0 0 0
+z
+BDFChar: 236 234 7 0 0 0 0
+z
+BDFChar: 237 250 7 0 0 0 0
+z
+BDFChar: 238 251 7 0 0 0 0
+z
+BDFChar: 239 253 7 0 0 0 0
+z
+BDFChar: 240 771 7 1 5 5 6
+BWqI:
+BDFChar: 241 225 7 0 0 0 0
+z
+BDFChar: 242 226 7 0 0 0 0
+z
+BDFChar: 243 227 7 0 0 0 0
+z
+BDFChar: 244 241 7 0 0 0 0
+z
+BDFChar: 245 243 7 0 0 0 0
+z
+BDFChar: 246 244 7 0 0 0 0
+z
+BDFChar: 247 245 7 0 0 0 0
+z
+BDFChar: 248 9824 7 0 6 0 6
+&3,(:r_tiW
+BDFChar: 249 9827 7 0 6 0 6
+3&oLgedse@
+BDFChar: 250 9829 7 0 6 0 6
+D#XG5HoMZ;
+BDFChar: 251 9830 7 0 6 0 6
+&3,(:HoMZ;
+BDFChar: 252 128148 7 0 6 0 6
+D!p0JF=7\#
+BDFChar: 253 10084 7 0 0 0 0
+z
+BDFChar: 254 9484 7 3 6 -2 3
+n:6%>J:IV"
+BDFChar: 255 9485 7 3 6 -2 4
+nF5ptJ:N.M
+BDFChar: 256 9486 7 2 6 -2 3
+pu()gi8=S8
+BDFChar: 257 9487 7 2 6 -2 4
+q"XXBi8EMn
+BDFChar: 258 9488 7 0 3 -2 3
+n.6-B&.egA
+BDFChar: 259 9489 7 0 3 -2 4
+nF5oY&.fBQ
+BDFChar: 260 9490 7 0 4 -2 3
+pc(5m3&gm<
+BDFChar: 261 9491 7 0 4 -2 4
+q"XVD3&ikt
+BDFChar: 262 9472 7 0 6 3 3
+rVuou
+BDFChar: 263 9473 7 0 6 2 4
+rr2ls
+BDFChar: 264 9474 7 3 3 -2 7
+J:N0#J:N0#J:IV"
+BDFChar: 265 9475 7 2 4 -2 7
+i8EPOi8EPOi8=S8
+BDFChar: 266 9492 7 3 6 3 7
+J:N0#n,NFg
+BDFChar: 267 9493 7 3 6 2 7
+J:N1>nF-DX
+BDFChar: 268 9494 7 2 6 3 7
+i8EPOp](9o
+BDFChar: 269 9495 7 2 6 2 7
+i8EPgq"Ogh
+BDFChar: 270 9496 7 0 3 3 7
+&.fBan,NFg
+BDFChar: 271 9497 7 0 3 2 7
+&.fEBnF-DX
+BDFChar: 272 9498 7 0 4 3 7
+3&ilWp](9o
+BDFChar: 273 9499 7 0 4 2 7
+3&inmq"Ogh
+BDFChar: 274 9500 7 3 6 -2 7
+J:N0#n:6%>J:IV"
+BDFChar: 275 9501 7 3 6 -2 7
+J:N1>nF1sYJ:IV"
+BDFChar: 276 9502 7 2 6 -2 7
+i8EPOpcq)05X5;L
+BDFChar: 277 9503 7 2 6 -2 7
+5X7S"pu()gi8=S8
+BDFChar: 278 9504 7 2 6 -2 7
+i8EPOpu()gi8=S8
+BDFChar: 279 9505 7 2 6 -2 7
+i8EPgq"R*>5X5;L
+BDFChar: 280 9506 7 2 6 -2 7
+5X7U0q"We*i8=S8
+BDFChar: 281 9507 7 2 6 -2 7
+i8EPgq"We*i8=S8
+BDFChar: 282 9508 7 0 3 -2 7
+&.fBan.6-B&.egA
+BDFChar: 283 9509 7 0 3 -2 7
+&.fEBnF-u#&.egA
+BDFChar: 284 9510 7 0 4 -2 7
+3&ilWp^duJ&.egA
+BDFChar: 285 9511 7 0 4 -2 7
+&.fBapc(5m3&gm<
+BDFChar: 286 9512 7 0 4 -2 7
+3&ilWpc(5m3&gm<
+BDFChar: 287 9513 7 0 4 -2 7
+3&inmq"PC3&.egA
+BDFChar: 288 9514 7 0 4 -2 7
+&.fEJq"Qg.3&gm<
+BDFChar: 289 9515 7 0 4 -2 7
+3&inmq"Qg.3&gm<
+BDFChar: 290 9516 7 0 6 -2 3
+rX]VP&.egA
+BDFChar: 291 9517 7 0 6 -2 4
+nG_ng&.fBQ
+BDFChar: 292 9518 7 0 6 -2 4
+*r[2l&.fBQ
+BDFChar: 293 9519 7 0 6 -2 4
+rr2m.&.fBQ
+BDFChar: 294 9520 7 0 6 -2 3
+r\uks3&gm<
+BDFChar: 296 9522 7 0 6 -2 4
+55m`*3&ikt
+BDFChar: 297 9523 7 0 6 -2 4
+rr2mV3&ikt
+BDFChar: 298 9524 7 0 6 3 7
+&.fBarVuou
+BDFChar: 299 9525 7 0 6 2 7
+&.fEBrpTmf
+BDFChar: 300 9526 7 0 6 2 7
+&.fBorZ2%>
+BDFChar: 301 9527 7 0 6 2 7
+&.fEPrr)lt
+BDFChar: 302 9528 7 0 6 3 7
+3&ilWrVuou
+BDFChar: 303 9529 7 0 6 2 7
+3&inmrqHHn
+BDFChar: 304 9530 7 0 6 2 7
+3&il]r]U;^
+BDFChar: 305 9531 7 0 6 2 7
+3&insrr)lt
+BDFChar: 306 9532 7 0 6 -2 7
+&.fBarX]VP&.egA
+BDFChar: 307 9533 7 0 6 -2 7
+&.fEBrpUI1&.egA
+BDFChar: 308 9534 7 0 6 -2 7
+&.fBorZ2U^&.egA
+BDFChar: 309 9535 7 0 6 -2 7
+&.fEPrr*H?&.egA
+BDFChar: 310 9536 7 0 6 -2 7
+3&ilWrX]VP&.egA
+BDFChar: 311 9537 7 0 6 -2 7
+&.fBar\uks3&gm<
+BDFChar: 312 9538 7 0 6 -2 7
+3&ilWr\uks3&gm<
+BDFChar: 313 9539 7 0 6 -2 7
+3&inmrpUI1&.egA
+BDFChar: 314 9540 7 0 6 -2 7
+3&il]rZ2U^&.egA
+BDFChar: 315 9541 7 0 6 -2 7
+&.fEBrqJH43&gm<
+BDFChar: 316 9542 7 0 6 -2 7
+&.fBor]W;$3&gm<
+BDFChar: 317 9543 7 0 6 -2 7
+3&insrr*H?&.egA
+BDFChar: 318 9544 7 0 6 -2 7
+&.fEPrr+l:3&gm<
+BDFChar: 319 9545 7 0 6 -2 7
+3&inmrqJH43&gm<
+BDFChar: 320 9546 7 0 6 -2 7
+3&il]r]W;$3&gm<
+BDFChar: 321 9547 7 0 6 -2 7
+3&insrr+l:3&gm<
+BDFChar: 322 9476 7 0 6 3 3
+\c;^1
+BDFChar: 323 9477 7 0 6 2 4
+]"5HQ
+BDFChar: 324 9480 7 0 6 3 3
+WW3#!
+BDFChar: 325 9481 7 0 6 2 4
+WiE'!
+BDFChar: 326 9548 7 1 5 3 3
+fDkmO
+BDFChar: 327 9478 7 3 3 -2 7
+J:IWMJ:N.MJ:IV"
+BDFChar: 328 9479 7 2 4 -2 7
+i8=Uni8EMni8=S8
+BDFChar: 329 9482 7 3 3 -1 6
+J,k*"!.Y'"
+BDFChar: 330 9483 7 2 4 -1 6
+huM[8!8mk8
+BDFChar: 331 9549 7 1 5 2 4
+f\"gV
+BDFChar: 332 9550 7 3 3 -1 6
+J:N.M!.]TM
+BDFChar: 333 9551 7 2 4 -1 6
+i8EMn!8uen
+BDFChar: 334 9552 7 0 6 2 4
+rW)ot
+BDFChar: 335 9553 7 2 4 -2 7
+TV.sNTV.sNTV)8b
+BDFChar: 336 9554 7 3 6 -2 4
+n::"YJ:N.M
+BDFChar: 337 9555 7 2 6 -2 3
+pn4:QTV)8b
+BDFChar: 338 9556 7 2 6 -2 4
+pjflITV.qX
+BDFChar: 339 9557 7 0 3 -2 4
+n.>(#&.fBQ
+BDFChar: 340 9558 7 0 4 -2 3
+pa@O=-n#&q
+BDFChar: 341 9559 7 0 4 -2 4
+p^$(3-n$JD
+BDFChar: 342 9560 7 3 6 2 7
+J:N1>JFEO=
+BDFChar: 343 9561 7 2 6 3 7
+TV.sNp](9o
+BDFChar: 344 9562 7 2 6 2 7
+TV.sfJG9*E
+BDFChar: 345 9563 7 0 3 2 7
+&.fEB&F]Z"
+BDFChar: 346 9564 7 0 4 3 7
+-n$Jlp](9o
+BDFChar: 347 9565 7 0 4 2 7
+-n$M-#l"B"
+BDFChar: 348 9566 7 3 6 -2 7
+J:N1>JFJ)>J:IV"
+BDFChar: 349 9567 7 2 6 -2 7
+TV.sN\=fLfTV)8b
+BDFChar: 350 9568 7 2 6 -2 7
+TV.sfJ@M8FTV)8b
+BDFChar: 351 9569 7 0 3 -2 7
+&.fEB&F^5B&.egA
+BDFChar: 352 9570 7 0 4 -2 7
+-n$JlkU7i--n#&q
+BDFChar: 353 9571 7 0 4 -2 7
+-n$M-#j<Zb-n#&q
+BDFChar: 354 9572 7 0 6 -2 4
+rW)p/&.fBQ
+BDFChar: 355 9573 7 0 6 -2 3
+r[90C-n#&q
+BDFChar: 356 9574 7 0 6 -2 4
+rW)@7-n$JD
+BDFChar: 357 9575 7 0 6 2 7
+&.fEP!<)ru
+BDFChar: 358 9576 7 0 6 3 7
+-n$JlrVuou
+BDFChar: 359 9577 7 0 6 2 7
+-n$M3!<)ru
+BDFChar: 360 9578 7 0 6 -2 7
+&.fEP&H34P&.egA
+BDFChar: 361 9579 7 0 6 -2 7
+-n$Jlr[90C-n#&q
+BDFChar: 362 9580 7 0 6 -2 7
+-n$M3!:D6`-n#&q
+BDFChar: 363 9581 7 3 6 -2 3
+0L1/=J:IV"
+BDFChar: 364 9582 7 0 3 -2 3
+^`X1"&.egA
+BDFChar: 365 9583 7 0 3 3 7
+&.fBq^]4?7
+BDFChar: 366 9584 7 3 6 3 7
+J:N/80E;(Q
+BDFChar: 367 9585 7 0 6 -2 7
+!X&c7&0N)\J:IV"
+BDFChar: 368 9586 7 0 6 -2 7
+J3Y5"&-rOE!Wi?%
+BDFChar: 369 9587 7 0 6 -2 7
+Jj_"8&1AqpJq<t&
+BDFRefChar: 217 216 0 1 N
+BDFRefChar: 217 73 0 0 N
+BDFRefChar: 218 216 0 1 N
+BDFRefChar: 218 10 0 0 N
+BDFRefChar: 219 216 0 1 N
+BDFRefChar: 219 79 0 0 N
+BDFRefChar: 220 216 0 1 N
+BDFRefChar: 220 82 0 0 N
+BDFRefChar: 221 216 0 1 N
+BDFRefChar: 221 89 0 0 N
+BDFRefChar: 223 222 0 1 N
+BDFRefChar: 223 73 0 0 N
+BDFRefChar: 224 222 0 1 N
+BDFRefChar: 224 10 0 0 N
+BDFRefChar: 225 222 0 1 N
+BDFRefChar: 225 79 0 0 N
+BDFRefChar: 226 222 0 1 N
+BDFRefChar: 226 82 0 0 N
+BDFRefChar: 231 222 0 1 N
+BDFRefChar: 231 230 0 0 N
+BDFRefChar: 232 227 -1 1 N
+BDFRefChar: 232 230 0 0 N
+BDFRefChar: 233 228 0 1 N
+BDFRefChar: 233 230 0 0 N
+BDFRefChar: 234 216 0 1 N
+BDFRefChar: 234 230 0 0 N
+BDFRefChar: 235 227 -1 1 N
+BDFRefChar: 235 10 0 0 N
+BDFRefChar: 236 228 0 1 N
+BDFRefChar: 236 10 0 0 N
+BDFRefChar: 237 227 -1 1 N
+BDFRefChar: 237 82 0 0 N
+BDFRefChar: 238 228 0 1 N
+BDFRefChar: 238 82 0 0 N
+BDFRefChar: 239 227 -1 1 N
+BDFRefChar: 239 89 0 0 N
+BDFRefChar: 241 227 -1 1 N
+BDFRefChar: 241 73 0 0 N
+BDFRefChar: 242 228 0 1 N
+BDFRefChar: 242 73 0 0 N
+BDFRefChar: 243 240 0 1 N
+BDFRefChar: 243 73 0 0 N
+BDFRefChar: 244 240 0 1 N
+BDFRefChar: 244 7 0 0 N
+BDFRefChar: 245 227 -1 1 N
+BDFRefChar: 245 79 0 0 N
+BDFRefChar: 246 228 0 1 N
+BDFRefChar: 246 79 0 0 N
+BDFRefChar: 247 240 0 1 N
+BDFRefChar: 247 79 0 0 N
+BDFRefChar: 253 250 0 0 N
 EndBitmapFont
 EndSplineFont
