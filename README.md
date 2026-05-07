@@ -42,6 +42,12 @@ Ligatures are available for select combinations:
 - `:)` becomes `☺`
 - `:(` becomes `☹`
 
+## Installing the Font
+
+On most(?) systems, you can install the font by simply double-clicking on the
+`Apple_II_Reimagined.otf` file where your system's font-handler will install it
+(for example "Font Book" for MacOS)
+
 ## Software Used
 
 - [InkScape](https://inkscape.org/)

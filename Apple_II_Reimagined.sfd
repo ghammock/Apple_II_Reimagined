@@ -5,6 +5,7 @@ FamilyName: Apple II Reimagined
 Weight: Regular
 Copyright: Copyright (c) 2026, Gary Hammock (https://ghammock.dev)
 UComments: "2026-4-30: Created with FontForge (http://fontforge.org)"
+FontLog: "FONTLOG for Apple II Re-imagined+AAoAPQA9AD0APQA9AD0APQA9AD0APQA9AD0APQA9AD0APQA9AD0APQA9AD0APQA9AD0APQA9AD0APQA9AD0APQA9AAoACgAA-This file provides information on the Apple II Re-imagined typeface+AAoA-and font software.  This information should be distributed along with+AAoA-the Apple II Re-imagined font and any derivative works.+AAoACgAA-Basic Font Information+AAoA-----------------------+AAoACgAA-The Apple II Re-imagined typeface was created to be reminiscent of the+AAoA-Apple II bitmap font.  I wanted to build a retro/nostalgia project and+AAoA-reminisced about the Apple IIe computers that we had in our middle+AAoA-school keyboarding class (which were way out-of-date, even then).  We+AAoA-played Oregon Trail once we finished daily typing lessons using+AAoAIgAA-MasterType+ACIA or the lesser known +ACIA-Type!+ACIA (both by Br+APgA-derbund software).+AAoACgAA-Information for Contributors+AAoA-----------------------------+AAoACgAA-Apple II Re-imagined is released under the OFL 1.1.  See+AAoA-https://openfontlicense.org/how-to-use-the-ofl/ for information+AAoA-on what you're allowed to change or modify.+AAoACgAA-ChangeLog+AAoA----------+AAoACgAA-2026-05-07 (Gary Hammock):+AAoA  - Initial FONTLOG creation, 383 glyphs currently in typeface.+AAoA"
 Version: 001.000
 ItalicAngle: 0
 UnderlinePosition: -100
@@ -21,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1777573846
-ModificationTime: 1778173765
+ModificationTime: 1778177111
 PfmFamily: 49
 TTFWeight: 400
 TTFWidth: 5
@@ -53,7 +54,7 @@ NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 468 39 12
+WinInfo: 0 39 12
 BeginPrivate: 1
 BlueValues 13 [0 0 700 700]
 EndPrivate
@@ -4012,44 +4013,44 @@ EndChar
 
 StartChar: arrowright
 Encoding: 8594 8594 117
-Width: 700
+Width: 678
 Flags: W
-HStem: 100 100<300 400> 200 100<400 500> 400 100<0 500 600 700> 600 100<400 500> 700 100<300 400>
-VStem: 300 100<100 200 700 800> 400 100<200 300 600 700> 500 100<300 400 500 600>
+HStem: 100 100<280.133 380.133> 200 100<380.133 480.133> 400 100<-19.8672 480.133 580.133 680.133> 600 100<380.133 480.133> 700 100<280.133 380.133>
+VStem: 280.133 100<100 200 700 800> 380.133 100<200 300 600 700> 480.133 100<300 400 500 600>
 LayerCount: 2
 Fore
 SplineSet
-700 400 m 1x31
- 600 400 l 1
- 600 300 l 1x71
- 500 300 l 1
- 500 200 l 1x72
- 400 200 l 1
- 400 100 l 1
- 300 100 l 1
- 300 200 l 1
- 400 200 l 1xa4
- 400 300 l 1
- 500 300 l 1x62
- 500 400 l 1
- 0 400 l 1
- 0 500 l 1
- 500 500 l 1x61
- 500 600 l 1
- 400 600 l 1x72
- 400 700 l 1x74
- 300 700 l 1
- 300 800 l 1
- 400 800 l 1x2c
- 400 700 l 1x34
- 500 700 l 1
- 500 600 l 1x32
- 600 600 l 1
- 600 500 l 1
- 700 500 l 1
- 700 400 l 1x31
+680.1328125 400 m 1x31
+ 580.1328125 400 l 1
+ 580.1328125 300 l 1x71
+ 480.1328125 300 l 1
+ 480.1328125 200 l 1x72
+ 380.1328125 200 l 1
+ 380.1328125 100 l 1
+ 280.1328125 100 l 1
+ 280.1328125 200 l 1
+ 380.1328125 200 l 1xa4
+ 380.1328125 300 l 1
+ 480.1328125 300 l 1x62
+ 480.1328125 400 l 1
+ -19.8671875 400 l 1
+ -19.8671875 500 l 1
+ 480.1328125 500 l 1x61
+ 480.1328125 600 l 1
+ 380.1328125 600 l 1x72
+ 380.1328125 700 l 1x74
+ 280.1328125 700 l 1
+ 280.1328125 800 l 1
+ 380.1328125 800 l 1x2c
+ 380.1328125 700 l 1x34
+ 480.1328125 700 l 1
+ 480.1328125 600 l 1x32
+ 580.1328125 600 l 1
+ 580.1328125 500 l 1
+ 680.1328125 500 l 1
+ 680.1328125 400 l 1x31
 EndSplineSet
-Validated: 5
+Validated: 524293
 Ligature2: "'liga' Standard Ligatures in Latin lookup 0-1" hyphen greater
 EndChar
 
