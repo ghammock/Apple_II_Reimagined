@@ -21,7 +21,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1777573846
-ModificationTime: 1778018148
+ModificationTime: 1778030106
 PfmFamily: 49
 TTFWeight: 400
 TTFWidth: 5
@@ -53,12 +53,13 @@ NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 9321 39 12
+WinInfo: 0 39 12
 BeginPrivate: 1
 BlueValues 13 [0 0 700 700]
 EndPrivate
+TeXData: 1 0 0 734003 367001 244667 524288 1048576 244667 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
 AnchorClass2: "top" "'mark' Mark Positioning in Latin lookup 0-1"
-BeginChars: 1114112 370
+BeginChars: 1114112 382
 
 StartChar: exclam
 Encoding: 33 33 0
@@ -1510,7 +1511,6 @@ Width: 700
 Flags: W
 HStem: 0 21G<100 200 500 600> 200 100<200 500> 500 100<200 300 400 500> 600 100<300 400>
 VStem: 100 100<0 200 300 500> 200 100<500 600> 300 100<600 700> 400 100<500 600> 500 100<0 200 300 500>
-AnchorPoint: "top" 350 700 mark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -1758,7 +1758,7 @@ EndChar
 StartChar: I
 Encoding: 73 73 49
 Width: 700
-Flags: HMW
+Flags: HMWO
 HStem: 0 100<200 300 400 500> 600 100<200 300 400 500>
 VStem: 200 300<0 100 600 700> 300 3000
 LayerCount: 2
@@ -8627,12 +8627,13 @@ VStem: 300 100<0 100>
 LayerCount: 2
 Fore
 Refer: 250 9829 N 1 0 0 1 0 0 2
+Validated: 1
 EndChar
 
 StartChar: SF010000
 Encoding: 9484 9484 254
 Width: 700
-Flags: HW
+Flags: W
 HStem: 300 100<400 700>
 VStem: 300 100<-200 300>
 LayerCount: 2
@@ -8646,6 +8647,7 @@ SplineSet
  300 -200 l 1
  300 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni250D
@@ -8665,6 +8667,7 @@ SplineSet
  300 -200 l 1xa0
  300 500 l 1xc0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni250E
@@ -8684,6 +8687,7 @@ SplineSet
  200 -200 l 1
  200 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni250F
@@ -8703,6 +8707,7 @@ SplineSet
  200 -200 l 1
  200 500 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF030000
@@ -8722,6 +8727,7 @@ SplineSet
  300 -200 l 1
  300 300 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2511
@@ -8741,6 +8747,7 @@ SplineSet
  300 -200 l 1
  300 200 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2512
@@ -8760,6 +8767,7 @@ SplineSet
  200 -200 l 1
  200 300 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2513
@@ -8779,6 +8787,7 @@ SplineSet
  200 -200 l 1
  200 200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF100000
@@ -8795,6 +8804,7 @@ SplineSet
  0 300 l 1
  0 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2501
@@ -8810,6 +8820,7 @@ SplineSet
  0 200 l 1
  0 500 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF110000
@@ -8825,6 +8836,7 @@ SplineSet
  300 800 l 1
  400 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2503
@@ -8840,6 +8852,7 @@ SplineSet
  200 800 l 1
  500 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF020000
@@ -8859,6 +8872,7 @@ SplineSet
  400 800 l 1
  400 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2515
@@ -8878,6 +8892,7 @@ SplineSet
  400 800 l 1
  400 500 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2516
@@ -8897,6 +8912,7 @@ SplineSet
  500 800 l 1
  500 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2517
@@ -8915,12 +8931,13 @@ SplineSet
  500 800 l 1
  500 500 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF040000
 Encoding: 9496 9496 270
 Width: 700
-Flags: HW
+Flags: W
 HStem: 300 100<0 300>
 VStem: 300 100<400 800>
 LayerCount: 2
@@ -8934,6 +8951,7 @@ SplineSet
  400 800 l 1
  400 300 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2519
@@ -8953,6 +8971,7 @@ SplineSet
  400 800 l 1xa0
  400 200 l 1xc0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni251A
@@ -8972,6 +8991,7 @@ SplineSet
  500 800 l 1
  500 300 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni251B
@@ -8990,6 +9010,7 @@ SplineSet
  500 800 l 1
  500 200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF080000
@@ -9010,6 +9031,7 @@ SplineSet
  300 -200 l 1
  300 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni251D
@@ -9030,6 +9052,7 @@ SplineSet
  300 -200 l 1
  300 800 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni251E
@@ -9052,6 +9075,7 @@ SplineSet
  200 300 l 1
  200 800 l 1xc0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni251F
@@ -9074,6 +9098,7 @@ SplineSet
  300 400 l 1
  300 800 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2520
@@ -9094,6 +9119,7 @@ SplineSet
  200 -200 l 1
  200 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2521
@@ -9116,6 +9142,7 @@ SplineSet
  200 200 l 1
  200 800 l 1xc0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2522
@@ -9138,6 +9165,7 @@ SplineSet
  300 500 l 1
  300 800 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2523
@@ -9158,6 +9186,7 @@ SplineSet
  200 -200 l 1
  200 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF090000
@@ -9179,6 +9208,7 @@ SplineSet
  300 400 l 1
  300 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2525
@@ -9200,6 +9230,7 @@ SplineSet
  300 500 l 1
  300 800 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2526
@@ -9223,6 +9254,7 @@ SplineSet
  200 400 l 1
  200 800 l 1xc0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2527
@@ -9245,6 +9277,7 @@ SplineSet
  300 400 l 1
  300 800 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2528
@@ -9265,6 +9298,7 @@ SplineSet
  500 800 l 1
  500 -200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2529
@@ -9287,6 +9321,7 @@ SplineSet
  400 200 l 1
  400 -200 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni252A
@@ -9309,6 +9344,7 @@ SplineSet
  500 500 l 1
  500 -200 l 1xc0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni252B
@@ -9329,6 +9365,7 @@ SplineSet
  500 800 l 1
  500 -200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF060000
@@ -9349,6 +9386,7 @@ SplineSet
  700 400 l 1
  700 300 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni252D
@@ -9371,6 +9409,7 @@ SplineSet
  700 400 l 1
  700 300 l 1x60
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni252E
@@ -9393,6 +9432,7 @@ SplineSet
  700 500 l 1
  700 200 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni252F
@@ -9413,6 +9453,7 @@ SplineSet
  0 500 l 1
  700 500 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2530
@@ -9433,27 +9474,30 @@ SplineSet
  0 400 l 1
  700 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2531
 Encoding: 9521 9521 295
 Width: 700
-Flags: H
+HStem: 200 300<0 200> 300 100<500 700>
+VStem: 200 300<-200 200>
 LayerCount: 2
 Fore
 SplineSet
-700 400 m 1
+700 400 m 1x60
  700 300 l 1
- 500 300 l 1
+ 500 300 l 1x60
  500 -200 l 1
  200 -200 l 1
  200 200 l 1
  0 200 l 1
  0 500 l 1
- 500 500 l 1
+ 500 500 l 1xa0
  500 400 l 1
- 700 400 l 1
+ 700 400 l 1x60
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2532
@@ -9476,6 +9520,7 @@ SplineSet
  200 500 l 1
  700 500 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2533
@@ -9496,6 +9541,7 @@ SplineSet
  0 500 l 1
  700 500 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF070000
@@ -9516,6 +9562,7 @@ SplineSet
  300 400 l 1
  300 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2535
@@ -9538,6 +9585,7 @@ SplineSet
  300 500 l 1
  300 800 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2536
@@ -9560,6 +9608,7 @@ SplineSet
  300 400 l 1
  300 800 l 1x60
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2537
@@ -9580,6 +9629,7 @@ SplineSet
  700 200 l 1
  0 200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2538
@@ -9600,6 +9650,7 @@ SplineSet
  700 300 l 1
  0 300 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2539
@@ -9622,6 +9673,7 @@ SplineSet
  500 200 l 1
  0 200 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni253A
@@ -9644,6 +9696,7 @@ SplineSet
  200 300 l 1
  0 300 l 1x60
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni253B
@@ -9664,6 +9717,7 @@ SplineSet
  200 500 l 1
  200 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF050000
@@ -9688,6 +9742,7 @@ SplineSet
  300 400 l 1
  300 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni253D
@@ -9712,6 +9767,7 @@ SplineSet
  300 500 l 1
  300 800 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni253E
@@ -9736,6 +9792,7 @@ SplineSet
  300 400 l 1
  300 800 l 1x60
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni253F
@@ -9760,6 +9817,7 @@ SplineSet
  300 500 l 1
  300 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2540
@@ -9784,6 +9842,7 @@ SplineSet
  200 400 l 1
  200 800 l 1xc0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2541
@@ -9808,6 +9867,7 @@ SplineSet
  300 400 l 1
  300 800 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2542
@@ -9832,6 +9892,7 @@ SplineSet
  200 400 l 1
  200 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2543
@@ -9856,6 +9917,7 @@ SplineSet
  200 500 l 1
  200 800 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2544
@@ -9880,6 +9942,7 @@ SplineSet
  200 400 l 1
  200 800 l 1x60
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2545
@@ -9904,6 +9967,7 @@ SplineSet
  300 500 l 1
  300 800 l 1x90
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2546
@@ -9928,6 +9992,7 @@ SplineSet
  300 400 l 1
  300 800 l 1x50
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2547
@@ -9952,6 +10017,7 @@ SplineSet
  200 500 l 1
  200 800 l 1xc0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2548
@@ -9976,6 +10042,7 @@ SplineSet
  300 500 l 1
  300 800 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2549
@@ -10000,6 +10067,7 @@ SplineSet
  200 500 l 1
  200 800 l 1xa0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni254A
@@ -10024,6 +10092,7 @@ SplineSet
  200 400 l 1
  200 800 l 1x60
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni254B
@@ -10048,6 +10117,7 @@ SplineSet
  200 500 l 1
  200 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2504
@@ -10074,6 +10144,7 @@ SplineSet
  100 400 l 1
  100 300 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2505
@@ -10101,6 +10172,7 @@ SplineSet
  100 500 l 1
  100 200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2508
@@ -10132,6 +10204,7 @@ SplineSet
  100 400 l 1
  100 300 l 1
 EndSplineSet
+Validated: 524289
 EndChar
 
 StartChar: uni2509
@@ -10163,6 +10236,7 @@ SplineSet
  100 500 l 1
  100 200 l 1
 EndSplineSet
+Validated: 524289
 EndChar
 
 StartChar: uni254C
@@ -10183,6 +10257,7 @@ SplineSet
  300 400 l 1
  300 300 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2506
@@ -10209,6 +10284,7 @@ SplineSet
  300 500 l 1
  400 500 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni2507
@@ -10236,6 +10312,7 @@ SplineSet
  200 500 l 1
  500 500 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni250A
@@ -10267,6 +10344,7 @@ SplineSet
  400 400 l 1
  300 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni250B
@@ -10298,6 +10376,7 @@ SplineSet
  500 400 l 1
  200 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni254D
@@ -10319,6 +10398,7 @@ SplineSet
  300 500 l 1
  300 200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni254E
@@ -10340,6 +10420,7 @@ SplineSet
  400 400 l 1
  300 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni254F
@@ -10361,6 +10442,7 @@ SplineSet
  500 400 l 1
  200 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF430000
@@ -10381,6 +10463,7 @@ SplineSet
  700 400 l 1
  0 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF240000
@@ -10401,6 +10484,7 @@ SplineSet
  400 -200 l 1
  400 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF510000
@@ -10423,6 +10507,7 @@ SplineSet
  300 -200 l 1
  300 500 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF520000
@@ -10446,6 +10531,7 @@ SplineSet
  200 -200 l 1
  200 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF390000
@@ -10471,6 +10557,7 @@ SplineSet
  700 300 l 1
  700 200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF220000
@@ -10493,6 +10580,7 @@ SplineSet
  300 -200 l 1
  300 200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF210000
@@ -10516,6 +10604,7 @@ SplineSet
  200 -200 l 1
  200 300 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF250000
@@ -10541,6 +10630,7 @@ SplineSet
  0 400 l 1
  0 500 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF500000
@@ -10563,6 +10653,7 @@ SplineSet
  400 800 l 1
  400 500 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF490000
@@ -10585,6 +10676,7 @@ SplineSet
  500 800 l 1
  500 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF380000
@@ -10610,6 +10702,7 @@ SplineSet
  400 800 l 1
  500 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF280000
@@ -10632,6 +10725,7 @@ SplineSet
  400 800 l 1
  400 200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF270000
@@ -10654,6 +10748,7 @@ SplineSet
  500 800 l 1
  500 300 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF260000
@@ -10679,6 +10774,7 @@ SplineSet
  0 400 l 1
  0 500 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF360000
@@ -10703,6 +10799,7 @@ SplineSet
  300 800 l 1
  400 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF370000
@@ -10729,6 +10826,7 @@ SplineSet
  400 -200 l 1
  400 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF420000
@@ -10760,6 +10858,7 @@ SplineSet
  700 500 l 1
  700 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF190000
@@ -10784,6 +10883,7 @@ SplineSet
  300 200 l 1
  0 200 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF200000
@@ -10809,6 +10909,7 @@ SplineSet
  400 -200 l 1
  400 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF230000
@@ -10839,6 +10940,7 @@ SplineSet
  400 -200 l 1
  400 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF470000
@@ -10864,6 +10966,7 @@ SplineSet
  700 400 l 1
  0 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF480000
@@ -10888,6 +10991,7 @@ SplineSet
  0 300 l 1
  0 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF410000
@@ -10918,6 +11022,7 @@ SplineSet
  700 400 l 1
  0 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF450000
@@ -10943,6 +11048,7 @@ SplineSet
  700 400 l 1
  0 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF460000
@@ -10967,6 +11073,7 @@ SplineSet
  0 300 l 1
  0 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF400000
@@ -10997,6 +11104,7 @@ SplineSet
  300 800 l 1
  300 400 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF540000
@@ -11029,6 +11137,7 @@ SplineSet
  300 500 l 1
  300 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF530000
@@ -11061,6 +11170,7 @@ SplineSet
  200 800 l 1
  300 800 l 1
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: SF440000
@@ -11100,6 +11210,7 @@ SplineSet
  300 800 l 1xd0
  300 400 l 1xe0
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uni256D
@@ -11126,6 +11237,7 @@ SplineSet
  400 200 l 1
  400 -200 l 1
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni256E
@@ -11152,6 +11264,7 @@ SplineSet
  300 200 l 1xa0
  400 200 l 1x90
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni256F
@@ -11178,6 +11291,7 @@ SplineSet
  200 400 l 1
  200 300 l 1
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni2570
@@ -11204,6 +11318,7 @@ SplineSet
  500 400 l 1
  700 400 l 1
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni2571
@@ -11250,6 +11365,7 @@ SplineSet
  100 0 l 1
  100 -200 l 1
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni2572
@@ -11296,6 +11412,7 @@ SplineSet
  600 -200 l 1xa010
  600 0 l 1xa020
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uni2573
@@ -11372,9 +11489,223 @@ SplineSet
  100 0 l 1
  100 -200 l 1
 EndSplineSet
+Validated: 5
+EndChar
+
+StartChar: uni2574
+Encoding: 9588 9588 370
+Width: 700
+HStem: 300 100<0 300>
+VStem: 0 300<300 400>
+LayerCount: 2
+Fore
+SplineSet
+0 400 m 1
+ 300 400 l 1
+ 300 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2575
+Encoding: 9589 9589 371
+Width: 700
+VStem: 300 100<400 800>
+LayerCount: 2
+Fore
+SplineSet
+400 800 m 1
+ 400 400 l 1
+ 300 400 l 1
+ 300 800 l 1
+ 400 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2576
+Encoding: 9590 9590 372
+Width: 700
+HStem: 300 100<400 700>
+VStem: 400 300<300 400>
+LayerCount: 2
+Fore
+SplineSet
+400 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 400 300 l 1
+ 400 400 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2577
+Encoding: 9591 9591 373
+Width: 700
+VStem: 300 100<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+400 300 m 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1
+ 400 300 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2578
+Encoding: 9592 9592 374
+Width: 700
+HStem: 200 300<0 300>
+VStem: 0 300<200 500>
+LayerCount: 2
+Fore
+SplineSet
+0 500 m 1
+ 300 500 l 1
+ 300 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni2579
+Encoding: 9593 9593 375
+Width: 700
+HStem: 400 400<200 500>
+VStem: 200 300<400 800>
+LayerCount: 2
+Fore
+SplineSet
+500 800 m 1
+ 500 400 l 1
+ 200 400 l 1
+ 200 800 l 1
+ 500 800 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni257A
+Encoding: 9594 9594 376
+Width: 700
+HStem: 200 300<400 700>
+VStem: 400 300<200 500>
+LayerCount: 2
+Fore
+SplineSet
+400 500 m 1
+ 700 500 l 1
+ 700 200 l 1
+ 400 200 l 1
+ 400 500 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni257B
+Encoding: 9595 9595 377
+Width: 700
+VStem: 200 300<-200 300>
+LayerCount: 2
+Fore
+SplineSet
+500 300 m 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 300 l 1
+ 500 300 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni257C
+Encoding: 9596 9596 378
+Width: 700
+HStem: 200 300<300 700>
+LayerCount: 2
+Fore
+SplineSet
+300 500 m 1
+ 700 500 l 1
+ 700 200 l 1
+ 300 200 l 1
+ 300 300 l 1
+ 0 300 l 1
+ 0 400 l 1
+ 300 400 l 1
+ 300 500 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni257D
+Encoding: 9597 9597 379
+Width: 700
+VStem: 200 300<-200 400>
+LayerCount: 2
+Fore
+SplineSet
+500 400 m 1
+ 500 -200 l 1
+ 200 -200 l 1
+ 200 400 l 1
+ 300 400 l 1
+ 300 800 l 1
+ 400 800 l 1
+ 400 400 l 1
+ 500 400 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni257E
+Encoding: 9598 9598 380
+Width: 700
+HStem: 200 300<0 400>
+LayerCount: 2
+Fore
+SplineSet
+400 400 m 1
+ 700 400 l 1
+ 700 300 l 1
+ 400 300 l 1
+ 400 200 l 1
+ 0 200 l 1
+ 0 500 l 1
+ 400 500 l 1
+ 400 400 l 1
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uni257F
+Encoding: 9599 9599 381
+Width: 700
+VStem: 200 300<300 800>
+LayerCount: 2
+Fore
+SplineSet
+400 300 m 1
+ 400 -200 l 1
+ 300 -200 l 1
+ 300 300 l 1
+ 200 300 l 1
+ 200 800 l 1
+ 500 800 l 1
+ 500 300 l 1
+ 400 300 l 1
+EndSplineSet
+Validated: 1
 EndChar
 EndChars
-BitmapFont: 10 377 8 2 1
+BitmapFont: 10 389 8 2 1
 BDFChar: 0 33 7 3 3 0 6
 J:N0#J,k*"
 BDFChar: 1 34 7 2 4 4 6
@@ -12117,6 +12448,30 @@ BDFChar: 368 9586 7 0 6 -2 7
 J3Y5"&-rOE!Wi?%
 BDFChar: 369 9587 7 0 6 -2 7
 Jj_"8&1AqpJq<t&
+BDFChar: 370 9588 7 0 2 3 3
+huE`W
+BDFChar: 371 9589 7 3 3 4 7
+J:N0#
+BDFChar: 372 9590 7 4 6 3 3
+huE`W
+BDFChar: 373 9591 7 3 3 -2 2
+J:N0#J,fQL
+BDFChar: 374 9592 7 0 2 2 4
+i8EMn
+BDFChar: 375 9593 7 2 4 4 7
+i8EPO
+BDFChar: 376 9594 7 4 6 2 4
+i8EMn
+BDFChar: 377 9595 7 2 4 -2 2
+i8EPOhuE`W
+BDFChar: 378 9596 7 0 6 2 4
+*r[2\
+BDFChar: 379 9597 7 2 4 -2 7
+5X7S"i8EPOi8=S8
+BDFChar: 380 9598 7 0 6 2 4
+nG_nW
+BDFChar: 381 9599 7 2 4 -2 7
+i8EPOi'9Om5X5;L
 BDFRefChar: 217 216 0 1 N
 BDFRefChar: 217 73 0 0 N
 BDFRefChar: 218 216 0 1 N
