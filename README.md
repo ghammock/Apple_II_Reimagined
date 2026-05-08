@@ -13,6 +13,9 @@ typing lessons using [MasterType] or the lesser known "Type!" (both by
 I don't know if this will ever be a "complete" typeface, since I mainly needed
 the Latin glyphs and box-drawing elements for a [TUI].
 
+If you end up using it for anything, let me know.  I'd like to see where it ends
+up.
+
 [Apple IIe]: https://en.wikipedia.org/wiki/Apple_IIe
 [Oregon Trail]: https://en.wikipedia.org/wiki/The_Oregon_Trail_(1985_video_game)
 [MasterType]: https://en.wikipedia.org/wiki/MasterType
@@ -41,6 +44,16 @@ Ligatures are available for select combinations:
 - `</3` becomes `💔`
 - `:)` becomes `☺`
 - `:(` becomes `☹`
+
+## Examples
+
+The figure below shows a simple glyph chart of the ASCII printables:
+
+![The glyph chart of the ASCII printable characters in the typeface](docs/images/glyph_chart.png)
+
+A sample Python snippet using the Apple II Reimagined typeface:
+
+![A Screenshot showing the typeface used in a Python snippet](docs/images/apple_ii_reimagined-python-screenshot.png)
 
 ## Readability
 
@@ -86,16 +99,16 @@ render content inside `<pre>` tags that simulate TUIs, CLIs, etc.
 
 ## TODOs
 
-[ ] Finish making the combining diacritical marks
-[ ] Mathematical operators
-[ ] More ligature substitutions
-    - Emojis: (e.g. `;)` becomes `😉`)
-    - Programming: (e.g. `!=` becomes `≠`)
-    - Mathematics: (e.g. `^2` becomes `²`)
-[ ] Full superscript/subscript support
-[ ] Support emoji variation selector (U+FE0F) and color layers
-    - e.g. `black_heart_suit` (U+2665) + Variation Selector (U+FE0F) = `♥️`
-    - May be outside of FontForge's current capability except through color layers
+- [ ] Finish making the combining diacritical marks
+- [ ] Mathematical operators
+- [ ] More ligature substitutions
+      - Emojis: (e.g. `;)` becomes `😉`)
+      - Programming: (e.g. `!=` becomes `≠`)
+      - Mathematics: (e.g. `^2` becomes `²`)
+- [ ] Full superscript/subscript support
+- [ ] Support emoji variation selector (U+FE0F) and color layers
+      - e.g. `black_heart_suit` (U+2665) + Variation Selector (U+FE0F) = `♥️`
+      - May be outside of FontForge's current capability except through color layers
 
 ## License
 
