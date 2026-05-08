@@ -22,12 +22,12 @@ the Latin glyphs and box-drawing elements for a [TUI].
 ## The Typeface
 
 _Apple II Re-imagined_ is a monospaced, pixelated typeface with 10 pixel bitmap
-strikes and available hinting.  The typeface currently consists of 383 glyphs
-including:
+strikes and available hinting.  It has a 1000 unit em-spacing (800 ascent /
+200 descent).  The typeface currently consists of 383 glyphs including:
 
-- 95 basic Latin,
+- 95 basic Latin (`U+0020`–`U+007E`),
 - 53 Latin-1 supplement,
-- 128 box drawing glyphs,
+- 128 box drawing glyphs (`U+2500`–`U+257F`),
 - 22 block elements,
 - 13 symbols for legacy computing,
 - 17 emoticons, and
@@ -41,6 +41,31 @@ Ligatures are available for select combinations:
 - `</3` becomes `💔`
 - `:)` becomes `☺`
 - `:(` becomes `☹`
+
+## Readability
+
+I recognize that this font isn't great for readability at small point sizes.
+Remember the original Apple Monitor II with an Apple IIe had a (sort of) "dot
+pitch" of about 2 pixels per mm.
+
+The monitor II was a 4:3 monitor with a screen size of 12 inches—meaning that
+it was approximately 244 mm wide by 183 mm high.  The (text-mode) graphics, with
+the 80 character card, was 80 characters x 24 lines.  This meant that each
+character fit into a rectangle roughly 3 mm wide by 7.6 mm tall (ignoring
+screen margins).  Assuming the bitmap glyph size was 10 pixels tall by 7 pixels
+wide, we get:
+
+> 10 pixels / 7.6 mm = 1.32 pixels/mm (tall)
+>
+> 7 pixels / 3 mm = 2.33 pixels/mm (wide)
+
+Since 1 typographic point ("pt") is roughly 0.353 mm, for a 7.6 mm
+line height, this corresponds to an effective font size of about 22 pt.
+
+The font will look visibly smoother at sizes less than 22 pt, but it suffers
+from readability due to small opening sizes and not having enough original
+resolution for non-uniform bowls and curves (such as in typefaces with "heavy"
+baseline glyphs.)
 
 ## Installing the Font
 

@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>TUI/Table Font Test</title>
+
+  <meta name="author" content="Gary Hammock">
+  <meta name="description" content="Allows the testing and visualization of monospaced fonts for TUIs and Tables.">
+  <meta name="keywords" content="Text User Interface, TUI, monospaced">
+
+  <style>
+    @font-face {
+      font-family: "apple_ii";
+      src: url("Apple_II_Reimagined.otf");
+    }
+
+    :root {
+      --font-mono: "apple_ii";
+      --font-sans: "sans-serif";
+      --color-black: #030303;
+      --color-text-primary: #9400FF;
+      --color-text-secondary: #006DFF;
+    }
+
+    .wrap {
+      font-size: 14pt;
+      line-height: 1.4;
+      color: var(--color-black);
+      padding: 1rem 0;
+    }
+
+    .section { margin-bottom: 2rem; }
+
+    .label {
+      font-family: var(--font-sans);
+      font-size: 18pt;
+      font-weight: 500;
+      color: var(--color-black);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-bottom: 1.5rem;
+    }
+
+    .pre {
+      font-family: var(--font-mono);
+      white-space: pre;
+      overflow-x: auto;
+      line-height: 1em;
+      padding: 2em;
+    }
+
+    .code {
+      line-height: 1.5em;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 0;
+      margin-bottom: 1.25rem;
+      border-bottom: 0.5px solid var(--color-text-secondary);
+    }
+
+    .tab {
+      font-family: var(--font-sans);
+      font-size: 14pt;
+      padding: 6px 14px;
+      cursor: pointer;
+      color: var(--color-text-secondary);
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+      background: none;
+      border-top: none;
+      border-left: none;
+      border-right: none;
+    }
+
+    .tab.active {
+      color: var(--color-text-primary);
+      border-bottom-color: var(--color-text-primary);
+      font-weight: 500;
+    }
+
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    .size-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 1rem;
+    }
+
+    .size-row label {
+      font-family: var(--font-sans);
+      font-size: 14pt;
+      color: var(--color-black);
+    }
+
+    .size-row input { width: 140px; }
+
+    .size-row span {
+      font-family: var(--font-sans);
+      font-size: 14pt;
+      font-weight: 500;
+      min-width: 30px;
+    }
+  </style>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/atom-one-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="size-row">
+            <label>Font size</label>
+            <input type="range" min="10" max="28" value="14" id="fsz" step="1">
+            <span id="fsz-out">14pt</span>
+        </div>
+        <div class="tabs">
+            <button class="tab active" onclick="show('code')">Code</button>
+            <button class="tab" onclick="show('light')">Light Table</button>
+            <button class="tab" onclick="show('heavy')">Heavy Table</button>
+            <button class="tab" onclick="show('double')">Double-Line Table</button>
+            <button class="tab" onclick="show('mixed')">Mixed-Line Table</button>
+            <button class="tab" onclick="show('dash')">Dashed-Line Table</button>
+            <button class="tab" onclick="show('tui')">TUI Dashboard</button>
+            <button class="tab" onclick="show('matrix')">Glyph Matrix</button>
+        </div>
+        <div id="code" class="panel active">
+            <div class="label">Code - Python</div>
+            <div class="pre hljs code" id="code-pre"></div>
+        </div>
+        <div id="light" class="panel">
+            <div class="label">Light Lines — U+2500 Family</div>
+            <div class="pre" id="light-pre"></div>
+        </div>
+        <div id="heavy" class="panel">
+            <div class="label">Heavy Lines — U+2500 Family</div>
+            <div class="pre" id="heavy-pre"></div>
+        </div>
+        <div id="double" class="panel">
+            <div class="label">Double Lines — U+2550 Family</div>
+            <div class="pre" id="double-pre"></div>
+        </div>
+        <div id="mixed" class="panel">
+            <div class="label">Mixed Light/Heavy</div>
+            <div class="pre" id="mixed-pre"></div>
+        </div>
+        <div id="dash" class="panel">
+            <div class="label">Dashed & Dotted Variants</div>
+            <div class="pre" id="dash-pre"></div>
+        </div>
+        <div id="tui" class="panel">
+            <div class="label">TUI Dashboard Simulation</div>
+            <div class="pre" id="tui-pre"></div>
+        </div>
+        <div id="matrix" class="panel">
+            <div class="label">Full Box-Drawing Glyph Matrix U+2500–U+257F</div>
+            <div class="pre" id="matrix-pre"></div>
+        </div>
+    </div>
+    <script>
+    /**
+     * Pads a string to the specified width.
+     *
+     * @param {string} s - The string to pad with whitespace.
+     * @param {integer} n - The size to pad the string.
+     * @param {boolean} right - If true, right-pad instead of left-pad.
+     *
+     * @returns {string} The padded string
+     */
+    function pad(s, n, right) {
+      s = String(s);
+      while (s.length < n) s = right ? s + ' ' : ' ' + s;
+      return s;
+    }
+
+    const COLS = [18, 10, 10, 12];
+
+    const TABLE_DATA = {
+      header: ['Process', 'PID', 'CPU%', 'Memory'],
+      data: [
+        ['rest-server',  '12847', '3.2', '128 MB'],
+        ['node-worker',  '12901', '1.8', '64 MB'],
+        ['notif-daemon', '13002', '0.4', '32 MB'],
+        ['img_cache',    '13118', '0.1', '256 MB'],
+      ],
+      footer: ['Total', '4 proc', '5.5', '480 MB'],
+    };
+
+    // null = default separator (g.ML/XX/MR); string key = named separator from g.seps
+    const UNIFORM_ROWS = [TABLE_DATA.header, null, ...TABLE_DATA.data, null, TABLE_DATA.footer];
+    const MIXED_ROWS   = [
+      TABLE_DATA.header, null,
+      ...TABLE_DATA.data.flatMap((r, i) => i < TABLE_DATA.data.length - 1 ? [r, 'mid'] : [r]),
+      null, TABLE_DATA.footer,
+    ];
+
+    /**
+     * Builds a box-drawing table from a glyph set, row definitions, and column widths.
+     *
+     * Row entries: data array → rendered row; null → default separator (g.H + g.ML/XX/MR);
+     * string key → separator from g.seps[key] = { H, ML, XX, MR }.
+     *
+     * @param {Object} g - Glyph set: H, V, TL, TM, TR, BL, BM, BR, ML, MR, XX[, seps].
+     * @param {Array} rows - Data rows interspersed with separator sentinels.
+     * @param {number[]} cols - Column content widths (1 space of padding added per side).
+     * @returns {string}
+     */
+    function buildTable(g, rows, cols) {
+      const line = (h, l, m, r) => l + cols.map(c => h.repeat(c + 2)).join(m) + r;
+      let out = line(g.H, g.TL, g.TM, g.TR) + '\n';
+      rows.forEach(r => {
+        if (r === null) {
+          out += line(g.H, g.ML, g.XX, g.MR) + '\n';
+        } else if (typeof r === 'string') {
+          const s = g.seps[r];
+          out += line(s.H, s.ML, s.XX, s.MR) + '\n';
+        } else {
+          out += g.V + r.map((c, j) => ' ' + pad(c, cols[j], true) + ' ').join(g.V) + g.V + '\n';
+        }
+      });
+      out += line(g.H, g.BL, g.BM, g.BR) + '\n';
+      return out;
+    }
+
+    /**
+     * Outputs Python code for visualization.
+     *
+     * @returns {string}
+     */
+    function generateCodeContent() {
+      let out = '';
+
+      out += 'from dataclasses import dataclass, field\n'
+      out += '\n\n'
+      out += '@dataclass\n'
+      out += 'class EnemyCreature:\n'
+      out += '    """A class for defining an in-game enemy creature."""\n'
+      out += '    name: str\n'
+      out += '    hp: int\n'
+      out += '    mp: int = 0\n'
+      out += '    strong_against: list[str] = field(default_factory=list)\n'
+      out += '    weak_against: list[str] = field(default_factory=list)\n'
+      out += '\n\n'
+      out += 'def attack(\n'
+      out += '    enemy: EnemyCreature,\n'
+      out += '    base_damage: int,\n'
+      out += '    damage_type: str,\n'
+      out += ') -> None:\n'
+      out += '    """Makes an attack against a given enemy.\n\n'
+      out += '    Parameters\n'
+      out += '    ----------\n'
+      out += '    enemy : EnemyCreature\n'
+      out += '        The enemy instance that is currently under attack.\n'
+      out += '    base_damage : int\n'
+      out += '        The amount of base damage (prior to any modifiers).\n'
+      out += '    damage_type : str\n'
+      out += '        The type of damage applied to the enemy.\n'
+      out += '    """\n'
+      out += '\n'
+      out += '    total_damage = base_damage\n'
+      out += '    if damage_type in enemy.strong_against:\n'
+      out += '        total_damage *= 0.5\n'
+      out += '    elif damage_type in enemy.weak_against:\n'
+      out += '        total_damage *= 1.5\n'
+      out += '\n'
+      out += '    enemy.hp -= total_damage\n'
+      out += '\n'
+
+      return out;
+    }
+
+    /**
+     * Generates a monospaced table using "light" box-drawing glyphs.  It looks
+     * like a process explorer similar to the output of `ps`.
+     *
+     * @returns {string} A plaintext string that is ready to render in a `<pre>` tag.
+     */
+    function lightTable() {
+      return buildTable({
+        H: '─', V: '│',
+        TL: '┌', TM: '┬', TR: '┐',
+        BL: '└', BM: '┴', BR: '┘',
+        ML: '├', MR: '┤', XX: '┼',
+      }, UNIFORM_ROWS, COLS);
+    }
+
+    /**
+     * Generates a monospaced table using "heavy" box-drawing glyphs.  It looks
+     * like a process explorer similar to the output of `ps`.
+     *
+     * @returns {string} A plaintext string that is ready to render in a `<pre>` tag.
+     */
+    function heavyTable() {
+      return buildTable({
+        H: '━', V: '┃',
+        TL: '┏', TM: '┳', TR: '┓',
+        BL: '┗', BM: '┻', BR: '┛',
+        ML: '┣', MR: '┫', XX: '╋',
+      }, UNIFORM_ROWS, COLS);
+    }
+
+    /**
+     * Generates a monospaced table using the double-stroke box-drawing glyphs.
+     * It looks like a process explorer similar to the output of `ps`.
+     *
+     * @returns {string} A plaintext string that is ready to render in a `<pre>` tag.
+     */
+    function doubleTable() {
+      return buildTable({
+        H: '═', V: '║',
+        TL: '╔', TM: '╦', TR: '╗',
+        BL: '╚', BM: '╩', BR: '╝',
+        ML: '╠', MR: '╣', XX: '╬',
+      }, UNIFORM_ROWS, COLS);
+    }
+
+    /**
+     * Generates a monospaced table using the mixed light/heavy box-drawing
+     * glyphs.  It should look similar to a process explorer's output.
+     */
+    function mixedTable() {
+      return buildTable({
+        H: '━', V: '│',
+        TL: '┍', TM: '┯', TR: '┑',
+        BL: '┕', BM: '┷', BR: '┙',
+        ML: '┝', MR: '┥', XX: '┿',
+        seps: {
+          mid: { H: '─', ML: '├', XX: '┼', MR: '┤' },
+        },
+      }, MIXED_ROWS, COLS);
+    }
+
+    /**
+     * Outputs a monospaced, preformatted plaintext table with the different
+     * dash-type glyphs.
+     *
+     * @returns {string} A ready-made string to place inside a `<pre>` tag.
+     */
+    function dashedTable() {
+      let out = '';
+
+      out += 'Dash-2 horizontal:  ╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌\n';
+      out += 'Dash-3 horizontal:  ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n';
+      out += 'Dash-4 horizontal:  ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n';
+      out += 'Heavy dash-2:       ╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍╍\n';
+      out += 'Heavy dash-3:       ┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅\n';
+      out += 'Heavy dash-4:       ┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉┉\n';
+      out += '\n';
+      out += 'Dash-2 vertical:  ╎  Dash-3:  ┆  Dash-4:  ┊\n';
+      out += '                  ╎           ┆           ┊\n';
+      out += '\n';
+      out += 'Heavy dash-2 v:   ╏  Heavy-3: ┇  Heavy-4: ┋\n';
+      out += '                  ╏           ┇           ┋\n';
+      out += '\n';
+      out += '┌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌┬╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌┐\n';
+      out += '╎ Dashed border ╎  right cell   ╎\n';
+      out += '├╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌┼╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌┤\n';
+      out += '╎ bottom-left   ╎  bottom-right ╎\n';
+      out += '└╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌┴╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌┘\n';
+      out += '\n';
+      out += '┏┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┳┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┓\n';
+      out += '┇ Heavy dash-3  ┇  right cell   ┇\n';
+      out += '┣┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅╋┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┫\n';
+      out += '┇ bottom-left   ┇  bottom-right ┇\n';
+      out += '┗┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┻┅┅┅┅┅┅┅┅┅┅┅┅┅┅┅┛\n';
+
+      return out;
+    }
+
+    /**
+     * Outputs an example Text User Interface (TUI) using the different types
+     * of box-drawing glyphs.
+     *
+     * @returns {string} A ready-made, static string to place inside a `<pre>` tag.
+     */
+    function tuiDash() {
+      let out = '';
+
+      out += '╔═════════════════════════════════════════════════════════╗\n';
+      out += '║  SYSTEM MONITOR v2.4                       [q]uit [r]ef ║\n';
+      out += '╠══════════════════╦══════════════════╦═══════════════════╣\n';
+      out += '║  CPU USAGE       ║  MEMORY          ║  DISK I/O         ║\n';
+      out += '╠══════════════════╬══════════════════╬═══════════════════╣\n';
+      out += '║  ▓▓▓▓▓▓▓▓░░ 42%  ║  ████████░░ 78%  ║  Read:  12.4 MB/s ║\n';
+      out += '║  Core 0:  38%    ║  Used:  6.2 GB   ║  Write:  3.1 MB/s ║\n';
+      out += '║  Core 1:  51%    ║  Free:  1.8 GB   ║                   ║\n';
+      out += '║  Core 2:  29%    ║  Swap:  0.0 GB   ║  Net: ↑ 2.1 MB/s  ║\n';
+      out += '║  Core 3:  47%    ║                  ║  Net: ↓ 8.4 MB/s  ║\n';
+      out += '╠══════════════════╩══════════════════╩═══════════════════╣\n';
+      out += '║  PROCESS LIST                                           ║\n';
+      out += '╠══════════════════════╦════════╦═════════╦═══════════════╣\n';
+      out += '║  Name                ║  PID   ║  CPU%   ║  MEM          ║\n';
+      out += '╠══════════════════════╬════════╬═════════╬═══════════════╣\n';
+      out += '║  rest-server         ║  12847 ║   3.2   ║  128 MB       ║\n';
+      out += '║  node-worker         ║  12901 ║   1.8   ║   64 MB       ║\n';
+      out += '║  notif-daemon        ║  13002 ║   0.4   ║   32 MB       ║\n';
+      out += '║  img_cache           ║  13118 ║   0.1   ║  256 MB       ║\n';
+      out += '╠══════════════════════╩════════╩═════════╩═══════════════╣\n';
+      out += '║  LOG  ────────────────────────────────────────────────  ║\n';
+      out += '║  [INFO]  Img cache warm — 4,096 images loaded           ║\n';
+      out += '║  [WARN]  Memory pressure: above 75% threshold           ║\n';
+      out += '║  [INFO]  Render pipeline: 60 fps stable                 ║\n';
+      out += '╚═════════════════════════════════════════════════════════╝\n';
+
+      return out;
+    }
+
+    /**
+     * Generates a table of the box-drawing glyphs in the Unicode ranges
+     * U+2500 through U+257F.
+     *
+     * @returns {string} A monospaced, preformatted glyph table for use in `<pre>` tags.
+     */
+    function glyphMatrix() {
+      let out = ' '.repeat(5);
+
+      // Ones position header (0-F)
+      for (let col = 0; col < 16; col++) out += (' ' + col.toString(16).toUpperCase()).padStart(4);
+
+      // horizontal rule
+      out += '\n' + ('─'.repeat(70)) + '\n';
+
+      for (let row = 0; row < 8; row++) {
+        const base = 0x2500 + (row * 16);
+        out += ('U+25' + ((row * 16).toString(16).padStart(2, '0').substr(-2, 1).toUpperCase()) + 'x').padEnd(2);
+
+        for (let col = 0; col < 16; col++) {
+          const codePoint = base + col;
+          out += '  ' + String.fromCodePoint(codePoint) + ' ';
+        }
+
+        out += '\n';
+      }
+
+      return out;
+    }
+
+    // Populate the preformatted tags with out content.
+    document.getElementById('light-pre').textContent = lightTable();
+    document.getElementById('heavy-pre').textContent = heavyTable();
+    document.getElementById('double-pre').textContent = doubleTable();
+    document.getElementById('mixed-pre').textContent = mixedTable();
+    document.getElementById('dash-pre').textContent = dashedTable();
+    document.getElementById('tui-pre').textContent = tuiDash();
+    document.getElementById('matrix-pre').textContent = glyphMatrix();
+
+    // Use highlightjs to render our Python code
+    document.getElementById('code-pre').innerHTML = hljs.highlight(generateCodeContent(), {language: "python"}).value;
+
+    function show(id) {
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      event.target.classList.add('active');
+    }
+
+    const fsz = document.getElementById('fsz');
+    const fszOut = document.getElementById('fsz-out');
+    fsz.addEventListener('input', () => {
+      const v = fsz.value;
+      fszOut.textContent = v + 'pt';
+      document.querySelector('.wrap').style.fontSize = v + 'pt';
+    });
+    </script>
+</body>
+</html>
